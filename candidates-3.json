@@ -1,0 +1,1602 @@
+{
+ "shennong": [
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Shennong (Shinnō)",
+   "date": "late 1400s–early 1500s",
+   "culture": "Japan, Muromachi period (1392–1573)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1986.48/1986.48_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1986.48/1986.48_print.jpg",
+   "page": "https://clevelandart.org/art/1986.48",
+   "q": "Shennong",
+   "n": 0
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Self-Portrait",
+   "date": "1878",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/11",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Martin Vanden Bogaert Desjardins",
+   "date": "n.d.",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/111",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Remembrance of Italy",
+   "date": "c. 1866",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Priest and Boy",
+   "date": "n.d.",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/4",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Sunday on La Grande Jatte — 1884",
+   "date": "1884–86, border added 1888–89",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27992",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Fishing Craft near the Cliffs at Collioure",
+   "date": "1878",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/65",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Interior of St. Mark's, Venice",
+   "date": "1869",
+   "culture": "Venice",
+   "thumb": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/9",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "The Fall of the Giants",
+   "date": "1663",
+   "culture": "Italy",
+   "thumb": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/16",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "It Rocks but is Not Sunk",
+   "date": "1854",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/20",
+   "q": "Shennong"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Souvenir of Tuscany",
+   "date": "c. 1845",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/28",
+   "q": "Shennong"
+  }
+ ],
+ "guandi": [
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Operating on Guan Yu's Arm",
+   "date": "1840s",
+   "culture": "Japan, Edo period (1615–1868)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1998.178/1998.178_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1998.178/1998.178_print.jpg",
+   "page": "https://clevelandart.org/art/1998.178",
+   "q": "Guan Yu",
+   "n": 0
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Oath of the Peach Garden, from Romance of the Three Kingdoms",
+   "date": "c. 1780",
+   "culture": "Japan, Edo period (1615–1868)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1987.35/1987.35_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1987.35/1987.35_print.jpg",
+   "page": "https://clevelandart.org/art/1987.35",
+   "q": "Guan Yu",
+   "n": 1
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Album of Daoist and Buddhist Themes: Procession of Daoist Deities: Leaf 12",
+   "date": "1200s",
+   "culture": "China, Southern Song dynasty (1127-1279)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2004.1.12/2004.1.12_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2004.1.12/2004.1.12_print.jpg",
+   "page": "https://clevelandart.org/art/2004.1.12",
+   "q": "Guan Yu",
+   "n": 2
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Print of Xu Gate and the City Moat",
+   "date": "1736–95",
+   "culture": "Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2025.86/2025.86_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2025.86/2025.86_print.jpg",
+   "page": "https://clevelandart.org/art/2025.86",
+   "q": "Guan Yu",
+   "n": 3
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Guan Yu, Liu Bei, and Zhang Fei",
+   "date": "1825",
+   "culture": "Japan",
+   "thumb": "https://www.artic.edu/iiif/2/dbf8262f-7080-531a-92b0-419cb1eb3cdd/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/dbf8262f-7080-531a-92b0-419cb1eb3cdd/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/81296",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "The Horse Sekitoba and the General Guan Yu (Jp: Kan'u), from the series \"A Series of Famous Horses (Meiba bantsuzuki)\"",
+   "date": "1822",
+   "culture": "Japan",
+   "thumb": "https://www.artic.edu/iiif/2/24901248-a1fd-60a6-8521-adb326600d30/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/24901248-a1fd-60a6-8521-adb326600d30/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/81083",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "No. 2: Guan Yu (Sono ni: Kan'u), from the series \"Three Heroes of Shu (Shoku sanketsu)\"",
+   "date": "c. 1824",
+   "culture": "Japan",
+   "thumb": "https://www.artic.edu/iiif/2/0a7c0e35-6bc6-4af6-bb35-8f1695976400/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/0a7c0e35-6bc6-4af6-bb35-8f1695976400/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/80949",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Planting Fragrant Fungus at the Tiaozhou'an",
+   "date": "Ming dynasty (1368–1644), 1627 (?)",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/f7c3cd41-4a92-cb27-d9d5-5107f29a7633/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/f7c3cd41-4a92-cb27-d9d5-5107f29a7633/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/76391",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Portrait of Tao Yuanming",
+   "date": "Qing dynasty (1644–1911), early 19th century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/0b5406ad-d98e-5148-2668-92ecf87a6900/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/0b5406ad-d98e-5148-2668-92ecf87a6900/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/46387",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Melting the Gold and Predicting the Future",
+   "date": "Qing dynasty (1644–1911), 1901",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/7f86b859-c091-c7f4-4878-539ff0e2c942/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7f86b859-c091-c7f4-4878-539ff0e2c942/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/46394",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Square Cup with Molded Studs and Carved Inscription",
+   "date": "Qing dynasty (1644–1911), Daoguang period (1821–1850)",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/ec2fb215-f13f-f6dc-c1fc-66eb236b31e7/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ec2fb215-f13f-f6dc-c1fc-66eb236b31e7/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/111538",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Incense Burner with Animal Handles",
+   "date": "Northern Song dynasty (960–1127), 11th –12th century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/c85c1983-7400-34b7-0d28-24b66c0a1b9f/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/c85c1983-7400-34b7-0d28-24b66c0a1b9f/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/21481",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Jar (Guan)",
+   "date": "Style of Shang dynasty (c. 1600–1050 B.C.)",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/1cb225f4-f2bf-ef18-0ab6-f4036db1ad62/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/1cb225f4-f2bf-ef18-0ab6-f4036db1ad62/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/72715",
+   "q": "Guan Yu"
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:Baling Qiao 28 Guan Yu slaying Hua Xiong.jpg",
+   "date": "2010-06-14 10:18:23",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Baling_Qiao_28_Guan_Yu_slaying_Hua_Xiong.jpg/500px-Baling_Qiao_28_Guan_Yu_slaying_Hua_Xiong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/2/20/Baling_Qiao_28_Guan_Yu_slaying_Hua_Xiong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Baling_Qiao_28_Guan_Yu_slaying_Hua_Xiong.jpg",
+   "q": "Guan Yu",
+   "n": 13
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:Baling Qiao 29 Guan Yu in Battle.jpg",
+   "date": "2010-06-14 10:09:00",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Baling_Qiao_29_Guan_Yu_in_Battle.jpg/500px-Baling_Qiao_29_Guan_Yu_in_Battle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Baling_Qiao_29_Guan_Yu_in_Battle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Baling_Qiao_29_Guan_Yu_in_Battle.jpg",
+   "q": "Guan Yu",
+   "n": 14
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:Baling Qiao 30 Guan Yu in Battle.jpg",
+   "date": "2010-06-14 09:54:45",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Baling_Qiao_30_Guan_Yu_in_Battle.jpg/500px-Baling_Qiao_30_Guan_Yu_in_Battle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Baling_Qiao_30_Guan_Yu_in_Battle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Baling_Qiao_30_Guan_Yu_in_Battle.jpg",
+   "q": "Guan Yu",
+   "n": 15
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Guan Yu face 商喜关羽擒将图.jpg",
+   "date": "Ming dynasty",
+   "culture": "",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Guan_Yu_face_%E5%95%86%E5%96%9C%E5%85%B3%E7%BE%BD%E6%93%92%E5%B0%86%E5%9B%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Guan_Yu_face_%E5%95%86%E5%96%9C%E5%85%B3%E7%BE%BD%E6%93%92%E5%B0%86%E5%9B%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Guan_Yu_face_%E5%95%86%E5%96%9C%E5%85%B3%E7%BE%BD%E6%93%92%E5%B0%86%E5%9B%BE.jpg",
+   "q": "Guan Yu",
+   "n": 16
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Guan Yu slays Guan Hai.jpg",
+   "date": "2012-04-15",
+   "culture": "",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Guan_Yu_slays_Guan_Hai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Guan_Yu_slays_Guan_Hai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Guan_Yu_slays_Guan_Hai.jpg",
+   "q": "Guan Yu",
+   "n": 17
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:Shan-Shan Market- Guan Yu, Zhou Cang, Guan Ping.jpg",
+   "date": "2010-06-14 16:44:30",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Shan-Shan_Market-_Guan_Yu%2C_Zhou_Cang%2C_Guan_Ping.jpg/500px-Shan-Shan_Market-_Guan_Yu%2C_Zhou_Cang%2C_Guan_Ping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/9/97/Shan-Shan_Market-_Guan_Yu%2C_Zhou_Cang%2C_Guan_Ping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Shan-Shan_Market-_Guan_Yu,_Zhou_Cang,_Guan_Ping.jpg",
+   "q": "Guan Yu",
+   "n": 18
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Self-Portrait",
+   "date": "1878",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/11",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Martin Vanden Bogaert Desjardins",
+   "date": "n.d.",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/111",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Remembrance of Italy",
+   "date": "c. 1866",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Priest and Boy",
+   "date": "n.d.",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/4",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Sunday on La Grande Jatte — 1884",
+   "date": "1884–86, border added 1888–89",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27992",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Fishing Craft near the Cliffs at Collioure",
+   "date": "1878",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/65",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Interior of St. Mark's, Venice",
+   "date": "1869",
+   "culture": "Venice",
+   "thumb": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/9",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "The Fall of the Giants",
+   "date": "1663",
+   "culture": "Italy",
+   "thumb": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/16",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "It Rocks but is Not Sunk",
+   "date": "1854",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/20",
+   "q": "Guandi"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Souvenir of Tuscany",
+   "date": "c. 1845",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/28",
+   "q": "Guandi"
+  }
+ ],
+ "zhaogong": [
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Album of Daoist and Buddhist Themes: Procession of Daoist Deities: Leaf 12",
+   "date": "1200s",
+   "culture": "China, Southern Song dynasty (1127-1279)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2004.1.12/2004.1.12_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2004.1.12/2004.1.12_print.jpg",
+   "page": "https://clevelandart.org/art/2004.1.12",
+   "q": "Zhao Gongming",
+   "n": 0
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Spring Rain Thatched Hut",
+   "date": "1650",
+   "culture": "China, Qing dynasty (1644-1911)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2008.108/2008.108_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2008.108/2008.108_print.jpg",
+   "page": "https://clevelandart.org/art/2008.108",
+   "q": "Zhao Gongming",
+   "n": 1
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Hunt in the Mountains of Heaven",
+   "date": "Late Ming /early Qing dynasty, 17th century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/7cab841a-24d6-4063-33dd-076adb1c82c3/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7cab841a-24d6-4063-33dd-076adb1c82c3/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/79505",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Self-Portrait",
+   "date": "1878",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/11",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Martin Vanden Bogaert Desjardins",
+   "date": "n.d.",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/111",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Remembrance of Italy",
+   "date": "c. 1866",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Priest and Boy",
+   "date": "n.d.",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/4",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Sunday on La Grande Jatte — 1884",
+   "date": "1884–86, border added 1888–89",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27992",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Fishing Craft near the Cliffs at Collioure",
+   "date": "1878",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/65",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Interior of St. Mark's, Venice",
+   "date": "1869",
+   "culture": "Venice",
+   "thumb": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/9",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "The Fall of the Giants",
+   "date": "1663",
+   "culture": "Italy",
+   "thumb": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/16",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "It Rocks but is Not Sunk",
+   "date": "1854",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/20",
+   "q": "Zhao Gongming"
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:God of Wealth Zhao Gongming, Kaifu Temple.jpg",
+   "date": "2017-10-06 15:52:45",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/God_of_Wealth_Zhao_Gongming%2C_Kaifu_Temple.jpg/500px-God_of_Wealth_Zhao_Gongming%2C_Kaifu_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/7/77/God_of_Wealth_Zhao_Gongming%2C_Kaifu_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:God_of_Wealth_Zhao_Gongming,_Kaifu_Temple.jpg",
+   "q": "Zhao Gongming",
+   "n": 12
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:Handan mcp.png",
+   "date": "",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Handan_mcp.png/500px-Handan_mcp.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Handan_mcp.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Handan_mcp.png",
+   "q": "Zhao Gongming",
+   "n": 13
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Introduction to the Three-Teacher Source Search God Daquan Zhao Gongming.png",
+   "date": "明朝 (Ming Dynasty, 1368-1644)",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Introduction_to_the_Three-Teacher_Source_Search_God_Daquan_Zhao_Gongming.png/500px-Introduction_to_the_Three-Teacher_Source_Search_God_Daquan_Zhao_Gongming.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/4/49/Introduction_to_the_Three-Teacher_Source_Search_God_Daquan_Zhao_Gongming.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Introduction_to_the_Three-Teacher_Source_Search_God_Daquan_Zhao_Gongming.png",
+   "q": "Zhao Gongming",
+   "n": 14
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:Ming Gilt Copper Statue of Zhao Gongming (9974106475).jpg",
+   "date": "2012-12-27 13:51",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ming_Gilt_Copper_Statue_of_Zhao_Gongming_%289974106475%29.jpg/500px-Ming_Gilt_Copper_Statue_of_Zhao_Gongming_%289974106475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Ming_Gilt_Copper_Statue_of_Zhao_Gongming_%289974106475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Ming_Gilt_Copper_Statue_of_Zhao_Gongming_(9974106475).jpg",
+   "q": "Zhao Gongming",
+   "n": 15
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:The Three Kingdoms Sources Search Gods Daquan Zhao Gongming.png",
+   "date": "明朝 (Ming Dynasty, 1368-1644)",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Three_Kingdoms_Sources_Search_Gods_Daquan_Zhao_Gongming.png/500px-The_Three_Kingdoms_Sources_Search_Gods_Daquan_Zhao_Gongming.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Three_Kingdoms_Sources_Search_Gods_Daquan_Zhao_Gongming.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Three_Kingdoms_Sources_Search_Gods_Daquan_Zhao_Gongming.png",
+   "q": "Zhao Gongming",
+   "n": 16
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:江苏苏州桃花坞木版年画 赵公明.jpg",
+   "date": "<a href=\"https://zh.wikipedia.org/wiki/%",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%E6%B1%9F%E8%8B%8F%E8%8B%8F%E5%B7%9E%E6%A1%83%E8%8A%B1%E5%9D%9E%E6%9C%A8%E7%89%88%E5%B9%B4%E7%94%BB_%E8%B5%B5%E5%85%AC%E6%98%8E.jpg/500px-%E6%B1%9F%E8%8B%8F%E8%8B%8F%E5%B7%9E%E6%A1%83%E8%8A%B1%E5%9D%9E%E6%9C%A8%E7%89%88%E5%B9%B4%E7%94%BB_%E8%B5%B5%E5%85%AC%E6%98%8E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/7/76/%E6%B1%9F%E8%8B%8F%E8%8B%8F%E5%B7%9E%E6%A1%83%E8%8A%B1%E5%9D%9E%E6%9C%A8%E7%89%88%E5%B9%B4%E7%94%BB_%E8%B5%B5%E5%85%AC%E6%98%8E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%8B%8F%E8%8B%8F%E5%B7%9E%E6%A1%83%E8%8A%B1%E5%9D%9E%E6%9C%A8%E7%89%88%E5%B9%B4%E7%94%BB_%E8%B5%B5%E5%85%AC%E6%98%8E.jpg",
+   "q": "Zhao Gongming",
+   "n": 17
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:趙元帥（新刻出像增補搜神記）.jpg",
+   "date": "1600",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%E8%B6%99%E5%85%83%E5%B8%A5%EF%BC%88%E6%96%B0%E5%88%BB%E5%87%BA%E5%83%8F%E5%A2%9E%E8%A3%9C%E6%90%9C%E7%A5%9E%E8%A8%98%EF%BC%89.jpg/500px-%E8%B6%99%E5%85%83%E5%B8%A5%EF%BC%88%E6%96%B0%E5%88%BB%E5%87%BA%E5%83%8F%E5%A2%9E%E8%A3%9C%E6%90%9C%E7%A5%9E%E8%A8%98%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%E8%B6%99%E5%85%83%E5%B8%A5%EF%BC%88%E6%96%B0%E5%88%BB%E5%87%BA%E5%83%8F%E5%A2%9E%E8%A3%9C%E6%90%9C%E7%A5%9E%E8%A8%98%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%B6%99%E5%85%83%E5%B8%A5%EF%BC%88%E6%96%B0%E5%88%BB%E5%87%BA%E5%83%8F%E5%A2%9E%E8%A3%9C%E6%90%9C%E7%A5%9E%E8%A8%98%EF%BC%89.jpg",
+   "q": "Zhao Gongming",
+   "n": 18
+  }
+ ],
+ "yuelao": [
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Buddha Seated in Meditation",
+   "date": "18th–19th century",
+   "culture": "Southeast Asia",
+   "thumb": "https://www.artic.edu/iiif/2/635328dc-7f38-3a3a-9ce2-cb95b78c82db/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/635328dc-7f38-3a3a-9ce2-cb95b78c82db/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/15596",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Emblem of the God Shiva (<em>Linga</em>)",
+   "date": "Angkor period, 9th–13th century",
+   "culture": "Southeast Asia",
+   "thumb": "https://www.artic.edu/iiif/2/ce5f72dc-f4fc-e70f-cc86-0c7d5950c79b/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ce5f72dc-f4fc-e70f-cc86-0c7d5950c79b/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/153508",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Covered Box with Peony Blossom",
+   "date": "Tang dynasty (618–907), 9th century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/76fda015-8eb3-9039-7abd-d64a988e6b65/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/76fda015-8eb3-9039-7abd-d64a988e6b65/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/21644",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Figure of Shou Lao",
+   "date": "c. 1750",
+   "culture": "Staffordshire",
+   "thumb": "https://www.artic.edu/iiif/2/7515bca6-e93c-57f8-db83-a18cdebfc04a/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7515bca6-e93c-57f8-db83-a18cdebfc04a/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/53755",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Spittoon (Zhadou)",
+   "date": "Tang dynasty (618–907), 9th century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/fdc93349-1dfe-312a-945c-daf6e36a777c/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/fdc93349-1dfe-312a-945c-daf6e36a777c/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/21772",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Stand in the Form of a Crouching Lion",
+   "date": "Western Jin dynasty, (265–316), late 3rd century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/259afa25-8306-3744-63d3-2f7305901cc8/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/259afa25-8306-3744-63d3-2f7305901cc8/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/80898",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Frog-Shaped Jarlet",
+   "date": "Western Jin dynasty (265–316), late 3rd century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/bb66290b-3d79-767d-a9e1-97763d3e0e22/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/bb66290b-3d79-767d-a9e1-97763d3e0e22/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/21499",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Plate with Shou Lao (the God of Longevity), Attendant, and Deer",
+   "date": "Qing dynasty (1644–1911), Kangxi reign mark and period (1662–1722)",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/eca7b910-4e28-722a-e5a5-5e083cb2fe21/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/eca7b910-4e28-722a-e5a5-5e083cb2fe21/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/58214",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Pair of Foliate-Rimmed Dish",
+   "date": "Five Dynasties period (907–960) or Northern Song dynasty (960–1127), 10th century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/642fb6f7-6b50-801f-5b97-f03edd5a138f/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/642fb6f7-6b50-801f-5b97-f03edd5a138f/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/192975",
+   "q": "Yue Lao matchmaker"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Lobed Dish with Overlapping Lotus Leaves",
+   "date": "late Tang dynasty (618–907) or Five Dynasties period (907–960), 9th century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/e86b62c5-7a62-7084-afec-aaa900b9dd4b/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/e86b62c5-7a62-7084-afec-aaa900b9dd4b/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/21496",
+   "q": "Yue Lao matchmaker"
+  }
+ ],
+ "zhuyi": [
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Kylix (Drinking Cup)",
+   "date": "510-500 BCE",
+   "culture": "Attica",
+   "thumb": "https://www.artic.edu/iiif/2/9717c905-6223-5242-1784-9a33275573c9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/9717c905-6223-5242-1784-9a33275573c9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/269",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Oinochoe (Pitcher)",
+   "date": "end of 4th century BCE",
+   "culture": "Greece",
+   "thumb": "https://www.artic.edu/iiif/2/44abac03-4d36-aac6-f44e-ffe1d57dfb03/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/44abac03-4d36-aac6-f44e-ffe1d57dfb03/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/246",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Pyxis (Container for Personal Objects)",
+   "date": "430-420 BCE",
+   "culture": "Athens",
+   "thumb": "https://www.artic.edu/iiif/2/aeb6ae53-78e6-b76d-1993-dd108da55710/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/aeb6ae53-78e6-b76d-1993-dd108da55710/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/616",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Amphora (Storage Jar)",
+   "date": "340-330 BCE",
+   "culture": "Campania",
+   "thumb": "https://www.artic.edu/iiif/2/d8fab7c6-8cc9-1c02-18db-0f198775ccc9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/d8fab7c6-8cc9-1c02-18db-0f198775ccc9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/181",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Kylix (Drinking Cup)",
+   "date": "about 460 BCE",
+   "culture": "Ancient Greece",
+   "thumb": "https://www.artic.edu/iiif/2/9312601d-c20c-289e-c026-eafc676c5116/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/9312601d-c20c-289e-c026-eafc676c5116/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/185",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Woman's Robe",
+   "date": "1840/60",
+   "culture": "Uzbekistan",
+   "thumb": "https://www.artic.edu/iiif/2/899c5368-d920-d493-05b3-43c875bcce95/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/899c5368-d920-d493-05b3-43c875bcce95/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/185619",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Shiva as Lord of the Dance (Nataraja)",
+   "date": "Chola period, about 10th/11th century",
+   "culture": "Tamil Nadu",
+   "thumb": "https://www.artic.edu/iiif/2/cf50f037-5fb2-e197-0e56-3ae701edb3e2/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/cf50f037-5fb2-e197-0e56-3ae701edb3e2/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/24548",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Column-Krater (Mixing Bowl)",
+   "date": "about 460 BCE",
+   "culture": "Athens",
+   "thumb": "https://www.artic.edu/iiif/2/f7c96efa-2b60-565e-3b03-a3acf7f79ea9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/f7c96efa-2b60-565e-3b03-a3acf7f79ea9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/164",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Kantharos (Wine Cup)",
+   "date": "about 300 BCE",
+   "culture": "Greece",
+   "thumb": "https://www.artic.edu/iiif/2/63879ffb-c96a-7386-659f-ecff2e105efd/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/63879ffb-c96a-7386-659f-ecff2e105efd/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/277",
+   "q": "Zhuyi red robe god"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Pendant Depicting Apollo",
+   "date": "2nd-1st century BCE",
+   "culture": "Greece",
+   "thumb": "https://www.artic.edu/iiif/2/4ba70797-1116-3ca7-75c8-0336bfaba48f/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/4ba70797-1116-3ca7-75c8-0336bfaba48f/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/367",
+   "q": "Zhuyi red robe god"
+  }
+ ],
+ "taisui": [
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Album of Daoist and Buddhist Themes: Procession of Daoist Deities: Leaf 13",
+   "date": "1200s",
+   "culture": "China, Southern Song dynasty (1127-1279)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2004.1.13/2004.1.13_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2004.1.13/2004.1.13_print.jpg",
+   "page": "https://clevelandart.org/art/2004.1.13",
+   "q": "Taisui",
+   "n": 0
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Self-Portrait",
+   "date": "1878",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/11",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Martin Vanden Bogaert Desjardins",
+   "date": "n.d.",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/111",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Remembrance of Italy",
+   "date": "c. 1866",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Priest and Boy",
+   "date": "n.d.",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/4",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Sunday on La Grande Jatte — 1884",
+   "date": "1884–86, border added 1888–89",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27992",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Fishing Craft near the Cliffs at Collioure",
+   "date": "1878",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/65",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Interior of St. Mark's, Venice",
+   "date": "1869",
+   "culture": "Venice",
+   "thumb": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/9",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "The Fall of the Giants",
+   "date": "1663",
+   "culture": "Italy",
+   "thumb": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/16",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "It Rocks but is Not Sunk",
+   "date": "1854",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/20",
+   "q": "Taisui"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Souvenir of Tuscany",
+   "date": "c. 1845",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/28",
+   "q": "Taisui"
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Yangjian taisui(1609).jpg",
+   "date": "1609",
+   "culture": "",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yangjian_taisui%281609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yangjian_taisui%281609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Yangjian_taisui(1609).jpg",
+   "q": "Taisui",
+   "n": 11
+  }
+ ],
+ "doumu": [
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Self-Portrait",
+   "date": "1878",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/11",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Martin Vanden Bogaert Desjardins",
+   "date": "n.d.",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/111",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Remembrance of Italy",
+   "date": "c. 1866",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Priest and Boy",
+   "date": "n.d.",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/4",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Sunday on La Grande Jatte — 1884",
+   "date": "1884–86, border added 1888–89",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27992",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Fishing Craft near the Cliffs at Collioure",
+   "date": "1878",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/65",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Interior of St. Mark's, Venice",
+   "date": "1869",
+   "culture": "Venice",
+   "thumb": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/9",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "The Fall of the Giants",
+   "date": "1663",
+   "culture": "Italy",
+   "thumb": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/16",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "It Rocks but is Not Sunk",
+   "date": "1854",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/20",
+   "q": "Doumu"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Souvenir of Tuscany",
+   "date": "c. 1845",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/28",
+   "q": "Doumu"
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:Ming Doumu (9974103245).jpg",
+   "date": "2012-12-27 13:54",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ming_Doumu_%289974103245%29.jpg/500px-Ming_Doumu_%289974103245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ming_Doumu_%289974103245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Ming_Doumu_(9974103245).jpg",
+   "q": "Doumu",
+   "n": 10
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Portrait of Ellen Andrée",
+   "date": "c. 1876",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/4d8397c5-e392-f6ec-4d6a-cbdfc556b036/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/4d8397c5-e392-f6ec-4d6a-cbdfc556b036/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/4942",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Boat-Shaped Dish",
+   "date": "c. 1820",
+   "culture": "Burslem",
+   "thumb": "https://www.artic.edu/iiif/2/87ba830c-678a-b582-1ace-8c2dda4cfcc3/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/87ba830c-678a-b582-1ace-8c2dda4cfcc3/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/15010",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Waiting",
+   "date": "c. 1879",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/d5d7acaf-e247-5e04-6c27-7825bba63ed2/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/d5d7acaf-e247-5e04-6c27-7825bba63ed2/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/7111",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Teapot Stand",
+   "date": "c. 1815",
+   "culture": "Burslem",
+   "thumb": "https://www.artic.edu/iiif/2/dde0093c-f839-46fc-4ae3-7f2412b5e6ce/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/dde0093c-f839-46fc-4ae3-7f2412b5e6ce/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/15014",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Plate",
+   "date": "c. 1820",
+   "culture": "Burslem",
+   "thumb": "https://www.artic.edu/iiif/2/9e22eb85-7251-0a2e-c56d-22b71115835e/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/9e22eb85-7251-0a2e-c56d-22b71115835e/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/15012",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Nude Model, Standing",
+   "date": "probably 1891",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/f86c4281-ef8e-4922-605b-8fa886a901e5/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/f86c4281-ef8e-4922-605b-8fa886a901e5/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/139465",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Liverdun",
+   "date": "1858",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/289638d4-9b19-4ef3-f72d-4c6f0ae4f7e9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/289638d4-9b19-4ef3-f72d-4c6f0ae4f7e9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/19935",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Lady Seated",
+   "date": "1893",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/5bc9f1b1-b4df-283d-af7a-fd763b913fe0/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/5bc9f1b1-b4df-283d-af7a-fd763b913fe0/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/73995",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Annie",
+   "date": "1857/58",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/12643adb-a6be-5a36-8872-e006ce6880a7/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/12643adb-a6be-5a36-8872-e006ce6880a7/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/20000",
+   "q": "Marici China"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "La Vieille aux Loques (The Old Woman with Rags)",
+   "date": "1858",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/0642de3e-db46-4169-b7fb-fe471ea88614/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/0642de3e-db46-4169-b7fb-fe471ea88614/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/138054",
+   "q": "Marici China"
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:4th to 9th-century CE artwork at the Salihundam Museum, Salihundam archaeological site, Andhra Pradesh - 7.jpg",
+   "date": "2021-07-01 14:36:37",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/4th_to_9th-century_CE_artwork_at_the_Salihundam_Museum%2C_Salihundam_archaeological_site%2C_Andhra_Pradesh_-_7.jpg/500px-4th_to_9th-century_CE_artwork_at_the_Salihundam_Museum%2C_Salihundam_archaeological_site%2C_Andhra_Pradesh_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/a/a0/4th_to_9th-century_CE_artwork_at_the_Salihundam_Museum%2C_Salihundam_archaeological_site%2C_Andhra_Pradesh_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:4th_to_9th-century_CE_artwork_at_the_Salihundam_Museum,_Salihundam_archaeological_site,_Andhra_Pradesh_-_7.jpg",
+   "q": "Marici China",
+   "n": 21
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Ding Guanpeng - Marici (Qing Dynasty).jpg",
+   "date": "1767<div style=\"display: none;\">date QS:",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Ding_Guanpeng_-_Marici_%28Qing_Dynasty%29.jpg/500px-Ding_Guanpeng_-_Marici_%28Qing_Dynasty%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ding_Guanpeng_-_Marici_%28Qing_Dynasty%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Ding_Guanpeng_-_Marici_(Qing_Dynasty).jpg",
+   "q": "Marici China",
+   "n": 22
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:MET 1977 375 43 label strip sf.jpg",
+   "date": "20<sup>th</sup> century<div style=\"displ",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/MET_1977_375_43_label_strip_sf.jpg/500px-MET_1977_375_43_label_strip_sf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/8/87/MET_1977_375_43_label_strip_sf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:MET_1977_375_43_label_strip_sf.jpg",
+   "q": "Marici China",
+   "n": 23
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:大理國描工張勝溫畫梵像-第107開-南无摩梨支佛母.png",
+   "date": "12<sup>th</sup> century<div style=\"displ",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%E5%A4%A7%E7%90%86%E5%9C%8B%E6%8F%8F%E5%B7%A5%E5%BC%B5%E5%8B%9D%E6%BA%AB%E7%95%AB%E6%A2%B5%E5%83%8F-%E7%AC%AC107%E9%96%8B-%E5%8D%97%E6%97%A0%E6%91%A9%E6%A2%A8%E6%94%AF%E4%BD%9B%E6%AF%8D.png/500px-%E5%A4%A7%E7%90%86%E5%9C%8B%E6%8F%8F%E5%B7%A5%E5%BC%B5%E5%8B%9D%E6%BA%AB%E7%95%AB%E6%A2%B5%E5%83%8F-%E7%AC%AC107%E9%96%8B-%E5%8D%97%E6%97%A0%E6%91%A9%E6%A2%A8%E6%94%AF%E4%BD%9B%E6%AF%8D.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/0/08/%E5%A4%A7%E7%90%86%E5%9C%8B%E6%8F%8F%E5%B7%A5%E5%BC%B5%E5%8B%9D%E6%BA%AB%E7%95%AB%E6%A2%B5%E5%83%8F-%E7%AC%AC107%E9%96%8B-%E5%8D%97%E6%97%A0%E6%91%A9%E6%A2%A8%E6%94%AF%E4%BD%9B%E6%AF%8D.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E5%9C%8B%E6%8F%8F%E5%B7%A5%E5%BC%B5%E5%8B%9D%E6%BA%AB%E7%95%AB%E6%A2%B5%E5%83%8F-%E7%AC%AC107%E9%96%8B-%E5%8D%97%E6%97%A0%E6%91%A9%E6%A2%A8%E6%94%AF%E4%BD%9B%E6%AF%8D.png",
+   "q": "Marici China",
+   "n": 24
+  }
+ ],
+ "dizang": [
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Standing Ksitigarbha",
+   "date": "1300–1350",
+   "culture": "Korea, Goryeo dynasty (918–1392)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2025.141/2025.141_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2025.141/2025.141_print.jpg",
+   "page": "https://clevelandart.org/art/2025.141",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Dizang (Kshitigarbha), or \"He Who Encompasses the Earth,\" Seated and Holding a Wish-Bearing Jewel (Chintamani)",
+   "date": "Tang dynasty (618–907), c. 8th century",
+   "culture": "China",
+   "thumb": "https://www.artic.edu/iiif/2/4f686907-d5ec-50b5-2466-d3589e719e79/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/4f686907-d5ec-50b5-2466-d3589e719e79/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/28123",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Self-Portrait",
+   "date": "1878",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/11",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Martin Vanden Bogaert Desjardins",
+   "date": "n.d.",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/111",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Remembrance of Italy",
+   "date": "c. 1866",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Priest and Boy",
+   "date": "n.d.",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/4",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Sunday on La Grande Jatte — 1884",
+   "date": "1884–86, border added 1888–89",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27992",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Fishing Craft near the Cliffs at Collioure",
+   "date": "1878",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/65",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Interior of St. Mark's, Venice",
+   "date": "1869",
+   "culture": "Venice",
+   "thumb": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/9",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "The Fall of the Giants",
+   "date": "1663",
+   "culture": "Italy",
+   "thumb": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/16",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "It Rocks but is Not Sunk",
+   "date": "1854",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/20",
+   "q": "Kshitigarbha"
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Anonymous - Kshitigarbha - 29.160.32 - Metropolitan Museum of Art.jpg",
+   "date": "between 1300 and 1349<div style=\"display",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Anonymous_-_Kshitigarbha_-_29.160.32_-_Metropolitan_Museum_of_Art.jpg/500px-Anonymous_-_Kshitigarbha_-_29.160.32_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/1/11/Anonymous_-_Kshitigarbha_-_29.160.32_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Kshitigarbha_-_29.160.32_-_Metropolitan_Museum_of_Art.jpg",
+   "q": "Kshitigarbha",
+   "n": 11
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Goryeo-Kshitigarbha (Chijang)-late.14c.jpg",
+   "date": "late 14th century",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Goryeo-Kshitigarbha_%28Chijang%29-late.14c.jpg/500px-Goryeo-Kshitigarbha_%28Chijang%29-late.14c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/6/61/Goryeo-Kshitigarbha_%28Chijang%29-late.14c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Goryeo-Kshitigarbha_(Chijang)-late.14c.jpg",
+   "q": "Kshitigarbha",
+   "n": 12
+  },
+  {
+   "src": "Wikimedia Commons (CC0)",
+   "title": "File:Kikuchi Yôsai - Jizô, the Bodhisattva of the Earth Matrix - 11.8645 - MFA Boston.jpg",
+   "date": "Edo period, 1845 (Kôka 2)",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Kikuchi_Y%C3%B4sai_-_Jiz%C3%B4%2C_the_Bodhisattva_of_the_Earth_Matrix_-_11.8645_-_MFA_Boston.jpg/500px-Kikuchi_Y%C3%B4sai_-_Jiz%C3%B4%2C_the_Bodhisattva_of_the_Earth_Matrix_-_11.8645_-_MFA_Boston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kikuchi_Y%C3%B4sai_-_Jiz%C3%B4%2C_the_Bodhisattva_of_the_Earth_Matrix_-_11.8645_-_MFA_Boston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Kikuchi_Y%C3%B4sai_-_Jiz%C3%B4,_the_Bodhisattva_of_the_Earth_Matrix_-_11.8645_-_MFA_Boston.jpg",
+   "q": "Kshitigarbha",
+   "n": 13
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:A small shrine of Jizō or Kṣitigarbha at Shinjuku 新宿 成子子育地蔵尊.jpg",
+   "date": "2021-06-10",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/A_small_shrine_of_Jiz%C5%8D_or_K%E1%B9%A3itigarbha_at_Shinjuku_%E6%96%B0%E5%AE%BF_%E6%88%90%E5%AD%90%E5%AD%90%E8%82%B2%E5%9C%B0%E8%94%B5%E5%B0%8A.jpg/500px-A_small_shrine_of_Jiz%C5%8D_or_K%E1%B9%A3itigarbha_at_Shinjuku_%E6%96%B0%E5%AE%BF_%E6%88%90%E5%AD%90%E5%AD%90%E8%82%B2%E5%9C%B0%E8%94%B5%E5%B0%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/2/28/A_small_shrine_of_Jiz%C5%8D_or_K%E1%B9%A3itigarbha_at_Shinjuku_%E6%96%B0%E5%AE%BF_%E6%88%90%E5%AD%90%E5%AD%90%E8%82%B2%E5%9C%B0%E8%94%B5%E5%B0%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:A_small_shrine_of_Jiz%C5%8D_or_K%E1%B9%A3itigarbha_at_Shinjuku_%E6%96%B0%E5%AE%BF_%E6%88%90%E5%AD%90%E5%AD%90%E8%82%B2%E5%9C%B0%E8%94%B5%E5%B0%8A.jpg",
+   "q": "Dizang",
+   "n": 14
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Ksitigarbha, Yulin cave 25.jpg",
+   "date": "1943",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ksitigarbha%2C_Yulin_cave_25.jpg/500px-Ksitigarbha%2C_Yulin_cave_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ksitigarbha%2C_Yulin_cave_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Ksitigarbha,_Yulin_cave_25.jpg",
+   "q": "Dizang",
+   "n": 15
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:Ksitigarbha Bodhisattva Painting.jpeg",
+   "date": "",
+   "culture": "",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Ksitigarbha_Bodhisattva_Painting.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/0/04/Ksitigarbha_Bodhisattva_Painting.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Ksitigarbha_Bodhisattva_Painting.jpeg",
+   "q": "Dizang",
+   "n": 16
+  },
+  {
+   "src": "Wikimedia Commons (Public domain)",
+   "title": "File:英霊地蔵尊 A syncretic Jizō sculpture featureing Kṣitigarbha and spirits of the war dead 恐山 Mount Osorezan.jpg",
+   "date": "2020-08-07",
+   "culture": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E8%8B%B1%E9%9C%8A%E5%9C%B0%E8%94%B5%E5%B0%8A_A_syncretic_Jiz%C5%8D_sculpture_featureing_K%E1%B9%A3itigarbha_and_spirits_of_the_war_dead_%E6%81%90%E5%B1%B1_Mount_Osorezan.jpg/500px-%E8%8B%B1%E9%9C%8A%E5%9C%B0%E8%94%B5%E5%B0%8A_A_syncretic_Jiz%C5%8D_sculpture_featureing_K%E1%B9%A3itigarbha_and_spirits_of_the_war_dead_%E6%81%90%E5%B1%B1_Mount_Osorezan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E8%8B%B1%E9%9C%8A%E5%9C%B0%E8%94%B5%E5%B0%8A_A_syncretic_Jiz%C5%8D_sculpture_featureing_K%E1%B9%A3itigarbha_and_spirits_of_the_war_dead_%E6%81%90%E5%B1%B1_Mount_Osorezan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%8B%B1%E9%9C%8A%E5%9C%B0%E8%94%B5%E5%B0%8A_A_syncretic_Jiz%C5%8D_sculpture_featureing_K%E1%B9%A3itigarbha_and_spirits_of_the_war_dead_%E6%81%90%E5%B1%B1_Mount_Osorezan.jpg",
+   "q": "Dizang",
+   "n": 17
+  }
+ ],
+ "puxian": [
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Samantabhadra",
+   "date": "1100s",
+   "culture": "China, Southern Song dynasty (1127-1279)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1962.161/1962.161_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1962.161/1962.161_print.jpg",
+   "page": "https://clevelandart.org/art/1962.161",
+   "q": "Samantabhadra",
+   "n": 0
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra (Bodhisattva with Elephant)",
+   "date": "late 1300s",
+   "culture": "China, Fuzhou, Fujian Province, Yuan dynasty (1271-1368)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2009.342.3/2009.342.3_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2009.342.3/2009.342.3_print.jpg",
+   "page": "https://clevelandart.org/art/2009.342.3",
+   "q": "Samantabhadra",
+   "n": 1
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra",
+   "date": "late 1300s",
+   "culture": "China, Fuzhou, Fujian Province, Yuan dynasty (1271-1368)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2009.342/2009.342_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2009.342/2009.342_print.jpg",
+   "page": "https://clevelandart.org/art/2009.342",
+   "q": "Samantabhadra",
+   "n": 2
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra (Buddha)",
+   "date": "late 1300s",
+   "culture": "China, Fuzhou, Fujian Province, Yuan dynasty (1271-1368)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2009.342.2/2009.342.2_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2009.342.2/2009.342.2_print.jpg",
+   "page": "https://clevelandart.org/art/2009.342.2",
+   "q": "Samantabhadra",
+   "n": 3
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra (Bodhisattva with Lion)",
+   "date": "late 1300s",
+   "culture": "China, Fuzhou, Fujian Province, Yuan dynasty (1271-1368)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/2009.342.1/2009.342.1_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/2009.342.1/2009.342.1_print.jpg",
+   "page": "https://clevelandart.org/art/2009.342.1",
+   "q": "Samantabhadra",
+   "n": 4
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Shakyamuni Triad:  Buddha Attended by Manjushri and Samantabhadra",
+   "date": "c. 900",
+   "culture": "China, Tang dynasty (618-907)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1975.92/1975.92_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1975.92/1975.92_print.jpg",
+   "page": "https://clevelandart.org/art/1975.92",
+   "q": "Samantabhadra",
+   "n": 5
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Samantabhadra on an Elephant with Two Attendants",
+   "date": "1392–1910",
+   "culture": "Korea, Joseon dynasty (1392–1910)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1915.219/1915.219_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1915.219/1915.219_print.jpg",
+   "page": "https://clevelandart.org/art/1915.219",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Bodhisattva Samantabhadra purifies the path to enlightenment, with Manjushri, folio 348 (verso) from a Gandavyuha-sutra (Scripture of the Supreme Array)",
+   "date": "1000–1100s",
+   "culture": "Nepal",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1955.49.7.b/1955.49.7.b_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1955.49.7.b/1955.49.7.b_print.jpg",
+   "page": "https://clevelandart.org/art/1955.49.7.b",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Caparisoned Elephant",
+   "date": "c. 1000s",
+   "culture": "China, Liao dynasty (916-1125)",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1980.24/1980.24_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1980.24/1980.24_print.jpg",
+   "page": "https://clevelandart.org/art/1980.24",
+   "q": "Samantabhadra",
+   "n": 8
+  },
+  {
+   "src": "Cleveland Museum of Art (CC0)",
+   "title": "Folio 348 from a Gandavyuha-sutra (Scripture of the Supreme Array): Bodhisattva Manjushri with two forms of Avalokiteshvara (recto); Bodhisattva Samantabhadra purifies the path to enlightenment, with Manjushri (verso)",
+   "date": "1000–1100s",
+   "culture": "Nepal",
+   "thumb": "https://openaccess-cdn.clevelandart.org/1955.49.7/1955.49.7_web.jpg",
+   "full": "https://openaccess-cdn.clevelandart.org/1955.49.7/1955.49.7_print.jpg",
+   "page": "https://clevelandart.org/art/1955.49.7",
+   "q": "Samantabhadra",
+   "n": 9
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Self-Portrait",
+   "date": "1878",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/11",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Martin Vanden Bogaert Desjardins",
+   "date": "n.d.",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/111",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Remembrance of Italy",
+   "date": "c. 1866",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/ab107179-7106-937e-7676-e0263b02e530/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Priest and Boy",
+   "date": "n.d.",
+   "culture": "United States",
+   "thumb": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/4",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "A Sunday on La Grande Jatte — 1884",
+   "date": "1884–86, border added 1888–89",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/27992",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Fishing Craft near the Cliffs at Collioure",
+   "date": "1878",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/6983bf9e-3cd8-c42d-4c91-cd646c97399c/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/65",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Interior of St. Mark's, Venice",
+   "date": "1869",
+   "culture": "Venice",
+   "thumb": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/9",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "The Fall of the Giants",
+   "date": "1663",
+   "culture": "Italy",
+   "thumb": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/16",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "It Rocks but is Not Sunk",
+   "date": "1854",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/20",
+   "q": "Samantabhadra"
+  },
+  {
+   "src": "Art Institute of Chicago (CC0)",
+   "title": "Souvenir of Tuscany",
+   "date": "c. 1845",
+   "culture": "France",
+   "thumb": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/400,/0/default.jpg",
+   "full": "https://www.artic.edu/iiif/2/72cc9b54-7549-dda8-9720-51c36e67ba3b/full/1686,/0/default.jpg",
+   "page": "https://www.artic.edu/artworks/28",
+   "q": "Samantabhadra"
+  }
+ ]
+}

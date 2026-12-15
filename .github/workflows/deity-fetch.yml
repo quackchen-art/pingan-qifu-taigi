@@ -1,0 +1,15 @@
+name: deity-fetch
+on:
+  push:
+    paths: ['deity/fetch.json']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python deity/fetch.py
+      - run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          cd full && git init -q -b deity-full && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm full && git push -qf "$URL" deity-full

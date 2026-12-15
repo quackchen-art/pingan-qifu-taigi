@@ -1,0 +1,61 @@
+name: 台語音檔量產
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: '只重做這些片段 id（逗號分隔，空白＝全部）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install omnivoice huggingface_hub soundfile
+          python -c "from huggingface_hub import snapshot_download; snapshot_download('ga642381/OmniVoice-Taigi-SuiSiann', local_dir='omni')"
+      - env: { ONLY: '${{ github.event.inputs.only }}' }
+        run: |
+          python - <<'PY'
+          import json, os
+          c = json.load(open('manifest.json', encoding='utf-8'))
+          only = [x for x in os.environ.get('ONLY', '').split(',') if x]
+          if only: c = [x for x in c if x['id'] in only]
+          json.dump(c, open('todo.json', 'w', encoding='utf-8'), ensure_ascii=False)
+          print(len(c), 'clips')
+          PY
+          cd omni && python ../tools/gen_clips.py ../todo.json ${{ matrix.shard }} 20 ../out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'clips-${{ matrix.shard }}', path: out/, if-no-files-found: ignore }
+
+  collect:
+    needs: generate
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: new, pattern: 'clips-*', merge-multiple: true }
+      - run: |
+          git fetch --depth 1 origin clips && git worktree add clips origin/clips || mkdir -p clips
+          cp -r new/. clips/ 2>/dev/null || true
+          cp manifest.json clips/
+          cd clips && find . -name '*.ogg' | wc -l && du -sh .
+          git init -q -b clips 2>/dev/null; git checkout -q -B clips
+          git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "clips ${GITHUB_RUN_NUMBER}" \
+            && git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" clips

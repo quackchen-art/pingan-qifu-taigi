@@ -15502,5 +15502,3323 @@
 "han": "",
 "tl": "u̍t.",
 "file": "sy/1777"
+},
+{
+"id": "sy/a3",
+"han": "",
+"tl": "à.",
+"file": "sy/1778"
+},
+{
+"id": "sy/a7",
+"han": "",
+"tl": "ā.",
+"file": "sy/1779"
+},
+{
+"id": "sy/ai7",
+"han": "",
+"tl": "āi.",
+"file": "sy/1780"
+},
+{
+"id": "sy/ak8",
+"han": "",
+"tl": "a̍k.",
+"file": "sy/1781"
+},
+{
+"id": "sy/an7",
+"han": "",
+"tl": "ān.",
+"file": "sy/1782"
+},
+{
+"id": "sy/ang2",
+"han": "",
+"tl": "áng.",
+"file": "sy/1783"
+},
+{
+"id": "sy/ang7",
+"han": "",
+"tl": "āng.",
+"file": "sy/1784"
+},
+{
+"id": "sy/ann3",
+"han": "",
+"tl": "ànn.",
+"file": "sy/1785"
+},
+{
+"id": "sy/at8",
+"han": "",
+"tl": "a̍t.",
+"file": "sy/1786"
+},
+{
+"id": "sy/au7",
+"han": "",
+"tl": "āu.",
+"file": "sy/1787"
+},
+{
+"id": "sy/ba3",
+"han": "",
+"tl": "bà.",
+"file": "sy/1788"
+},
+{
+"id": "sy/bai7",
+"han": "",
+"tl": "bāi.",
+"file": "sy/1789"
+},
+{
+"id": "sy/bak4",
+"han": "",
+"tl": "bak.",
+"file": "sy/1790"
+},
+{
+"id": "sy/ban3",
+"han": "",
+"tl": "bàn.",
+"file": "sy/1791"
+},
+{
+"id": "sy/bang1",
+"han": "",
+"tl": "bang.",
+"file": "sy/1792"
+},
+{
+"id": "sy/bau1",
+"han": "",
+"tl": "bau.",
+"file": "sy/1793"
+},
+{
+"id": "sy/bau3",
+"han": "",
+"tl": "bàu.",
+"file": "sy/1794"
+},
+{
+"id": "sy/be1",
+"han": "",
+"tl": "be.",
+"file": "sy/1795"
+},
+{
+"id": "sy/be3",
+"han": "",
+"tl": "bè.",
+"file": "sy/1796"
+},
+{
+"id": "sy/bi1",
+"han": "",
+"tl": "bi.",
+"file": "sy/1797"
+},
+{
+"id": "sy/bi3",
+"han": "",
+"tl": "bì.",
+"file": "sy/1798"
+},
+{
+"id": "sy/bian1",
+"han": "",
+"tl": "bian.",
+"file": "sy/1799"
+},
+{
+"id": "sy/bian3",
+"han": "",
+"tl": "biàn.",
+"file": "sy/1800"
+},
+{
+"id": "sy/biat4",
+"han": "",
+"tl": "biat.",
+"file": "sy/1801"
+},
+{
+"id": "sy/biau1",
+"han": "",
+"tl": "biau.",
+"file": "sy/1802"
+},
+{
+"id": "sy/biau3",
+"han": "",
+"tl": "biàu.",
+"file": "sy/1803"
+},
+{
+"id": "sy/bik4",
+"han": "",
+"tl": "bik.",
+"file": "sy/1804"
+},
+{
+"id": "sy/bin1",
+"han": "",
+"tl": "bin.",
+"file": "sy/1805"
+},
+{
+"id": "sy/bin3",
+"han": "",
+"tl": "bìn.",
+"file": "sy/1806"
+},
+{
+"id": "sy/bing1",
+"han": "",
+"tl": "bing.",
+"file": "sy/1807"
+},
+{
+"id": "sy/bing3",
+"han": "",
+"tl": "bìng.",
+"file": "sy/1808"
+},
+{
+"id": "sy/bio1",
+"han": "",
+"tl": "bio.",
+"file": "sy/1809"
+},
+{
+"id": "sy/bio3",
+"han": "",
+"tl": "biò.",
+"file": "sy/1810"
+},
+{
+"id": "sy/bit4",
+"han": "",
+"tl": "bit.",
+"file": "sy/1811"
+},
+{
+"id": "sy/biu3",
+"han": "",
+"tl": "biù.",
+"file": "sy/1812"
+},
+{
+"id": "sy/bo3",
+"han": "",
+"tl": "bò.",
+"file": "sy/1813"
+},
+{
+"id": "sy/boo1",
+"han": "",
+"tl": "boo.",
+"file": "sy/1814"
+},
+{
+"id": "sy/boo3",
+"han": "",
+"tl": "bòo.",
+"file": "sy/1815"
+},
+{
+"id": "sy/bu1",
+"han": "",
+"tl": "bu.",
+"file": "sy/1816"
+},
+{
+"id": "sy/bu3",
+"han": "",
+"tl": "bù.",
+"file": "sy/1817"
+},
+{
+"id": "sy/bua2",
+"han": "",
+"tl": "buá.",
+"file": "sy/1818"
+},
+{
+"id": "sy/buan1",
+"han": "",
+"tl": "buan.",
+"file": "sy/1819"
+},
+{
+"id": "sy/buat4",
+"han": "",
+"tl": "buat.",
+"file": "sy/1820"
+},
+{
+"id": "sy/bue1",
+"han": "",
+"tl": "bue.",
+"file": "sy/1821"
+},
+{
+"id": "sy/bue7",
+"han": "",
+"tl": "buē.",
+"file": "sy/1822"
+},
+{
+"id": "sy/bui7",
+"han": "",
+"tl": "buī.",
+"file": "sy/1823"
+},
+{
+"id": "sy/bun1",
+"han": "",
+"tl": "bun.",
+"file": "sy/1824"
+},
+{
+"id": "sy/e7",
+"han": "",
+"tl": "ē.",
+"file": "sy/1825"
+},
+{
+"id": "sy/ga7",
+"han": "",
+"tl": "gā.",
+"file": "sy/1826"
+},
+{
+"id": "sy/gai1",
+"han": "",
+"tl": "gai.",
+"file": "sy/1827"
+},
+{
+"id": "sy/gai3",
+"han": "",
+"tl": "gài.",
+"file": "sy/1828"
+},
+{
+"id": "sy/gak4",
+"han": "",
+"tl": "gak.",
+"file": "sy/1829"
+},
+{
+"id": "sy/gam3",
+"han": "",
+"tl": "gàm.",
+"file": "sy/1830"
+},
+{
+"id": "sy/gan1",
+"han": "",
+"tl": "gan.",
+"file": "sy/1831"
+},
+{
+"id": "sy/gan3",
+"han": "",
+"tl": "gàn.",
+"file": "sy/1832"
+},
+{
+"id": "sy/gang3",
+"han": "",
+"tl": "gàng.",
+"file": "sy/1833"
+},
+{
+"id": "sy/ge2",
+"han": "",
+"tl": "gé.",
+"file": "sy/1834"
+},
+{
+"id": "sy/gi1",
+"han": "",
+"tl": "gi.",
+"file": "sy/1835"
+},
+{
+"id": "sy/gi3",
+"han": "",
+"tl": "gì.",
+"file": "sy/1836"
+},
+{
+"id": "sy/gia2",
+"han": "",
+"tl": "giá.",
+"file": "sy/1837"
+},
+{
+"id": "sy/gia3",
+"han": "",
+"tl": "già.",
+"file": "sy/1838"
+},
+{
+"id": "sy/giam1",
+"han": "",
+"tl": "giam.",
+"file": "sy/1839"
+},
+{
+"id": "sy/giam3",
+"han": "",
+"tl": "giàm.",
+"file": "sy/1840"
+},
+{
+"id": "sy/gian1",
+"han": "",
+"tl": "gian.",
+"file": "sy/1841"
+},
+{
+"id": "sy/gian3",
+"han": "",
+"tl": "giàn.",
+"file": "sy/1842"
+},
+{
+"id": "sy/giang2",
+"han": "",
+"tl": "giáng.",
+"file": "sy/1843"
+},
+{
+"id": "sy/giang7",
+"han": "",
+"tl": "giāng.",
+"file": "sy/1844"
+},
+{
+"id": "sy/giau7",
+"han": "",
+"tl": "giāu.",
+"file": "sy/1845"
+},
+{
+"id": "sy/gik4",
+"han": "",
+"tl": "gik.",
+"file": "sy/1846"
+},
+{
+"id": "sy/gim1",
+"han": "",
+"tl": "gim.",
+"file": "sy/1847"
+},
+{
+"id": "sy/gim3",
+"han": "",
+"tl": "gìm.",
+"file": "sy/1848"
+},
+{
+"id": "sy/gin1",
+"han": "",
+"tl": "gin.",
+"file": "sy/1849"
+},
+{
+"id": "sy/gin3",
+"han": "",
+"tl": "gìn.",
+"file": "sy/1850"
+},
+{
+"id": "sy/ging7",
+"han": "",
+"tl": "gīng.",
+"file": "sy/1851"
+},
+{
+"id": "sy/gio3",
+"han": "",
+"tl": "giò.",
+"file": "sy/1852"
+},
+{
+"id": "sy/giong1",
+"han": "",
+"tl": "giong.",
+"file": "sy/1853"
+},
+{
+"id": "sy/gip4",
+"han": "",
+"tl": "gip.",
+"file": "sy/1854"
+},
+{
+"id": "sy/giu7",
+"han": "",
+"tl": "giū.",
+"file": "sy/1855"
+},
+{
+"id": "sy/go3",
+"han": "",
+"tl": "gò.",
+"file": "sy/1856"
+},
+{
+"id": "sy/gok4",
+"han": "",
+"tl": "gok.",
+"file": "sy/1857"
+},
+{
+"id": "sy/gong3",
+"han": "",
+"tl": "gòng.",
+"file": "sy/1858"
+},
+{
+"id": "sy/goo7",
+"han": "",
+"tl": "gōo.",
+"file": "sy/1859"
+},
+{
+"id": "sy/gu3",
+"han": "",
+"tl": "gù.",
+"file": "sy/1860"
+},
+{
+"id": "sy/guan1",
+"han": "",
+"tl": "guan.",
+"file": "sy/1861"
+},
+{
+"id": "sy/guan3",
+"han": "",
+"tl": "guàn.",
+"file": "sy/1862"
+},
+{
+"id": "sy/guat4",
+"han": "",
+"tl": "guat.",
+"file": "sy/1863"
+},
+{
+"id": "sy/gue3",
+"han": "",
+"tl": "guè.",
+"file": "sy/1864"
+},
+{
+"id": "sy/gui3",
+"han": "",
+"tl": "guì.",
+"file": "sy/1865"
+},
+{
+"id": "sy/ha3",
+"han": "",
+"tl": "hà.",
+"file": "sy/1866"
+},
+{
+"id": "sy/hak4",
+"han": "",
+"tl": "hak.",
+"file": "sy/1867"
+},
+{
+"id": "sy/hann2",
+"han": "",
+"tl": "hánn.",
+"file": "sy/1868"
+},
+{
+"id": "sy/hann3",
+"han": "",
+"tl": "hànn.",
+"file": "sy/1869"
+},
+{
+"id": "sy/hat8",
+"han": "",
+"tl": "ha̍t.",
+"file": "sy/1870"
+},
+{
+"id": "sy/haunn3",
+"han": "",
+"tl": "hàunn.",
+"file": "sy/1871"
+},
+{
+"id": "sy/he3",
+"han": "",
+"tl": "hè.",
+"file": "sy/1872"
+},
+{
+"id": "sy/hi7",
+"han": "",
+"tl": "hī.",
+"file": "sy/1873"
+},
+{
+"id": "sy/hia7",
+"han": "",
+"tl": "hiā.",
+"file": "sy/1874"
+},
+{
+"id": "sy/hiam7",
+"han": "",
+"tl": "hiām.",
+"file": "sy/1875"
+},
+{
+"id": "sy/hiang1",
+"han": "",
+"tl": "hiang.",
+"file": "sy/1876"
+},
+{
+"id": "sy/hiann2",
+"han": "",
+"tl": "hiánn.",
+"file": "sy/1877"
+},
+{
+"id": "sy/hiann7",
+"han": "",
+"tl": "hiānn.",
+"file": "sy/1878"
+},
+{
+"id": "sy/hiap4",
+"han": "",
+"tl": "hiap.",
+"file": "sy/1879"
+},
+{
+"id": "sy/hiau7",
+"han": "",
+"tl": "hiāu.",
+"file": "sy/1880"
+},
+{
+"id": "sy/him7",
+"han": "",
+"tl": "hīm.",
+"file": "sy/1881"
+},
+{
+"id": "sy/hin7",
+"han": "",
+"tl": "hīn.",
+"file": "sy/1882"
+},
+{
+"id": "sy/hing3",
+"han": "",
+"tl": "hìng.",
+"file": "sy/1883"
+},
+{
+"id": "sy/hinn2",
+"han": "",
+"tl": "hínn.",
+"file": "sy/1884"
+},
+{
+"id": "sy/hio2",
+"han": "",
+"tl": "hió.",
+"file": "sy/1885"
+},
+{
+"id": "sy/hio3",
+"han": "",
+"tl": "hiò.",
+"file": "sy/1886"
+},
+{
+"id": "sy/hiok8",
+"han": "",
+"tl": "hio̍k.",
+"file": "sy/1887"
+},
+{
+"id": "sy/hiong2",
+"han": "",
+"tl": "hióng.",
+"file": "sy/1888"
+},
+{
+"id": "sy/hiong7",
+"han": "",
+"tl": "hiōng.",
+"file": "sy/1889"
+},
+{
+"id": "sy/hip8",
+"han": "",
+"tl": "hi̍p.",
+"file": "sy/1890"
+},
+{
+"id": "sy/hiu7",
+"han": "",
+"tl": "hiū.",
+"file": "sy/1891"
+},
+{
+"id": "sy/hm2",
+"han": "",
+"tl": "hḿ.",
+"file": "sy/1892"
+},
+{
+"id": "sy/hm3",
+"han": "",
+"tl": "hm̀.",
+"file": "sy/1893"
+},
+{
+"id": "sy/hng7",
+"han": "",
+"tl": "hn̄g.",
+"file": "sy/1894"
+},
+{
+"id": "sy/ho3",
+"han": "",
+"tl": "hò.",
+"file": "sy/1895"
+},
+{
+"id": "sy/hua2",
+"han": "",
+"tl": "huá.",
+"file": "sy/1896"
+},
+{
+"id": "sy/huai3",
+"han": "",
+"tl": "huài.",
+"file": "sy/1897"
+},
+{
+"id": "sy/huann3",
+"han": "",
+"tl": "huànn.",
+"file": "sy/1898"
+},
+{
+"id": "sy/ian7",
+"han": "",
+"tl": "iān.",
+"file": "sy/1899"
+},
+{
+"id": "sy/iang3",
+"han": "",
+"tl": "iàng.",
+"file": "sy/1900"
+},
+{
+"id": "sy/iat4",
+"han": "",
+"tl": "iat.",
+"file": "sy/1901"
+},
+{
+"id": "sy/iau3",
+"han": "",
+"tl": "iàu.",
+"file": "sy/1902"
+},
+{
+"id": "sy/iaunn7",
+"han": "",
+"tl": "iāunn.",
+"file": "sy/1903"
+},
+{
+"id": "sy/im7",
+"han": "",
+"tl": "īm.",
+"file": "sy/1904"
+},
+{
+"id": "sy/io3",
+"han": "",
+"tl": "iò.",
+"file": "sy/1905"
+},
+{
+"id": "sy/ip8",
+"han": "",
+"tl": "i̍p.",
+"file": "sy/1906"
+},
+{
+"id": "sy/iunn7",
+"han": "",
+"tl": "iūnn.",
+"file": "sy/1907"
+},
+{
+"id": "sy/ji3",
+"han": "",
+"tl": "jì.",
+"file": "sy/1908"
+},
+{
+"id": "sy/jia7",
+"han": "",
+"tl": "jiā.",
+"file": "sy/1909"
+},
+{
+"id": "sy/jiam1",
+"han": "",
+"tl": "jiam.",
+"file": "sy/1910"
+},
+{
+"id": "sy/jiam7",
+"han": "",
+"tl": "jiām.",
+"file": "sy/1911"
+},
+{
+"id": "sy/jian7",
+"han": "",
+"tl": "jiān.",
+"file": "sy/1912"
+},
+{
+"id": "sy/jiang1",
+"han": "",
+"tl": "jiang.",
+"file": "sy/1913"
+},
+{
+"id": "sy/jiap4",
+"han": "",
+"tl": "jiap.",
+"file": "sy/1914"
+},
+{
+"id": "sy/jiat4",
+"han": "",
+"tl": "jiat.",
+"file": "sy/1915"
+},
+{
+"id": "sy/jiau1",
+"han": "",
+"tl": "jiau.",
+"file": "sy/1916"
+},
+{
+"id": "sy/jiau7",
+"han": "",
+"tl": "jiāu.",
+"file": "sy/1917"
+},
+{
+"id": "sy/jim1",
+"han": "",
+"tl": "jim.",
+"file": "sy/1918"
+},
+{
+"id": "sy/jim3",
+"han": "",
+"tl": "jìm.",
+"file": "sy/1919"
+},
+{
+"id": "sy/jin3",
+"han": "",
+"tl": "jìn.",
+"file": "sy/1920"
+},
+{
+"id": "sy/jio3",
+"han": "",
+"tl": "jiò.",
+"file": "sy/1921"
+},
+{
+"id": "sy/jiong3",
+"han": "",
+"tl": "jiòng.",
+"file": "sy/1922"
+},
+{
+"id": "sy/jip4",
+"han": "",
+"tl": "jip.",
+"file": "sy/1923"
+},
+{
+"id": "sy/jit4",
+"han": "",
+"tl": "jit.",
+"file": "sy/1924"
+},
+{
+"id": "sy/jiu7",
+"han": "",
+"tl": "jiū.",
+"file": "sy/1925"
+},
+{
+"id": "sy/ju1",
+"han": "",
+"tl": "ju.",
+"file": "sy/1926"
+},
+{
+"id": "sy/ju3",
+"han": "",
+"tl": "jù.",
+"file": "sy/1927"
+},
+{
+"id": "sy/jua3",
+"han": "",
+"tl": "juà.",
+"file": "sy/1928"
+},
+{
+"id": "sy/jue3",
+"han": "",
+"tl": "juè.",
+"file": "sy/1929"
+},
+{
+"id": "sy/jun3",
+"han": "",
+"tl": "jùn.",
+"file": "sy/1930"
+},
+{
+"id": "sy/ka7",
+"han": "",
+"tl": "kā.",
+"file": "sy/1931"
+},
+{
+"id": "sy/kai7",
+"han": "",
+"tl": "kāi.",
+"file": "sy/1932"
+},
+{
+"id": "sy/kainn7",
+"han": "",
+"tl": "kāinn.",
+"file": "sy/1933"
+},
+{
+"id": "sy/kam7",
+"han": "",
+"tl": "kām.",
+"file": "sy/1934"
+},
+{
+"id": "sy/kan7",
+"han": "",
+"tl": "kān.",
+"file": "sy/1935"
+},
+{
+"id": "sy/kang7",
+"han": "",
+"tl": "kāng.",
+"file": "sy/1936"
+},
+{
+"id": "sy/kann2",
+"han": "",
+"tl": "kánn.",
+"file": "sy/1937"
+},
+{
+"id": "sy/kap8",
+"han": "",
+"tl": "ka̍p.",
+"file": "sy/1938"
+},
+{
+"id": "sy/kat8",
+"han": "",
+"tl": "ka̍t.",
+"file": "sy/1939"
+},
+{
+"id": "sy/ke2",
+"han": "",
+"tl": "ké.",
+"file": "sy/1940"
+},
+{
+"id": "sy/kenn1",
+"han": "",
+"tl": "kenn.",
+"file": "sy/1941"
+},
+{
+"id": "sy/kha7",
+"han": "",
+"tl": "khā.",
+"file": "sy/1942"
+},
+{
+"id": "sy/khai7",
+"han": "",
+"tl": "khāi.",
+"file": "sy/1943"
+},
+{
+"id": "sy/khainn7",
+"han": "",
+"tl": "khāinn.",
+"file": "sy/1944"
+},
+{
+"id": "sy/khak8",
+"han": "",
+"tl": "kha̍k.",
+"file": "sy/1945"
+},
+{
+"id": "sy/kham7",
+"han": "",
+"tl": "khām.",
+"file": "sy/1946"
+},
+{
+"id": "sy/khan2",
+"han": "",
+"tl": "khán.",
+"file": "sy/1947"
+},
+{
+"id": "sy/khan7",
+"han": "",
+"tl": "khān.",
+"file": "sy/1948"
+},
+{
+"id": "sy/khann7",
+"han": "",
+"tl": "khānn.",
+"file": "sy/1949"
+},
+{
+"id": "sy/khau2",
+"han": "",
+"tl": "kháu.",
+"file": "sy/1950"
+},
+{
+"id": "sy/khau7",
+"han": "",
+"tl": "khāu.",
+"file": "sy/1951"
+},
+{
+"id": "sy/khe7",
+"han": "",
+"tl": "khē.",
+"file": "sy/1952"
+},
+{
+"id": "sy/khenn3",
+"han": "",
+"tl": "khènn.",
+"file": "sy/1953"
+},
+{
+"id": "sy/khia3",
+"han": "",
+"tl": "khià.",
+"file": "sy/1954"
+},
+{
+"id": "sy/khiam2",
+"han": "",
+"tl": "khiám.",
+"file": "sy/1955"
+},
+{
+"id": "sy/khian7",
+"han": "",
+"tl": "khiān.",
+"file": "sy/1956"
+},
+{
+"id": "sy/khiang2",
+"han": "",
+"tl": "khiáng.",
+"file": "sy/1957"
+},
+{
+"id": "sy/khiang7",
+"han": "",
+"tl": "khiāng.",
+"file": "sy/1958"
+},
+{
+"id": "sy/khiap8",
+"han": "",
+"tl": "khia̍p.",
+"file": "sy/1959"
+},
+{
+"id": "sy/khiat8",
+"han": "",
+"tl": "khia̍t.",
+"file": "sy/1960"
+},
+{
+"id": "sy/khiau7",
+"han": "",
+"tl": "khiāu.",
+"file": "sy/1961"
+},
+{
+"id": "sy/khik8",
+"han": "",
+"tl": "khi̍k.",
+"file": "sy/1962"
+},
+{
+"id": "sy/khim7",
+"han": "",
+"tl": "khīm.",
+"file": "sy/1963"
+},
+{
+"id": "sy/khin7",
+"han": "",
+"tl": "khīn.",
+"file": "sy/1964"
+},
+{
+"id": "sy/khing7",
+"han": "",
+"tl": "khīng.",
+"file": "sy/1965"
+},
+{
+"id": "sy/khinn7",
+"han": "",
+"tl": "khīnn.",
+"file": "sy/1966"
+},
+{
+"id": "sy/khio2",
+"han": "",
+"tl": "khió.",
+"file": "sy/1967"
+},
+{
+"id": "sy/khiok8",
+"han": "",
+"tl": "khio̍k.",
+"file": "sy/1968"
+},
+{
+"id": "sy/khiong7",
+"han": "",
+"tl": "khiōng.",
+"file": "sy/1969"
+},
+{
+"id": "sy/khiu7",
+"han": "",
+"tl": "khiū.",
+"file": "sy/1970"
+},
+{
+"id": "sy/khiunn3",
+"han": "",
+"tl": "khiùnn.",
+"file": "sy/1971"
+},
+{
+"id": "sy/khng2",
+"han": "",
+"tl": "khńg.",
+"file": "sy/1972"
+},
+{
+"id": "sy/khng7",
+"han": "",
+"tl": "khn̄g.",
+"file": "sy/1973"
+},
+{
+"id": "sy/kho7",
+"han": "",
+"tl": "khō.",
+"file": "sy/1974"
+},
+{
+"id": "sy/khoo7",
+"han": "",
+"tl": "khōo.",
+"file": "sy/1975"
+},
+{
+"id": "sy/khu2",
+"han": "",
+"tl": "khú.",
+"file": "sy/1976"
+},
+{
+"id": "sy/khua2",
+"han": "",
+"tl": "khuá.",
+"file": "sy/1977"
+},
+{
+"id": "sy/khua7",
+"han": "",
+"tl": "khuā.",
+"file": "sy/1978"
+},
+{
+"id": "sy/khuai2",
+"han": "",
+"tl": "khuái.",
+"file": "sy/1979"
+},
+{
+"id": "sy/khuan7",
+"han": "",
+"tl": "khuān.",
+"file": "sy/1980"
+},
+{
+"id": "sy/khuat8",
+"han": "",
+"tl": "khua̍t.",
+"file": "sy/1981"
+},
+{
+"id": "sy/khue2",
+"han": "",
+"tl": "khué.",
+"file": "sy/1982"
+},
+{
+"id": "sy/khue7",
+"han": "",
+"tl": "khuē.",
+"file": "sy/1983"
+},
+{
+"id": "sy/khui7",
+"han": "",
+"tl": "khuī.",
+"file": "sy/1984"
+},
+{
+"id": "sy/khun7",
+"han": "",
+"tl": "khūn.",
+"file": "sy/1985"
+},
+{
+"id": "sy/khut8",
+"han": "",
+"tl": "khu̍t.",
+"file": "sy/1986"
+},
+{
+"id": "sy/kia3",
+"han": "",
+"tl": "kià.",
+"file": "sy/1987"
+},
+{
+"id": "sy/kiam7",
+"han": "",
+"tl": "kiām.",
+"file": "sy/1988"
+},
+{
+"id": "sy/kiann1",
+"han": "",
+"tl": "kiann.",
+"file": "sy/1989"
+},
+{
+"id": "sy/kiann7",
+"han": "",
+"tl": "kiānn.",
+"file": "sy/1990"
+},
+{
+"id": "sy/kiap8",
+"han": "",
+"tl": "kia̍p.",
+"file": "sy/1991"
+},
+{
+"id": "sy/kinn2",
+"han": "",
+"tl": "kínn.",
+"file": "sy/1992"
+},
+{
+"id": "sy/kinn7",
+"han": "",
+"tl": "kīnn.",
+"file": "sy/1993"
+},
+{
+"id": "sy/kio2",
+"han": "",
+"tl": "kió.",
+"file": "sy/1994"
+},
+{
+"id": "sy/kio7",
+"han": "",
+"tl": "kiō.",
+"file": "sy/1995"
+},
+{
+"id": "sy/kiong3",
+"han": "",
+"tl": "kiòng.",
+"file": "sy/1996"
+},
+{
+"id": "sy/kiunn7",
+"han": "",
+"tl": "kiūnn.",
+"file": "sy/1997"
+},
+{
+"id": "sy/kng1",
+"han": "",
+"tl": "kng.",
+"file": "sy/1998"
+},
+{
+"id": "sy/kong7",
+"han": "",
+"tl": "kōng.",
+"file": "sy/1999"
+},
+{
+"id": "sy/konn7",
+"han": "",
+"tl": "kōnn.",
+"file": "sy/2000"
+},
+{
+"id": "sy/kuai7",
+"han": "",
+"tl": "kuāi.",
+"file": "sy/2001"
+},
+{
+"id": "sy/kuainn1",
+"han": "",
+"tl": "kuainn.",
+"file": "sy/2002"
+},
+{
+"id": "sy/kuann3",
+"han": "",
+"tl": "kuànn.",
+"file": "sy/2003"
+},
+{
+"id": "sy/kuat8",
+"han": "",
+"tl": "kua̍t.",
+"file": "sy/2004"
+},
+{
+"id": "sy/kue1",
+"han": "",
+"tl": "kue.",
+"file": "sy/2005"
+},
+{
+"id": "sy/lai3",
+"han": "",
+"tl": "lài.",
+"file": "sy/2006"
+},
+{
+"id": "sy/lam1",
+"han": "",
+"tl": "lam.",
+"file": "sy/2007"
+},
+{
+"id": "sy/lan3",
+"han": "",
+"tl": "làn.",
+"file": "sy/2008"
+},
+{
+"id": "sy/lang3",
+"han": "",
+"tl": "làng.",
+"file": "sy/2009"
+},
+{
+"id": "sy/lap4",
+"han": "",
+"tl": "lap.",
+"file": "sy/2010"
+},
+{
+"id": "sy/lau7",
+"han": "",
+"tl": "lāu.",
+"file": "sy/2011"
+},
+{
+"id": "sy/le1",
+"han": "",
+"tl": "le.",
+"file": "sy/2012"
+},
+{
+"id": "sy/li1",
+"han": "",
+"tl": "li.",
+"file": "sy/2013"
+},
+{
+"id": "sy/liang3",
+"han": "",
+"tl": "liàng.",
+"file": "sy/2014"
+},
+{
+"id": "sy/liat4",
+"han": "",
+"tl": "liat.",
+"file": "sy/2015"
+},
+{
+"id": "sy/liau1",
+"han": "",
+"tl": "liau.",
+"file": "sy/2016"
+},
+{
+"id": "sy/liau3",
+"han": "",
+"tl": "liàu.",
+"file": "sy/2017"
+},
+{
+"id": "sy/lim7",
+"han": "",
+"tl": "līm.",
+"file": "sy/2018"
+},
+{
+"id": "sy/lin1",
+"han": "",
+"tl": "lin.",
+"file": "sy/2019"
+},
+{
+"id": "sy/lin3",
+"han": "",
+"tl": "lìn.",
+"file": "sy/2020"
+},
+{
+"id": "sy/ling1",
+"han": "",
+"tl": "ling.",
+"file": "sy/2021"
+},
+{
+"id": "sy/ling3",
+"han": "",
+"tl": "lìng.",
+"file": "sy/2022"
+},
+{
+"id": "sy/liok4",
+"han": "",
+"tl": "liok.",
+"file": "sy/2023"
+},
+{
+"id": "sy/liong1",
+"han": "",
+"tl": "liong.",
+"file": "sy/2024"
+},
+{
+"id": "sy/lip4",
+"han": "",
+"tl": "lip.",
+"file": "sy/2025"
+},
+{
+"id": "sy/lit4",
+"han": "",
+"tl": "lit.",
+"file": "sy/2026"
+},
+{
+"id": "sy/lo7",
+"han": "",
+"tl": "lō.",
+"file": "sy/2027"
+},
+{
+"id": "sy/loo3",
+"han": "",
+"tl": "lòo.",
+"file": "sy/2028"
+},
+{
+"id": "sy/lua3",
+"han": "",
+"tl": "luà.",
+"file": "sy/2029"
+},
+{
+"id": "sy/luan1",
+"han": "",
+"tl": "luan.",
+"file": "sy/2030"
+},
+{
+"id": "sy/luan3",
+"han": "",
+"tl": "luàn.",
+"file": "sy/2031"
+},
+{
+"id": "sy/luat4",
+"han": "",
+"tl": "luat.",
+"file": "sy/2032"
+},
+{
+"id": "sy/lue1",
+"han": "",
+"tl": "lue.",
+"file": "sy/2033"
+},
+{
+"id": "sy/lue3",
+"han": "",
+"tl": "luè.",
+"file": "sy/2034"
+},
+{
+"id": "sy/lun1",
+"han": "",
+"tl": "lun.",
+"file": "sy/2035"
+},
+{
+"id": "sy/lun3",
+"han": "",
+"tl": "lùn.",
+"file": "sy/2036"
+},
+{
+"id": "sy/m1",
+"han": "",
+"tl": "m.",
+"file": "sy/2037"
+},
+{
+"id": "sy/m3",
+"han": "",
+"tl": "m̀.",
+"file": "sy/2038"
+},
+{
+"id": "sy/ma3",
+"han": "",
+"tl": "mà.",
+"file": "sy/2039"
+},
+{
+"id": "sy/mai3",
+"han": "",
+"tl": "mài.",
+"file": "sy/2040"
+},
+{
+"id": "sy/mau3",
+"han": "",
+"tl": "màu.",
+"file": "sy/2041"
+},
+{
+"id": "sy/me2",
+"han": "",
+"tl": "mé.",
+"file": "sy/2042"
+},
+{
+"id": "sy/me7",
+"han": "",
+"tl": "mē.",
+"file": "sy/2043"
+},
+{
+"id": "sy/mi1",
+"han": "",
+"tl": "mi.",
+"file": "sy/2044"
+},
+{
+"id": "sy/mia7",
+"han": "",
+"tl": "miā.",
+"file": "sy/2045"
+},
+{
+"id": "sy/moo3",
+"han": "",
+"tl": "mòo.",
+"file": "sy/2046"
+},
+{
+"id": "sy/mua7",
+"han": "",
+"tl": "muā.",
+"file": "sy/2047"
+},
+{
+"id": "sy/mue3",
+"han": "",
+"tl": "muè.",
+"file": "sy/2048"
+},
+{
+"id": "sy/mui1",
+"han": "",
+"tl": "mui.",
+"file": "sy/2049"
+},
+{
+"id": "sy/mui7",
+"han": "",
+"tl": "muī.",
+"file": "sy/2050"
+},
+{
+"id": "sy/na1",
+"han": "",
+"tl": "na.",
+"file": "sy/2051"
+},
+{
+"id": "sy/nai1",
+"han": "",
+"tl": "nai.",
+"file": "sy/2052"
+},
+{
+"id": "sy/nai3",
+"han": "",
+"tl": "nài.",
+"file": "sy/2053"
+},
+{
+"id": "sy/nau2",
+"han": "",
+"tl": "náu.",
+"file": "sy/2054"
+},
+{
+"id": "sy/nau3",
+"han": "",
+"tl": "nàu.",
+"file": "sy/2055"
+},
+{
+"id": "sy/ne2",
+"han": "",
+"tl": "né.",
+"file": "sy/2056"
+},
+{
+"id": "sy/ne7",
+"han": "",
+"tl": "nē.",
+"file": "sy/2057"
+},
+{
+"id": "sy/ng1",
+"han": "",
+"tl": "ng.",
+"file": "sy/2058"
+},
+{
+"id": "sy/ng7",
+"han": "",
+"tl": "n̄g.",
+"file": "sy/2059"
+},
+{
+"id": "sy/nga1",
+"han": "",
+"tl": "nga.",
+"file": "sy/2060"
+},
+{
+"id": "sy/nga3",
+"han": "",
+"tl": "ngà.",
+"file": "sy/2061"
+},
+{
+"id": "sy/ngai3",
+"han": "",
+"tl": "ngài.",
+"file": "sy/2062"
+},
+{
+"id": "sy/ngau1",
+"han": "",
+"tl": "ngau.",
+"file": "sy/2063"
+},
+{
+"id": "sy/ngau3",
+"han": "",
+"tl": "ngàu.",
+"file": "sy/2064"
+},
+{
+"id": "sy/nge2",
+"han": "",
+"tl": "ngé.",
+"file": "sy/2065"
+},
+{
+"id": "sy/ngi3",
+"han": "",
+"tl": "ngì.",
+"file": "sy/2066"
+},
+{
+"id": "sy/ngiau7",
+"han": "",
+"tl": "ngiāu.",
+"file": "sy/2067"
+},
+{
+"id": "sy/ngiu1",
+"han": "",
+"tl": "ngiu.",
+"file": "sy/2068"
+},
+{
+"id": "sy/ngoo1",
+"han": "",
+"tl": "ngoo.",
+"file": "sy/2069"
+},
+{
+"id": "sy/ngoo3",
+"han": "",
+"tl": "ngòo.",
+"file": "sy/2070"
+},
+{
+"id": "sy/ni7",
+"han": "",
+"tl": "nī.",
+"file": "sy/2071"
+},
+{
+"id": "sy/nia1",
+"han": "",
+"tl": "nia.",
+"file": "sy/2072"
+},
+{
+"id": "sy/niau7",
+"han": "",
+"tl": "niāu.",
+"file": "sy/2073"
+},
+{
+"id": "sy/niu7",
+"han": "",
+"tl": "niū.",
+"file": "sy/2074"
+},
+{
+"id": "sy/nng2",
+"han": "",
+"tl": "ńng.",
+"file": "sy/2075"
+},
+{
+"id": "sy/nng7",
+"han": "",
+"tl": "n̄ng.",
+"file": "sy/2076"
+},
+{
+"id": "sy/no1",
+"han": "",
+"tl": "no.",
+"file": "sy/2077"
+},
+{
+"id": "sy/noo3",
+"han": "",
+"tl": "nòo.",
+"file": "sy/2078"
+},
+{
+"id": "sy/nua1",
+"han": "",
+"tl": "nua.",
+"file": "sy/2079"
+},
+{
+"id": "sy/o7",
+"han": "",
+"tl": "ō.",
+"file": "sy/2080"
+},
+{
+"id": "sy/ok8",
+"han": "",
+"tl": "o̍k.",
+"file": "sy/2081"
+},
+{
+"id": "sy/om3",
+"han": "",
+"tl": "òm.",
+"file": "sy/2082"
+},
+{
+"id": "sy/ong3",
+"han": "",
+"tl": "òng.",
+"file": "sy/2083"
+},
+{
+"id": "sy/onn2",
+"han": "",
+"tl": "ónn.",
+"file": "sy/2084"
+},
+{
+"id": "sy/onn7",
+"han": "",
+"tl": "ōnn.",
+"file": "sy/2085"
+},
+{
+"id": "sy/oo7",
+"han": "",
+"tl": "ōo.",
+"file": "sy/2086"
+},
+{
+"id": "sy/pai1",
+"han": "",
+"tl": "pai.",
+"file": "sy/2087"
+},
+{
+"id": "sy/pak4",
+"han": "",
+"tl": "pak.",
+"file": "sy/2088"
+},
+{
+"id": "sy/pan3",
+"han": "",
+"tl": "pàn.",
+"file": "sy/2089"
+},
+{
+"id": "sy/pang3",
+"han": "",
+"tl": "pàng.",
+"file": "sy/2090"
+},
+{
+"id": "sy/pat8",
+"han": "",
+"tl": "pa̍t.",
+"file": "sy/2091"
+},
+{
+"id": "sy/pau3",
+"han": "",
+"tl": "pàu.",
+"file": "sy/2092"
+},
+{
+"id": "sy/pe1",
+"han": "",
+"tl": "pe.",
+"file": "sy/2093"
+},
+{
+"id": "sy/penn7",
+"han": "",
+"tl": "pēnn.",
+"file": "sy/2094"
+},
+{
+"id": "sy/pha2",
+"han": "",
+"tl": "phá.",
+"file": "sy/2095"
+},
+{
+"id": "sy/phai2",
+"han": "",
+"tl": "phái.",
+"file": "sy/2096"
+},
+{
+"id": "sy/phainn3",
+"han": "",
+"tl": "phàinn.",
+"file": "sy/2097"
+},
+{
+"id": "sy/phan2",
+"han": "",
+"tl": "phán.",
+"file": "sy/2098"
+},
+{
+"id": "sy/phan7",
+"han": "",
+"tl": "phān.",
+"file": "sy/2099"
+},
+{
+"id": "sy/phang1",
+"han": "",
+"tl": "phang.",
+"file": "sy/2100"
+},
+{
+"id": "sy/phang7",
+"han": "",
+"tl": "phāng.",
+"file": "sy/2101"
+},
+{
+"id": "sy/phann2",
+"han": "",
+"tl": "phánn.",
+"file": "sy/2102"
+},
+{
+"id": "sy/phenn3",
+"han": "",
+"tl": "phènn.",
+"file": "sy/2103"
+},
+{
+"id": "sy/phi7",
+"han": "",
+"tl": "phī.",
+"file": "sy/2104"
+},
+{
+"id": "sy/phia2",
+"han": "",
+"tl": "phiá.",
+"file": "sy/2105"
+},
+{
+"id": "sy/phia3",
+"han": "",
+"tl": "phià.",
+"file": "sy/2106"
+},
+{
+"id": "sy/phiak4",
+"han": "",
+"tl": "phiak.",
+"file": "sy/2107"
+},
+{
+"id": "sy/phian2",
+"han": "",
+"tl": "phián.",
+"file": "sy/2108"
+},
+{
+"id": "sy/phian7",
+"han": "",
+"tl": "phiān.",
+"file": "sy/2109"
+},
+{
+"id": "sy/phiann7",
+"han": "",
+"tl": "phiānn.",
+"file": "sy/2110"
+},
+{
+"id": "sy/phiat8",
+"han": "",
+"tl": "phia̍t.",
+"file": "sy/2111"
+},
+{
+"id": "sy/phiau2",
+"han": "",
+"tl": "phiáu.",
+"file": "sy/2112"
+},
+{
+"id": "sy/phiau7",
+"han": "",
+"tl": "phiāu.",
+"file": "sy/2113"
+},
+{
+"id": "sy/phik8",
+"han": "",
+"tl": "phi̍k.",
+"file": "sy/2114"
+},
+{
+"id": "sy/phin1",
+"han": "",
+"tl": "phin.",
+"file": "sy/2115"
+},
+{
+"id": "sy/phin7",
+"han": "",
+"tl": "phīn.",
+"file": "sy/2116"
+},
+{
+"id": "sy/phing2",
+"han": "",
+"tl": "phíng.",
+"file": "sy/2117"
+},
+{
+"id": "sy/phing7",
+"han": "",
+"tl": "phīng.",
+"file": "sy/2118"
+},
+{
+"id": "sy/phinn3",
+"han": "",
+"tl": "phìnn.",
+"file": "sy/2119"
+},
+{
+"id": "sy/phio7",
+"han": "",
+"tl": "phiō.",
+"file": "sy/2120"
+},
+{
+"id": "sy/phit8",
+"han": "",
+"tl": "phi̍t.",
+"file": "sy/2121"
+},
+{
+"id": "sy/pho7",
+"han": "",
+"tl": "phō.",
+"file": "sy/2122"
+},
+{
+"id": "sy/phong1",
+"han": "",
+"tl": "phong.",
+"file": "sy/2123"
+},
+{
+"id": "sy/phu1",
+"han": "",
+"tl": "phu.",
+"file": "sy/2124"
+},
+{
+"id": "sy/phu3",
+"han": "",
+"tl": "phù.",
+"file": "sy/2125"
+},
+{
+"id": "sy/phua3",
+"han": "",
+"tl": "phuà.",
+"file": "sy/2126"
+},
+{
+"id": "sy/phuan3",
+"han": "",
+"tl": "phuàn.",
+"file": "sy/2127"
+},
+{
+"id": "sy/phuann2",
+"han": "",
+"tl": "phuánn.",
+"file": "sy/2128"
+},
+{
+"id": "sy/phuann7",
+"han": "",
+"tl": "phuānn.",
+"file": "sy/2129"
+},
+{
+"id": "sy/phuat8",
+"han": "",
+"tl": "phua̍t.",
+"file": "sy/2130"
+},
+{
+"id": "sy/phue2",
+"han": "",
+"tl": "phué.",
+"file": "sy/2131"
+},
+{
+"id": "sy/phue7",
+"han": "",
+"tl": "phuē.",
+"file": "sy/2132"
+},
+{
+"id": "sy/phui2",
+"han": "",
+"tl": "phuí.",
+"file": "sy/2133"
+},
+{
+"id": "sy/phun7",
+"han": "",
+"tl": "phūn.",
+"file": "sy/2134"
+},
+{
+"id": "sy/phut8",
+"han": "",
+"tl": "phu̍t.",
+"file": "sy/2135"
+},
+{
+"id": "sy/piak8",
+"han": "",
+"tl": "pia̍k.",
+"file": "sy/2136"
+},
+{
+"id": "sy/piang2",
+"han": "",
+"tl": "piáng.",
+"file": "sy/2137"
+},
+{
+"id": "sy/piann1",
+"han": "",
+"tl": "piann.",
+"file": "sy/2138"
+},
+{
+"id": "sy/piau7",
+"han": "",
+"tl": "piāu.",
+"file": "sy/2139"
+},
+{
+"id": "sy/pin7",
+"han": "",
+"tl": "pīn.",
+"file": "sy/2140"
+},
+{
+"id": "sy/pinn3",
+"han": "",
+"tl": "pìnn.",
+"file": "sy/2141"
+},
+{
+"id": "sy/pio3",
+"han": "",
+"tl": "piò.",
+"file": "sy/2142"
+},
+{
+"id": "sy/pit8",
+"han": "",
+"tl": "pi̍t.",
+"file": "sy/2143"
+},
+{
+"id": "sy/piu7",
+"han": "",
+"tl": "piū.",
+"file": "sy/2144"
+},
+{
+"id": "sy/png7",
+"han": "",
+"tl": "pn̄g.",
+"file": "sy/2145"
+},
+{
+"id": "sy/pong2",
+"han": "",
+"tl": "póng.",
+"file": "sy/2146"
+},
+{
+"id": "sy/pu7",
+"han": "",
+"tl": "pū.",
+"file": "sy/2147"
+},
+{
+"id": "sy/pua2",
+"han": "",
+"tl": "puá.",
+"file": "sy/2148"
+},
+{
+"id": "sy/puan2",
+"han": "",
+"tl": "puán.",
+"file": "sy/2149"
+},
+{
+"id": "sy/puann3",
+"han": "",
+"tl": "puànn.",
+"file": "sy/2150"
+},
+{
+"id": "sy/pui2",
+"han": "",
+"tl": "puí.",
+"file": "sy/2151"
+},
+{
+"id": "sy/sa7",
+"han": "",
+"tl": "sā.",
+"file": "sy/2152"
+},
+{
+"id": "sy/sai2",
+"han": "",
+"tl": "sái.",
+"file": "sy/2153"
+},
+{
+"id": "sy/sak8",
+"han": "",
+"tl": "sa̍k.",
+"file": "sy/2154"
+},
+{
+"id": "sy/sam7",
+"han": "",
+"tl": "sām.",
+"file": "sy/2155"
+},
+{
+"id": "sy/san7",
+"han": "",
+"tl": "sān.",
+"file": "sy/2156"
+},
+{
+"id": "sy/sann2",
+"han": "",
+"tl": "sánn.",
+"file": "sy/2157"
+},
+{
+"id": "sy/sann7",
+"han": "",
+"tl": "sānn.",
+"file": "sy/2158"
+},
+{
+"id": "sy/sap8",
+"han": "",
+"tl": "sa̍p.",
+"file": "sy/2159"
+},
+{
+"id": "sy/sat8",
+"han": "",
+"tl": "sa̍t.",
+"file": "sy/2160"
+},
+{
+"id": "sy/sau2",
+"han": "",
+"tl": "sáu.",
+"file": "sy/2161"
+},
+{
+"id": "sy/sau7",
+"han": "",
+"tl": "sāu.",
+"file": "sy/2162"
+},
+{
+"id": "sy/si3",
+"han": "",
+"tl": "sì.",
+"file": "sy/2163"
+},
+{
+"id": "sy/siam7",
+"han": "",
+"tl": "siām.",
+"file": "sy/2164"
+},
+{
+"id": "sy/siang1",
+"han": "",
+"tl": "siang.",
+"file": "sy/2165"
+},
+{
+"id": "sy/siann7",
+"han": "",
+"tl": "siānn.",
+"file": "sy/2166"
+},
+{
+"id": "sy/sim3",
+"han": "",
+"tl": "sìm.",
+"file": "sy/2167"
+},
+{
+"id": "sy/sin2",
+"han": "",
+"tl": "sín.",
+"file": "sy/2168"
+},
+{
+"id": "sy/sio3",
+"han": "",
+"tl": "siò.",
+"file": "sy/2169"
+},
+{
+"id": "sy/siong3",
+"han": "",
+"tl": "siòng.",
+"file": "sy/2170"
+},
+{
+"id": "sy/siunn7",
+"han": "",
+"tl": "siūnn.",
+"file": "sy/2171"
+},
+{
+"id": "sy/sng7",
+"han": "",
+"tl": "sn̄g.",
+"file": "sy/2172"
+},
+{
+"id": "sy/so7",
+"han": "",
+"tl": "sō.",
+"file": "sy/2173"
+},
+{
+"id": "sy/song7",
+"han": "",
+"tl": "sōng.",
+"file": "sy/2174"
+},
+{
+"id": "sy/soo7",
+"han": "",
+"tl": "sōo.",
+"file": "sy/2175"
+},
+{
+"id": "sy/suainn3",
+"han": "",
+"tl": "suàinn.",
+"file": "sy/2176"
+},
+{
+"id": "sy/suann2",
+"han": "",
+"tl": "suánn.",
+"file": "sy/2177"
+},
+{
+"id": "sy/suat8",
+"han": "",
+"tl": "sua̍t.",
+"file": "sy/2178"
+},
+{
+"id": "sy/sue2",
+"han": "",
+"tl": "sué.",
+"file": "sy/2179"
+},
+{
+"id": "sy/sue7",
+"han": "",
+"tl": "suē.",
+"file": "sy/2180"
+},
+{
+"id": "sy/ta2",
+"han": "",
+"tl": "tá.",
+"file": "sy/2181"
+},
+{
+"id": "sy/ta7",
+"han": "",
+"tl": "tā.",
+"file": "sy/2182"
+},
+{
+"id": "sy/tainn1",
+"han": "",
+"tl": "tainn.",
+"file": "sy/2183"
+},
+{
+"id": "sy/tak4",
+"han": "",
+"tl": "tak.",
+"file": "sy/2184"
+},
+{
+"id": "sy/tan2",
+"han": "",
+"tl": "tán.",
+"file": "sy/2185"
+},
+{
+"id": "sy/tang7",
+"han": "",
+"tl": "tāng.",
+"file": "sy/2186"
+},
+{
+"id": "sy/tann1",
+"han": "",
+"tl": "tann.",
+"file": "sy/2187"
+},
+{
+"id": "sy/tat4",
+"han": "",
+"tl": "tat.",
+"file": "sy/2188"
+},
+{
+"id": "sy/tenn2",
+"han": "",
+"tl": "ténn.",
+"file": "sy/2189"
+},
+{
+"id": "sy/tha2",
+"han": "",
+"tl": "thá.",
+"file": "sy/2190"
+},
+{
+"id": "sy/tham2",
+"han": "",
+"tl": "thám.",
+"file": "sy/2191"
+},
+{
+"id": "sy/than7",
+"han": "",
+"tl": "thān.",
+"file": "sy/2192"
+},
+{
+"id": "sy/thang7",
+"han": "",
+"tl": "thāng.",
+"file": "sy/2193"
+},
+{
+"id": "sy/thann7",
+"han": "",
+"tl": "thānn.",
+"file": "sy/2194"
+},
+{
+"id": "sy/thap8",
+"han": "",
+"tl": "tha̍p.",
+"file": "sy/2195"
+},
+{
+"id": "sy/that8",
+"han": "",
+"tl": "tha̍t.",
+"file": "sy/2196"
+},
+{
+"id": "sy/thau7",
+"han": "",
+"tl": "thāu.",
+"file": "sy/2197"
+},
+{
+"id": "sy/thenn2",
+"han": "",
+"tl": "thénn.",
+"file": "sy/2198"
+},
+{
+"id": "sy/thia2",
+"han": "",
+"tl": "thiá.",
+"file": "sy/2199"
+},
+{
+"id": "sy/thiam3",
+"han": "",
+"tl": "thiàm.",
+"file": "sy/2200"
+},
+{
+"id": "sy/thian7",
+"han": "",
+"tl": "thiān.",
+"file": "sy/2201"
+},
+{
+"id": "sy/thiann3",
+"han": "",
+"tl": "thiànn.",
+"file": "sy/2202"
+},
+{
+"id": "sy/thiat8",
+"han": "",
+"tl": "thia̍t.",
+"file": "sy/2203"
+},
+{
+"id": "sy/thik8",
+"han": "",
+"tl": "thi̍k.",
+"file": "sy/2204"
+},
+{
+"id": "sy/thim7",
+"han": "",
+"tl": "thīm.",
+"file": "sy/2205"
+},
+{
+"id": "sy/thin3",
+"han": "",
+"tl": "thìn.",
+"file": "sy/2206"
+},
+{
+"id": "sy/thing7",
+"han": "",
+"tl": "thīng.",
+"file": "sy/2207"
+},
+{
+"id": "sy/thinn3",
+"han": "",
+"tl": "thìnn.",
+"file": "sy/2208"
+},
+{
+"id": "sy/thiok8",
+"han": "",
+"tl": "thio̍k.",
+"file": "sy/2209"
+},
+{
+"id": "sy/thiong1",
+"han": "",
+"tl": "thiong.",
+"file": "sy/2210"
+},
+{
+"id": "sy/thiong7",
+"han": "",
+"tl": "thiōng.",
+"file": "sy/2211"
+},
+{
+"id": "sy/thiu7",
+"han": "",
+"tl": "thiū.",
+"file": "sy/2212"
+},
+{
+"id": "sy/thng2",
+"han": "",
+"tl": "thńg.",
+"file": "sy/2213"
+},
+{
+"id": "sy/tho7",
+"han": "",
+"tl": "thō.",
+"file": "sy/2214"
+},
+{
+"id": "sy/thoo1",
+"han": "",
+"tl": "thoo.",
+"file": "sy/2215"
+},
+{
+"id": "sy/thoo7",
+"han": "",
+"tl": "thōo.",
+"file": "sy/2216"
+},
+{
+"id": "sy/thu1",
+"han": "",
+"tl": "thu.",
+"file": "sy/2217"
+},
+{
+"id": "sy/thua2",
+"han": "",
+"tl": "thuá.",
+"file": "sy/2218"
+},
+{
+"id": "sy/thua3",
+"han": "",
+"tl": "thuà.",
+"file": "sy/2219"
+},
+{
+"id": "sy/thuan7",
+"han": "",
+"tl": "thuān.",
+"file": "sy/2220"
+},
+{
+"id": "sy/thuann1",
+"han": "",
+"tl": "thuann.",
+"file": "sy/2221"
+},
+{
+"id": "sy/thuat8",
+"han": "",
+"tl": "thua̍t.",
+"file": "sy/2222"
+},
+{
+"id": "sy/thui7",
+"han": "",
+"tl": "thuī.",
+"file": "sy/2223"
+},
+{
+"id": "sy/thut8",
+"han": "",
+"tl": "thu̍t.",
+"file": "sy/2224"
+},
+{
+"id": "sy/tia3",
+"han": "",
+"tl": "tià.",
+"file": "sy/2225"
+},
+{
+"id": "sy/tia7",
+"han": "",
+"tl": "tiā.",
+"file": "sy/2226"
+},
+{
+"id": "sy/tiak4",
+"han": "",
+"tl": "tiak.",
+"file": "sy/2227"
+},
+{
+"id": "sy/tian3",
+"han": "",
+"tl": "tiàn.",
+"file": "sy/2228"
+},
+{
+"id": "sy/tiann7",
+"han": "",
+"tl": "tiānn.",
+"file": "sy/2229"
+},
+{
+"id": "sy/tiau2",
+"han": "",
+"tl": "tiáu.",
+"file": "sy/2230"
+},
+{
+"id": "sy/tim2",
+"han": "",
+"tl": "tím.",
+"file": "sy/2231"
+},
+{
+"id": "sy/tin2",
+"han": "",
+"tl": "tín.",
+"file": "sy/2232"
+},
+{
+"id": "sy/tin7",
+"han": "",
+"tl": "tīn.",
+"file": "sy/2233"
+},
+{
+"id": "sy/tinn7",
+"han": "",
+"tl": "tīnn.",
+"file": "sy/2234"
+},
+{
+"id": "sy/tio2",
+"han": "",
+"tl": "tió.",
+"file": "sy/2235"
+},
+{
+"id": "sy/tio3",
+"han": "",
+"tl": "tiò.",
+"file": "sy/2236"
+},
+{
+"id": "sy/tiong2",
+"han": "",
+"tl": "tióng.",
+"file": "sy/2237"
+},
+{
+"id": "sy/tit4",
+"han": "",
+"tl": "tit.",
+"file": "sy/2238"
+},
+{
+"id": "sy/tiunn7",
+"han": "",
+"tl": "tiūnn.",
+"file": "sy/2239"
+},
+{
+"id": "sy/tng7",
+"han": "",
+"tl": "tn̄g.",
+"file": "sy/2240"
+},
+{
+"id": "sy/tom7",
+"han": "",
+"tl": "tōm.",
+"file": "sy/2241"
+},
+{
+"id": "sy/tsa2",
+"han": "",
+"tl": "tsá.",
+"file": "sy/2242"
+},
+{
+"id": "sy/tsa7",
+"han": "",
+"tl": "tsā.",
+"file": "sy/2243"
+},
+{
+"id": "sy/tsai2",
+"han": "",
+"tl": "tsái.",
+"file": "sy/2244"
+},
+{
+"id": "sy/tsainn1",
+"han": "",
+"tl": "tsainn.",
+"file": "sy/2245"
+},
+{
+"id": "sy/tsak4",
+"han": "",
+"tl": "tsak.",
+"file": "sy/2246"
+},
+{
+"id": "sy/tsam1",
+"han": "",
+"tl": "tsam.",
+"file": "sy/2247"
+},
+{
+"id": "sy/tsan7",
+"han": "",
+"tl": "tsān.",
+"file": "sy/2248"
+},
+{
+"id": "sy/tsang2",
+"han": "",
+"tl": "tsáng.",
+"file": "sy/2249"
+},
+{
+"id": "sy/tsang7",
+"han": "",
+"tl": "tsāng.",
+"file": "sy/2250"
+},
+{
+"id": "sy/tsann2",
+"han": "",
+"tl": "tsánn.",
+"file": "sy/2251"
+},
+{
+"id": "sy/tsap4",
+"han": "",
+"tl": "tsap.",
+"file": "sy/2252"
+},
+{
+"id": "sy/tsat8",
+"han": "",
+"tl": "tsa̍t.",
+"file": "sy/2253"
+},
+{
+"id": "sy/tsau3",
+"han": "",
+"tl": "tsàu.",
+"file": "sy/2254"
+},
+{
+"id": "sy/tse2",
+"han": "",
+"tl": "tsé.",
+"file": "sy/2255"
+},
+{
+"id": "sy/tsha3",
+"han": "",
+"tl": "tshà.",
+"file": "sy/2256"
+},
+{
+"id": "sy/tshai7",
+"han": "",
+"tl": "tshāi.",
+"file": "sy/2257"
+},
+{
+"id": "sy/tsham7",
+"han": "",
+"tl": "tshām.",
+"file": "sy/2258"
+},
+{
+"id": "sy/tshan2",
+"han": "",
+"tl": "tshán.",
+"file": "sy/2259"
+},
+{
+"id": "sy/tshan7",
+"han": "",
+"tl": "tshān.",
+"file": "sy/2260"
+},
+{
+"id": "sy/tshang2",
+"han": "",
+"tl": "tsháng.",
+"file": "sy/2261"
+},
+{
+"id": "sy/tshang7",
+"han": "",
+"tl": "tshāng.",
+"file": "sy/2262"
+},
+{
+"id": "sy/tshat8",
+"han": "",
+"tl": "tsha̍t.",
+"file": "sy/2263"
+},
+{
+"id": "sy/tshe7",
+"han": "",
+"tl": "tshē.",
+"file": "sy/2264"
+},
+{
+"id": "sy/tshenn1",
+"han": "",
+"tl": "tshenn.",
+"file": "sy/2265"
+},
+{
+"id": "sy/tshia2",
+"han": "",
+"tl": "tshiá.",
+"file": "sy/2266"
+},
+{
+"id": "sy/tshia7",
+"han": "",
+"tl": "tshiā.",
+"file": "sy/2267"
+},
+{
+"id": "sy/tshiak4",
+"han": "",
+"tl": "tshiak.",
+"file": "sy/2268"
+},
+{
+"id": "sy/tshiam7",
+"han": "",
+"tl": "tshiām.",
+"file": "sy/2269"
+},
+{
+"id": "sy/tshian7",
+"han": "",
+"tl": "tshiān.",
+"file": "sy/2270"
+},
+{
+"id": "sy/tshiang2",
+"han": "",
+"tl": "tshiáng.",
+"file": "sy/2271"
+},
+{
+"id": "sy/tshiann1",
+"han": "",
+"tl": "tshiann.",
+"file": "sy/2272"
+},
+{
+"id": "sy/tshiap8",
+"han": "",
+"tl": "tshia̍p.",
+"file": "sy/2273"
+},
+{
+"id": "sy/tshiat8",
+"han": "",
+"tl": "tshia̍t.",
+"file": "sy/2274"
+},
+{
+"id": "sy/tshiau7",
+"han": "",
+"tl": "tshiāu.",
+"file": "sy/2275"
+},
+{
+"id": "sy/tshim7",
+"han": "",
+"tl": "tshīm.",
+"file": "sy/2276"
+},
+{
+"id": "sy/tshin2",
+"han": "",
+"tl": "tshín.",
+"file": "sy/2277"
+},
+{
+"id": "sy/tshin7",
+"han": "",
+"tl": "tshīn.",
+"file": "sy/2278"
+},
+{
+"id": "sy/tshing7",
+"han": "",
+"tl": "tshīng.",
+"file": "sy/2279"
+},
+{
+"id": "sy/tshinn7",
+"han": "",
+"tl": "tshīnn.",
+"file": "sy/2280"
+},
+{
+"id": "sy/tshio2",
+"han": "",
+"tl": "tshió.",
+"file": "sy/2281"
+},
+{
+"id": "sy/tshio3",
+"han": "",
+"tl": "tshiò.",
+"file": "sy/2282"
+},
+{
+"id": "sy/tshiong7",
+"han": "",
+"tl": "tshiōng.",
+"file": "sy/2283"
+},
+{
+"id": "sy/tship8",
+"han": "",
+"tl": "tshi̍p.",
+"file": "sy/2284"
+},
+{
+"id": "sy/tshit8",
+"han": "",
+"tl": "tshi̍t.",
+"file": "sy/2285"
+},
+{
+"id": "sy/tshiu7",
+"han": "",
+"tl": "tshiū.",
+"file": "sy/2286"
+},
+{
+"id": "sy/tshng7",
+"han": "",
+"tl": "tshn̄g.",
+"file": "sy/2287"
+},
+{
+"id": "sy/tsho7",
+"han": "",
+"tl": "tshō.",
+"file": "sy/2288"
+},
+{
+"id": "sy/tshong2",
+"han": "",
+"tl": "tshóng.",
+"file": "sy/2289"
+},
+{
+"id": "sy/tshong7",
+"han": "",
+"tl": "tshōng.",
+"file": "sy/2290"
+},
+{
+"id": "sy/tshoo7",
+"han": "",
+"tl": "tshōo.",
+"file": "sy/2291"
+},
+{
+"id": "sy/tshua2",
+"han": "",
+"tl": "tshuá.",
+"file": "sy/2292"
+},
+{
+"id": "sy/tshuan7",
+"han": "",
+"tl": "tshuān.",
+"file": "sy/2293"
+},
+{
+"id": "sy/tshuang2",
+"han": "",
+"tl": "tshuáng.",
+"file": "sy/2294"
+},
+{
+"id": "sy/tshuann2",
+"han": "",
+"tl": "tshuánn.",
+"file": "sy/2295"
+},
+{
+"id": "sy/tshuann7",
+"han": "",
+"tl": "tshuānn.",
+"file": "sy/2296"
+},
+{
+"id": "sy/tshue3",
+"han": "",
+"tl": "tshuè.",
+"file": "sy/2297"
+},
+{
+"id": "sy/tshui7",
+"han": "",
+"tl": "tshuī.",
+"file": "sy/2298"
+},
+{
+"id": "sy/tshun7",
+"han": "",
+"tl": "tshūn.",
+"file": "sy/2299"
+},
+{
+"id": "sy/tshut8",
+"han": "",
+"tl": "tshu̍t.",
+"file": "sy/2300"
+},
+{
+"id": "sy/tsia1",
+"han": "",
+"tl": "tsia.",
+"file": "sy/2301"
+},
+{
+"id": "sy/tsia7",
+"han": "",
+"tl": "tsiā.",
+"file": "sy/2302"
+},
+{
+"id": "sy/tsiam2",
+"han": "",
+"tl": "tsiám.",
+"file": "sy/2303"
+},
+{
+"id": "sy/tsiang7",
+"han": "",
+"tl": "tsiāng.",
+"file": "sy/2304"
+},
+{
+"id": "sy/tsiann1",
+"han": "",
+"tl": "tsiann.",
+"file": "sy/2305"
+},
+{
+"id": "sy/tsiau2",
+"han": "",
+"tl": "tsiáu.",
+"file": "sy/2306"
+},
+{
+"id": "sy/tsiau7",
+"han": "",
+"tl": "tsiāu.",
+"file": "sy/2307"
+},
+{
+"id": "sy/tsim7",
+"han": "",
+"tl": "tsīm.",
+"file": "sy/2308"
+},
+{
+"id": "sy/tsio2",
+"han": "",
+"tl": "tsió.",
+"file": "sy/2309"
+},
+{
+"id": "sy/tsio3",
+"han": "",
+"tl": "tsiò.",
+"file": "sy/2310"
+},
+{
+"id": "sy/tsiok8",
+"han": "",
+"tl": "tsio̍k.",
+"file": "sy/2311"
+},
+{
+"id": "sy/tsiunn7",
+"han": "",
+"tl": "tsiūnn.",
+"file": "sy/2312"
+},
+{
+"id": "sy/tsng7",
+"han": "",
+"tl": "tsn̄g.",
+"file": "sy/2313"
+},
+{
+"id": "sy/tsua1",
+"han": "",
+"tl": "tsua.",
+"file": "sy/2314"
+},
+{
+"id": "sy/tsua3",
+"han": "",
+"tl": "tsuà.",
+"file": "sy/2315"
+},
+{
+"id": "sy/tsuainn3",
+"han": "",
+"tl": "tsuàinn.",
+"file": "sy/2316"
+},
+{
+"id": "sy/tsuann1",
+"han": "",
+"tl": "tsuann.",
+"file": "sy/2317"
+},
+{
+"id": "sy/tsuann3",
+"han": "",
+"tl": "tsuànn.",
+"file": "sy/2318"
+},
+{
+"id": "sy/tsue2",
+"han": "",
+"tl": "tsué.",
+"file": "sy/2319"
+},
+{
+"id": "sy/tsui2",
+"han": "",
+"tl": "tsuí.",
+"file": "sy/2320"
+},
+{
+"id": "sy/tu3",
+"han": "",
+"tl": "tù.",
+"file": "sy/2321"
+},
+{
+"id": "sy/tua2",
+"han": "",
+"tl": "tuá.",
+"file": "sy/2322"
+},
+{
+"id": "sy/tue2",
+"han": "",
+"tl": "tué.",
+"file": "sy/2323"
+},
+{
+"id": "sy/tui2",
+"han": "",
+"tl": "tuí.",
+"file": "sy/2324"
+},
+{
+"id": "sy/tut4",
+"han": "",
+"tl": "tut.",
+"file": "sy/2325"
+},
+{
+"id": "sy/ua7",
+"han": "",
+"tl": "uā.",
+"file": "sy/2326"
+},
+{
+"id": "sy/uai7",
+"han": "",
+"tl": "uāi.",
+"file": "sy/2327"
+},
+{
+"id": "sy/uang7",
+"han": "",
+"tl": "uāng.",
+"file": "sy/2328"
+},
+{
+"id": "sy/uann3",
+"han": "",
+"tl": "uànn.",
+"file": "sy/2329"
+},
+{
+"id": "sy/ue2",
+"han": "",
+"tl": "ué.",
+"file": "sy/2330"
 }
 ]

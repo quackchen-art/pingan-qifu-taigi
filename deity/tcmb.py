@@ -10,7 +10,29 @@ def get(url, binary=False):
         except Exception as e: err = e; time.sleep(3)
     print('fail', url[:120], err)
 os.makedirs('tc', exist_ok=True)
-data = get('https://tcmbdata.culture.tw/opendata/dataSet/culture?subject=CULTURE_AND_RELIGION')
+doc = get('https://tcmbdata.culture.tw/v3/api-docs') or {}
+pp = {}
+for path, ops in (doc.get('paths') or {}).items():
+    if 'culture' in path.lower():
+        for m, op in ops.items():
+            print('API', path, m, [(p.get('name'), p.get('in')) for p in op.get('parameters', [])])
+            pp[path] = [p.get('name') for p in op.get('parameters', [])]
+names = pp.get('/opendata/dataSet/culture', [])
+print('params', names)
+import urllib.parse
+rows = []
+pk = next((n for n in names if n.lower() in ('page', 'pageno', 'pagenum', 'offset', 'start')), 'page')
+sk = next((n for n in names if n.lower() in ('size', 'limit', 'pagesize', 'rows', 'perpage')), 'size')
+for pg in range(0, 400):
+    d = get('https://tcmbdata.culture.tw/opendata/dataSet/culture?' + urllib.parse.urlencode({'subject': 'CULTURE_AND_RELIGION', pk: pg if pk != 'offset' else pg * 500, sk: 500}))
+    r = (d or {}).get('rows') or []
+    if pg == 0: print('total', (d or {}).get('total'), 'first page rows', len(r))
+    if not r: break
+    if rows and r[0].get('id') == rows[0].get('id'): print('paging not working'); break
+    rows += r
+    if len(rows) >= ((d or {}).get('total') or 0): break
+print('collected', len(rows))
+data = {'rows': rows}
 print(type(data), (list(data.keys())[:20] if isinstance(data, dict) else len(data or [])))
 print(json.dumps(data, ensure_ascii=False)[:2000])
 def find_list(d):

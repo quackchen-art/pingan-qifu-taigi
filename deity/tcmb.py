@@ -45,9 +45,9 @@ def find_list(d):
 items = find_list(data)
 print('items', len(items))
 if items: print(json.dumps(items[0], ensure_ascii=False)[:1500])
-lic_ok = lambda s: any(k in (s or '') for k in ('公眾領域', 'PDM', 'CC0', 'CC BY 4', 'CC BY-SA', '政府資料開放', 'OGDL', 'CC BY 3', '姓名標示 4', '姓名標示-相同方式分享'))
+lic_ok = lambda s: (s or '').strip() in ('CC BY', 'CC BY-SA', 'PDM', 'CC0', 'OGDL') or any(k in (s or '') for k in ('公眾領域', 'PDM', 'CC0', 'CC BY 4', 'CC BY-SA', '政府資料開放', 'OGDL', 'CC BY 3', '姓名標示 4', '姓名標示-相同方式分享'))
 lic_bad = lambda s: any(k in (s or '') for k in ('NC', '非商業', 'ND', '禁止改作', '僅限'))
-Q = {'tudi': ['土地公', '福德正神', '土地'], 'chenghuang': ['城隍'], 'yuelao': ['月老', '月下老人'], 'zhusheng': ['註生娘娘', '註生'],
+Q = {'yuelao2': ['月老', '月下老', '姻緣'], 'zhuyi2': ['朱衣', '魁星', '文昌'], 'chenghuang2': ['城隍爺', '城隍神像', '城隍尊神', '城隍'], 'baosheng2': ['保生大帝神像', '保生大帝像', '大道公神像'], 'zhusheng2': ['註生娘娘', '註生'], 'tudi2': ['福德正神像', '土地公像', '土地公神像', '福德正神'], 'tudi': ['土地公', '福德正神', '土地'], 'chenghuang': ['城隍'], 'yuelao': ['月老', '月下老人'], 'zhusheng': ['註生娘娘', '註生'],
      'zhuyi': ['朱衣'], 'baosheng': ['保生大帝', '大道公', '吳真人'], 'confucius': ['孔子', '至聖先師'], 'linshui': ['臨水夫人', '陳靖姑', '順天聖母'],
      'fulushou': ['福祿壽', '三星'], 'mazu': ['媽祖', '天上聖母']}
 font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 16)
@@ -67,9 +67,9 @@ for key, words in Q.items():
         imgs = [i.get('url') if isinstance(i, dict) else i for i in imgs]
         imgs = [i for i in imgs if i]
         if imgs: hits.append({'title': it.get('title'), 'lic': lic, 'img': imgs[0], 'url': it.get('tcmbUrl') or it.get('originalUrl'), 'dept': it.get('createDept')})
-    hits = hits[:30]; tiles = []
+    hits = [h for h in hits if any(x in (h['title'] or '') for x in ('像', '神', '尊'))][:36]; tiles = []
     for i, h in enumerate(hits):
-        b = get(h['img'], binary=True)
+        b = get(urllib.parse.quote(h['img'], safe=':/'), binary=True)
         if not b: continue
         try: im = Image.open(io.BytesIO(b)).convert('RGB'); h['size'] = im.size; im.thumbnail((300, 300))
         except Exception: continue

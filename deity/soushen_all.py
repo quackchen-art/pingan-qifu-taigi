@@ -24,7 +24,7 @@ for q in QS:
         for pg in (j.get('query') or {}).get('pages', {}).values():
             ii = (pg.get('imageinfo') or [{}])[0]; md = ii.get('extmetadata') or {}
             items[pg['title']] = {'url': ii.get('url'), 'lic': (md.get('LicenseShortName') or {}).get('value', ''), 'size': [ii.get('width'), ii.get('height')], 'page': ii.get('descriptionurl')}
-        if 'continue' in j and len(items) < 1500: cont = {'gsroffset': j['continue']['gsroffset'], 'continue': j['continue']['continue']}
+        if 'continue' in j and len(items) < 1500: cont = dict(j['continue'])
         else: break
 print(len(items))
 for i, (t, v) in enumerate(sorted(items.items())):

@@ -8,11 +8,23 @@ permissions:
 jobs:
   search:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3] }
     steps:
       - uses: actions/checkout@v4
       - run: pip install pillow
-      - run: python deity/search.py
+      - run: timeout 40m python deity/search.py ${{ matrix.shard }} 4 || true
+      - uses: actions/upload-artifact@v4
+        with: { name: 'cands-${{ matrix.shard }}', path: out/, if-no-files-found: ignore }
+  collect:
+    needs: search
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: out, pattern: 'cands-*', merge-multiple: true }
       - run: |
           URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
           cd out && git init -q -b deity-cands && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "candidates" && git push -qf "$URL" deity-cands

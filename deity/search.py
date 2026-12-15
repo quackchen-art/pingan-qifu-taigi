@@ -3,16 +3,19 @@
 import json, os, io, urllib.parse, urllib.request, time
 from PIL import Image, ImageDraw, ImageFont
 
+import sys
 Q = json.load(open('deity/queries.json', encoding='utf-8'))
+SH, NSH = int(sys.argv[1]), int(sys.argv[2])
+Q = [d for i, d in enumerate(Q) if i % NSH == SH]
 UA = {'User-Agent': 'PinganQifu/1.0 (https://github.com/quackchen-art/pingan-qifu-taigi)'}
 os.makedirs('out', exist_ok=True)
 
 
-def get(url, binary=False, tries=3):
+def get(url, binary=False, tries=2):
     err = None
     for _ in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15) as r:
                 b = r.read()
                 return b if binary else json.loads(b)
         except Exception as e:
@@ -35,7 +38,7 @@ def cleveland(q):
 
 def met(q):
     j = get('https://collectionapi.metmuseum.org/public/collection/v1/search?' + urllib.parse.urlencode({'q': q, 'hasImages': 'true'}))
-    for oid in ((j or {}).get('objectIDs') or [])[:14]:
+    for oid in ((j or {}).get('objectIDs') or [])[:8]:
         o = get('https://collectionapi.metmuseum.org/public/collection/v1/objects/%d' % oid)
         if o and o.get('isPublicDomain') and o.get('primaryImageSmall'):
             yield {'src': 'The Metropolitan Museum of Art (CC0)', 'title': o.get('title'), 'date': o.get('objectDate'),
@@ -115,4 +118,4 @@ for d in Q:
             sheet.paste(t, ((k % cols) * 300, (k // cols) * 330))
         sheet.save('out/%s.jpg' % key, quality=80)
     summary[key] = cands
-    json.dump(summary, open('out/candidates.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(summary, open('out/candidates-%d.json' % SH, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

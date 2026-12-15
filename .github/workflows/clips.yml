@@ -52,10 +52,9 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: new, pattern: 'clips-*', merge-multiple: true }
       - run: |
-          git fetch --depth 1 origin clips && git worktree add clips origin/clips || mkdir -p clips
+          URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone -q --depth 1 -b clips "$URL" clips || (mkdir -p clips && cd clips && git init -q -b clips)
           cp -r new/. clips/ 2>/dev/null || true
           cp manifest.json clips/
-          cd clips && find . -name '*.ogg' | wc -l && du -sh .
-          git init -q -b clips 2>/dev/null; git checkout -q -B clips
-          git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "clips ${GITHUB_RUN_NUMBER}" \
-            && git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" clips
+          cd clips && echo "ogg: $(find . -name '*.ogg' | wc -l)" && du -sh --exclude=.git .
+          git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "clips ${GITHUB_RUN_NUMBER}" && git push -q "$URL" clips

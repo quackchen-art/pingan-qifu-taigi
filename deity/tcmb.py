@@ -11,7 +11,16 @@ def get(url, binary=False):
     print('fail', url[:120], err)
 os.makedirs('tc', exist_ok=True)
 data = get('https://tcmbdata.culture.tw/opendata/dataSet/culture?subject=CULTURE_AND_RELIGION')
-items = data if isinstance(data, list) else (data or {}).get('data') or (data or {}).get('items') or []
+print(type(data), (list(data.keys())[:20] if isinstance(data, dict) else len(data or [])))
+print(json.dumps(data, ensure_ascii=False)[:2000])
+def find_list(d):
+    if isinstance(d, list): return d
+    if isinstance(d, dict):
+        for v in d.values():
+            r = find_list(v)
+            if r: return r
+    return []
+items = find_list(data)
 print('items', len(items))
 if items: print(json.dumps(items[0], ensure_ascii=False)[:1500])
 lic_ok = lambda s: any(k in (s or '') for k in ('公眾領域', 'PDM', 'CC0', 'CC BY 4', 'CC BY-SA', '政府資料開放', 'OGDL', 'CC BY 3', '姓名標示 4', '姓名標示-相同方式分享'))

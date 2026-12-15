@@ -28,7 +28,7 @@ for q in QS:
         else: break
 print(len(items))
 for i, (t, v) in enumerate(sorted(items.items())):
-    if not v['url'] or not v['url'].lower().endswith(('.jpg', '.jpeg', '.png')) or (v['size'][0] or 0) * (v['size'][1] or 0) > 40e6: continue
+    if not v['url'] or not v['url'].split('?')[0].lower().endswith(('.jpg', '.jpeg', '.png', '.tif', '.tiff')) or (v['size'][0] or 0) * (v['size'][1] or 0) > 40e6: continue
     time.sleep(0.3)
     b = get(v['url'], binary=True)
     if b:

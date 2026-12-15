@@ -1,0 +1,15 @@
+name: pdfpages
+on:
+  push:
+    paths: ['deity/pdf_books.json', 'deity/pdf_pages.py']
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install pillow && python deity/pdf_pages.py
+      - run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          cd pp && git init -q -b pdfpages && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm pp && git push -qf "$URL" pdfpages

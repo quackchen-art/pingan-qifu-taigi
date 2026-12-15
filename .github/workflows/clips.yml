@@ -44,6 +44,8 @@ jobs:
           pre = os.environ.get('PREFIX', '')
           if not pre and not only and os.path.exists('run.txt'):
               pre = open('run.txt', encoding='utf-8').read().strip()
+              if ',' in pre: only, pre = set(pre.split(',')), ''
+          if only: c = [x for x in c if x['id'] in only]
           if pre: c = [x for x in c if x['id'].startswith(pre)]
           json.dump(c, open('todo.json', 'w', encoding='utf-8'), ensure_ascii=False)
           print(len(c), 'clips')

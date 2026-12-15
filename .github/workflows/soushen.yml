@@ -1,7 +1,7 @@
 name: soushen
 on:
   push:
-    paths: ['deity/soushen_all.py']
+    paths: ['deity/soushen_all.py', 'deity/more_queries.json']
 permissions:
   contents: write
 jobs:
@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python deity/soushen_all.py
+      - run: pip install pillow && python deity/soushen_all.py
       - run: |
           URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
           cd ss && git init -q -b soushen && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm ss && git push -qf "$URL" soushen

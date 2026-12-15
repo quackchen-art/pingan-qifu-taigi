@@ -7,6 +7,10 @@ on:
         description: '只重做這些片段 id（逗號分隔，空白＝全部）'
         required: false
         default: ''
+      prefix:
+        description: '只做這個開頭的片段（例如 sy/），空白＝全部'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -28,13 +32,15 @@ jobs:
           pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
           pip install omnivoice huggingface_hub soundfile
           python -c "from huggingface_hub import snapshot_download; snapshot_download('ga642381/OmniVoice-Taigi-SuiSiann', local_dir='omni')"
-      - env: { ONLY: '${{ github.event.inputs.only }}' }
+      - env: { ONLY: '${{ github.event.inputs.only }}', PREFIX: '${{ github.event.inputs.prefix }}' }
         run: |
           python - <<'PY'
           import json, os
           c = json.load(open('manifest.json', encoding='utf-8'))
           only = [x for x in os.environ.get('ONLY', '').split(',') if x]
           if only: c = [x for x in c if x['id'] in only]
+          pre = os.environ.get('PREFIX', '')
+          if pre: c = [x for x in c if x['id'].startswith(pre)]
           json.dump(c, open('todo.json', 'w', encoding='utf-8'), ensure_ascii=False)
           print(len(c), 'clips')
           PY

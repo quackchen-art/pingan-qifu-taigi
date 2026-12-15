@@ -1,0 +1,793 @@
+{
+ "shennong": [
+  {
+   "id": "dvptpjt4",
+   "title": "Chinese woodcut, Famous medical figures: Shen Nong",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039313/info.json",
+   "q": "Shen Nong",
+   "n": 0
+  },
+  {
+   "id": "mt4dwgya",
+   "title": "C19 Chinese paintings of famous physicians: Shen Nong",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039823/info.json",
+   "q": "Shen Nong",
+   "n": 1
+  },
+  {
+   "id": "qwp3z7md",
+   "title": "C19 Chinese paintings of famous physicians: Feng Gang",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039826/info.json",
+   "q": "Shen Nong",
+   "n": 2
+  },
+  {
+   "id": "rmth7ycv",
+   "title": "C19 Chinese paintings of famous physicians: Grand Tutor Dou",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039828/info.json",
+   "q": "Shen Nong",
+   "n": 3
+  },
+  {
+   "id": "em6s5m63",
+   "title": "Acupuncture prohibitions, Chinese woodcut, Ming period",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0034738/info.json",
+   "q": "Shen Nong",
+   "n": 4
+  },
+  {
+   "id": "b8mwyymb",
+   "title": "Duruo (Pollia japonica), medicinal plant. Chinese, 1655",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0034691/info.json",
+   "q": "Shen Nong",
+   "n": 5
+  },
+  {
+   "id": "a5329p67",
+   "title": "C19 Chinese paintings of famous physicians: Zhang Zhongjing",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039825/info.json",
+   "q": "Shen Nong",
+   "n": 6
+  },
+  {
+   "id": "wnsryf8h",
+   "title": "C19 Chinese paintings of famous physicians: Lei Gong",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039824/info.json",
+   "q": "Shen Nong",
+   "n": 7
+  },
+  {
+   "id": "kdanyy5a",
+   "title": "C19 Chinese paintings of famous physicians: Liu Dongbin",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039827/info.json",
+   "q": "Shen Nong",
+   "n": 8
+  },
+  {
+   "id": "gptb4tdn",
+   "title": "First edition of Bencao Gangmu; Chinese, 1590",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039328/info.json",
+   "q": "Shen Nong",
+   "n": 9
+  },
+  {
+   "id": "t7xkbab6",
+   "title": "Chinese woodcut, Famous medical figures: Zhang Zhongjing",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039319/info.json",
+   "q": "Shen Nong",
+   "n": 10
+  },
+  {
+   "id": "mqyhwuzz",
+   "title": "Chinese woodcut, Famous medical figures: The Yellow Emperor",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039314/info.json",
+   "q": "Shen Nong",
+   "n": 11
+  }
+ ],
+ "huatuo": [
+  {
+   "id": "vf59szzv",
+   "title": "Chinese woodcut, Famous medical figures: Portrait of Hua Tuo",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039320/info.json",
+   "q": "Hua Tuo",
+   "n": 0
+  },
+  {
+   "id": "cx4rkcjy",
+   "title": "The warrior Guan Yu plays at 'go' (board game) while the surgeon Hua T'o operates on his arm. Colour woodcut by Kuniyoshi, 1853.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046645ER/info.json",
+   "q": "Hua Tuo",
+   "n": 1
+  },
+  {
+   "id": "nkeqjdh4",
+   "title": "The warrior Guan Yu plays at 'go' (board game) while the surgeon Hua T'o operates on his arm. Colour woodcut by Kuniyoshi, 1853.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046645EL/info.json",
+   "q": "Hua Tuo",
+   "n": 2
+  },
+  {
+   "id": "snqm36ax",
+   "title": "The warrior Guan Yu plays at 'go' (board game) while the surgeon Hua T'o operates on his arm. Colour woodcut by Kuniyoshi, 1853.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0033043/info.json",
+   "q": "Hua Tuo",
+   "n": 3
+  },
+  {
+   "id": "z9qgumt7",
+   "title": "The warrior Guan Yu plays at 'go' (board game) while the surgeon Hua T'o operates on his arm. Colour woodcut by Kuniyoshi, 1853.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0033024/info.json",
+   "q": "Hua Tuo",
+   "n": 4
+  },
+  {
+   "id": "gs8drxee",
+   "title": "Internal visualisation chart: Location of mingmen",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038699/info.json",
+   "q": "Hua Tuo",
+   "n": 5
+  },
+  {
+   "id": "w3vajfbv",
+   "title": "Internal visualisation chart: Various organs, front view",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038695/info.json",
+   "q": "Hua Tuo",
+   "n": 6
+  },
+  {
+   "id": "hwgpsdu8",
+   "title": "Internal visualisation chart: Various organs, back view",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038696/info.json",
+   "q": "Hua Tuo",
+   "n": 7
+  },
+  {
+   "id": "j3hyu6pb",
+   "title": "Internal visualisation chart: Position of qihai and diaphragm",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038697/info.json",
+   "q": "Hua Tuo",
+   "n": 8
+  },
+  {
+   "id": "zj84dq42",
+   "title": "Internal visualisation chart: Intestinal system",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038698/info.json",
+   "q": "Hua Tuo",
+   "n": 9
+  },
+  {
+   "id": "bbemesrz",
+   "title": "Chinese woodcut: Play of the five creatures, 2 - The Bear",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038958/info.json",
+   "q": "Hua Tuo",
+   "n": 10
+  },
+  {
+   "id": "d4gdjqwt",
+   "title": "Chinese woodcut: Play of the five creatures, 3 - The Deer",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038959/info.json",
+   "q": "Hua Tuo",
+   "n": 11
+  },
+  {
+   "id": "k7k978gg",
+   "title": "Chinese woodcut: Play of the five creatures, 4 - The Ape",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038960/info.json",
+   "q": "Hua Tuo",
+   "n": 12
+  },
+  {
+   "id": "fdhg9u2d",
+   "title": "Chinese woodcut: Play of the five creatures, 5 - The Bird",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038961/info.json",
+   "q": "Hua Tuo",
+   "n": 13
+  },
+  {
+   "id": "n6ggrpt9",
+   "title": "Chinese woodcut: Play of the five creatures, 1 - The Tiger",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0038957/info.json",
+   "q": "Hua Tuo",
+   "n": 14
+  }
+ ],
+ "baosheng": [],
+ "tudi": [
+  {
+   "id": "x33s2rsb",
+   "title": "Chinese festival of Tu-Ti (the Earth God): men and women are shown celebrating beside a shrine, accompanied by a group of musicians. Ink drawing, China, 18--?.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046734/info.json",
+   "q": "Earth God China",
+   "n": 0
+  },
+  {
+   "id": "mapty5j3",
+   "title": "Chinese festival of Tu-Ti (the Earth God): a group of men are shown playing a game beside a shrine, accompanied by three others playing drums, watched by a woman and two children. Ink drawing, China, 18--?.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046733/info.json",
+   "q": "Earth God China",
+   "n": 1
+  },
+  {
+   "id": "n3vr3arb",
+   "title": "Kuan Ti, the Chinese god of war, with two attendants. Woodcut, 1850/1900 (?).",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046775/info.json",
+   "q": "god of the soil Chinese",
+   "n": 2
+  },
+  {
+   "id": "f29qxxsf",
+   "title": "A Chinese procession of musicians, in honour of the god of spring. Ink drawing, China, 18--?.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046742/info.json",
+   "q": "god of the soil Chinese",
+   "n": 3
+  },
+  {
+   "id": "mtmtcjt8",
+   "title": "Wanshou, the astral god of longevity . Watercolour and embroidery by a Chinese artist or artists.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018370/info.json",
+   "q": "god of the soil Chinese",
+   "n": 4
+  },
+  {
+   "id": "vch6usmc",
+   "title": "Wanshou, the astral god of longevity . Watercolour and embroidery by a Chinese artist or artists.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018371/info.json",
+   "q": "god of the soil Chinese",
+   "n": 5
+  },
+  {
+   "id": "qdcs7243",
+   "title": "A Chinese procession in honour of the god of spring, incorporating a sacred buffalo. Ink drawing, China, 18--?.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046741/info.json",
+   "q": "god of the soil Chinese",
+   "n": 6
+  },
+  {
+   "id": "nrywf68w",
+   "title": "A Chinese procession in honour of the god of spring: a Mandarin is shown being carried in a sedan chair. Ink drawing, China, 18--?.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046743/info.json",
+   "q": "god of the soil Chinese",
+   "n": 7
+  },
+  {
+   "id": "epwv5yqq",
+   "title": "Yao Wang, Chinese god of healing also known as the 'King of Medicine', wearing traditional costume and holding a medicine container (?). Watercolour, China, 18--.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018489/info.json",
+   "q": "god of the soil Chinese",
+   "n": 8
+  },
+  {
+   "id": "rf5h5sh4",
+   "title": "Japanese and Chinese legends: (top) a legendary Japanese empress catching a cat with the rod of a laughing Chinese Fisherman God of good fortune; (bottom) another scene from Japanese legend, the apparition in the pond. Colour woodcut by Yoshitoshi, 1880s.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0047346ER/info.json",
+   "q": "god of the soil Chinese",
+   "n": 9
+  },
+  {
+   "id": "dr3c3apr",
+   "title": "A man collecting human faeces to be used as manure: with a wooden barrel on his back, carrying a scoop and a lantern. Watercolour by Zhou Pei Qun, ca. 1890.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0008547/info.json",
+   "q": "god of the soil Chinese",
+   "n": 10
+  },
+  {
+   "id": "fzr3z3eg",
+   "title": "A man collecting human faeces to be used as manure: with a wooden barrel on his back, carrying a scoop and a lantern. Watercolour by Zhou Pei Qun, ca. 1890.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018523/info.json",
+   "q": "god of the soil Chinese",
+   "n": 11
+  },
+  {
+   "id": "t9wny48r",
+   "title": "Watercolour of Shen Nung, Chinese deity of Medicine etc.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0004703EA/info.json",
+   "q": "god of the soil Chinese",
+   "n": 12
+  },
+  {
+   "id": "d4u84nes",
+   "title": "Shen nung, chinese deity of medicine.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0022329/info.json",
+   "q": "god of the soil Chinese",
+   "n": 13
+  }
+ ],
+ "chenghuang": [],
+ "yuelao": [
+  {
+   "id": "aaw7y8vf",
+   "title": "Paediatric massage (tuina) chart for palm and inner forearm",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0037874/info.json",
+   "q": "Yue Lao",
+   "n": 0
+  },
+  {
+   "id": "y2uacyf6",
+   "title": "An old man and a child are seated under a tree; dog sleeping on the ground. Lithograph by R. Corbould, 1802.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0049928/info.json",
+   "q": "old man under the moon",
+   "n": 1
+  },
+  {
+   "id": "q26vpj97",
+   "title": "Political and social events of 1830 as predicted by Raphael; twelve months of the year on each side of the central image. Wood engraving and letterpress, 1830.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0049612/info.json",
+   "q": "old man under the moon",
+   "n": 2
+  },
+  {
+   "id": "c64bmfdx",
+   "title": "An alchemist in his laboratory. Oil painting by a follower of David Teniers the younger.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0017658/info.json",
+   "q": "old man under the moon",
+   "n": 3
+  },
+  {
+   "id": "f4gf3fb3",
+   "title": "An alchemist in his laboratory. Oil painting by a follower of David Teniers the younger.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0017659/info.json",
+   "q": "old man under the moon",
+   "n": 4
+  },
+  {
+   "id": "unvmmt7s",
+   "title": "An alchemist in his laboratory. Oil painting by a follower of David Teniers the younger.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0016065/info.json",
+   "q": "old man under the moon",
+   "n": 5
+  },
+  {
+   "id": "v6q8fjbx",
+   "title": "An alchemist in his laboratory. Oil painting by a follower of David Teniers the younger.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0008816/info.json",
+   "q": "old man under the moon",
+   "n": 6
+  },
+  {
+   "id": "wah92xye",
+   "title": "An alchemist in his laboratory. Oil painting after David Teniers II.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018203/info.json",
+   "q": "old man under the moon",
+   "n": 7
+  },
+  {
+   "id": "q27pynts",
+   "title": "An alchemist using bellows at a furnace in his laboratory. Etching by T. Major, 1750, after D. Teniers the younger.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0004325/info.json",
+   "q": "old man under the moon",
+   "n": 8
+  },
+  {
+   "id": "zpvbzzvp",
+   "title": "An alchemist using bellows at a furnace in his laboratory. Etching by T. Major, 1750, after D. Teniers the younger.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0025537/info.json",
+   "q": "old man under the moon",
+   "n": 9
+  },
+  {
+   "id": "m8dc3k9y",
+   "title": "People bewitched (?) by a tengu (Japanese mountain demon) Colour woodcut attributed to Kyōsai, 187-(?).",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046621/info.json",
+   "q": "old man under the moon",
+   "n": 10
+  },
+  {
+   "id": "dbazgyza",
+   "title": "Leopoldo Fregoli in several inset portraits.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/B2044512X_0002.JP2/info.json",
+   "q": "old man under the moon",
+   "n": 11
+  },
+  {
+   "id": "kd26p5p8",
+   "title": "Leopoldo Fregoli in several inset portraits.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/B2044512X_0001.JP2/info.json",
+   "q": "old man under the moon",
+   "n": 12
+  },
+  {
+   "id": "n4ck35z8",
+   "title": "Edward Garratt in character as \"The little stranger\"; performs a scene. Photographic postcard, ca. 1906.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/B20447760_0002.JP2/info.json",
+   "q": "old man under the moon",
+   "n": 13
+  },
+  {
+   "id": "paesdd46",
+   "title": "Edward Garratt in character as \"The little stranger\"; performs a scene. Photographic postcard, ca. 1906.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/B20447760_0001.JP2/info.json",
+   "q": "old man under the moon",
+   "n": 14
+  },
+  {
+   "id": "s84t3mvb",
+   "title": "A monster representing the miscegenated state of the theatre, combining tragedy, comedy, and pantomime. Coloured etching by S. De Wilde, 1807, after \"Sylvester Scrutiny\".",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0050205/info.json",
+   "q": "old man under the moon",
+   "n": 15
+  },
+  {
+   "id": "sh2wpvba",
+   "title": "Saint Francis de Paul (San Francesco da Paola) healing a man with an ulcered leg and a woman vexed by a malignant spirit. Oil painting.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/b12043151_L0031884-LH-LS.jp2/info.json",
+   "q": "old man under the moon",
+   "n": 16
+  },
+  {
+   "id": "x9j93htg",
+   "title": "Saint Francis de Paul (San Francesco da Paola) healing a man with an ulcered leg and a woman vexed by a malignant spirit. Oil painting.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0029096/info.json",
+   "q": "old man under the moon",
+   "n": 17
+  },
+  {
+   "id": "yp4e2ey8",
+   "title": "Saint Francis de Paul (San Francesco da Paola) healing a man with an ulcered leg and a woman vexed by a malignant spirit. Oil painting.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0031885/info.json",
+   "q": "old man under the moon",
+   "n": 18
+  },
+  {
+   "id": "zm63huc9",
+   "title": "Saint Francis de Paul (San Francesco da Paola) healing a man with an ulcered leg and a woman vexed by a malignant spirit. Oil painting.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0031884/info.json",
+   "q": "old man under the moon",
+   "n": 19
+  }
+ ],
+ "kuixing": [],
+ "lvdongbin": [],
+ "zhusheng": [
+  {
+   "id": "czzcc48e",
+   "title": "Zi Sunliang, a Chinese goddess, with two babies (?) bathing in front of her. Watercolour, China, 18--.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018495/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 0
+  },
+  {
+   "id": "d8669ua7",
+   "title": "Ningbo, Zhejiang, China: Ningbo Tianhou Temple or Qingan Guildhall. Photograph by John Thomson, 1870/1871.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0055719/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 1
+  },
+  {
+   "id": "p6gqnz8r",
+   "title": "Ningbo, Zhejiang, China: Ningbo Tianhou Temple or Qingan Guildhall. Photograph by John Thomson, 1870/1871.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0055718/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 2
+  },
+  {
+   "id": "hvx5zxwm",
+   "title": "Chinese Materia medica, C17: Plant drugs, Ginseng",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0039339/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 3
+  },
+  {
+   "id": "dvquue6g",
+   "title": "Attributes of rDo-rje Grags-mo brGyal (Dorje Dragmogyel) in a \"rgyan tshogs\" banner. Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0030385/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 4
+  },
+  {
+   "id": "fzs7jexv",
+   "title": "Attributes of rDo-rje Grags-mo brGyal (Dorje Dragmogyel) in a \"rgyan tshogs\" banner. Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018271/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 5
+  },
+  {
+   "id": "jjpww58n",
+   "title": "Attributes of rDo-rje Grags-mo brGyal (Dorje Dragmogyel) in a \"rgyan tshogs\" banner. Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0030387/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 6
+  },
+  {
+   "id": "py5abz8k",
+   "title": "Attributes of rDo-rje Grags-mo brGyal (Dorje Dragmogyel) in a \"rgyan tshogs\" banner. Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0020534/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 7
+  },
+  {
+   "id": "wyzv4q2r",
+   "title": "Attributes of rDo-rje Grags-mo brGyal (Dorje Dragmogyel) in a \"rgyan tshogs\" banner. Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0030386/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 8
+  },
+  {
+   "id": "dhfpu958",
+   "title": "The medicine Buddha (Bhaiṣajyaguru) and Tsongkhapa (1357-1419). Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018295/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 9
+  },
+  {
+   "id": "hejn35z3",
+   "title": "The medicine Buddha (Bhaiṣajyaguru) and Tsongkhapa (1357-1419). Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018296/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 10
+  },
+  {
+   "id": "mcmw5kv2",
+   "title": "The medicine Buddha (Bhaiṣajyaguru) and Tsongkhapa (1357-1419). Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0015303/info.json",
+   "q": "goddess of childbirth Chinese",
+   "n": 11
+  }
+ ],
+ "jigong": [],
+ "fulushou": [],
+ "weituo": [],
+ "qixing": [],
+ "zhuyi": [
+  {
+   "id": "gmxv8g4r",
+   "title": "A quack-doctor examining a urine flask. Oil painting.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0017299/info.json",
+   "q": "god of literature red robe",
+   "n": 0
+  },
+  {
+   "id": "fjyq9p7c",
+   "title": "Two elders: Nāgasena (Tibetan kLu'i-sde) (above) and Panthaka (Tibetan Lam-bstan) (below). Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018288/info.json",
+   "q": "god of literature red robe",
+   "n": 1
+  },
+  {
+   "id": "vtfgu9js",
+   "title": "Two elders: Nāgasena (Tibetan kLu'i-sde) (above) and Panthaka (Tibetan Lam-bstan) (below). Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0015307/info.json",
+   "q": "god of literature red robe",
+   "n": 2
+  },
+  {
+   "id": "znh9wut2",
+   "title": "Two elders: Nāgasena (Tibetan kLu'i-sde) (above) and Panthaka (Tibetan Lam-bstan) (below). Distemper painting by a Tibetan painter.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0018289/info.json",
+   "q": "god of literature red robe",
+   "n": 3
+  }
+ ],
+ "linshui": [],
+ "kitchen": [
+  {
+   "id": "nabw3ebc",
+   "title": "[Undated handbill (August 1880?) advertising appearances at the Royal Aquarium, London by Chang, the vast Mongolian, accompanied by Henrik Brustad, the huge Norwegian, the Chinese Tom Thumb, the midget Adonis, the Anakites (giants) and midgets. Printed on yellow paper].",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/b28479877_EPH_499A_35_0001.jp2/info.json",
+   "q": "Chinese paper god print",
+   "n": 0
+  },
+  {
+   "id": "vnubk5ak",
+   "title": "[Undated handbill (August 1880?) advertising appearances at the Royal Aquarium, London by Chang, the vast Mongolian, accompanied by Henrik Brustad, the huge Norwegian, the Chinese Tom Thumb, the midget Adonis, the Anakites (giants) and midgets. Printed on yellow paper].",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/b28479877_EPH_499A_35_0002.jp2/info.json",
+   "q": "Chinese paper god print",
+   "n": 1
+  },
+  {
+   "id": "btrhuyc6",
+   "title": "[Undated handbill (August 1880?) advertising appearances at the Royal Aquarium, London by Chang, the vast Mongolian, accompanied by Henrik Brustad, the huge Norwegian, the Chinese Tom Thumb, the midget Adonis, the Anakites (giants) and midgets. Printed on off-white paper].",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/b28479889_EPH_499A_36_0002.jp2/info.json",
+   "q": "Chinese paper god print",
+   "n": 2
+  },
+  {
+   "id": "gwkdk2aq",
+   "title": "[Undated handbill (August 1880?) advertising appearances at the Royal Aquarium, London by Chang, the vast Mongolian, accompanied by Henrik Brustad, the huge Norwegian, the Chinese Tom Thumb, the midget Adonis, the Anakites (giants) and midgets. Printed on off-white paper].",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/b28479889_EPH_499A_36_0001.jp2/info.json",
+   "q": "Chinese paper god print",
+   "n": 3
+  },
+  {
+   "id": "ps6yedzf",
+   "title": "Rice cultivation: four men transplanting rice seedlings (?) in a paddy field, while behind them two men irrigate the field. Woodcut, 1696.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/V0046778/info.json",
+   "q": "Chinese paper god print",
+   "n": 4
+  },
+  {
+   "id": "rw5xdqdf",
+   "title": "Royal Aquarium : the original Chang, Brustad, the Norwegian giant, the Chinese Tom Thumb,  Wieland's living curiosities : admission one shilling.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/B16591185.JP2/info.json",
+   "q": "Chinese paper god print",
+   "n": 5
+  },
+  {
+   "id": "vy5c4bma",
+   "title": "Royal Aquarium : the original Chang, Brustad, the Norwegian giant, the Chinese Tom Thumb,  Wieland's living curiosities : admission one shilling.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0063556/info.json",
+   "q": "Chinese paper god print",
+   "n": 6
+  },
+  {
+   "id": "awewzwhf",
+   "title": "Royal Aquarium : Notice: the manager has the pleasure to announce that he has concluded arrangements with Chang, the great Chinese giant.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0063540/info.json",
+   "q": "Chinese paper god print",
+   "n": 7
+  },
+  {
+   "id": "v66t2kcp",
+   "title": "Royal Aquarium : Notice: the manager has the pleasure to announce that he has concluded arrangements with Chang, the great Chinese giant.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/B16589981.JP2/info.json",
+   "q": "Chinese paper god print",
+   "n": 8
+  },
+  {
+   "id": "b5y4zgk8",
+   "title": "Royal Aquarium : Chang, the great Chinese giant : just arrived : admission one shilling.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/B16590326.JP2/info.json",
+   "q": "Chinese paper god print",
+   "n": 9
+  },
+  {
+   "id": "xh9zv466",
+   "title": "Royal Aquarium : Chang, the great Chinese giant : just arrived : admission one shilling.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0063546/info.json",
+   "q": "Chinese paper god print",
+   "n": 10
+  },
+  {
+   "id": "jyjr225n",
+   "title": "Kitchen folk, athletic folk, old folk, young folk, fair folk, fighting folk, learned folk, high folk, low folk, good folk all keep an eye on Bovril.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/b1642931x_0002.jp2/info.json",
+   "q": "Chinese paper god print",
+   "n": 11
+  },
+  {
+   "id": "tumahcvq",
+   "title": "Kitchen folk, athletic folk, old folk, young folk, fair folk, fighting folk, learned folk, high folk, low folk, good folk all keep an eye on Bovril.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/b1642931x_0001.jp2/info.json",
+   "q": "Chinese paper god print",
+   "n": 12
+  },
+  {
+   "id": "hujm75qa",
+   "title": "Royal Aquarium : Chang, the great Chinese giant : admission one shilling.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/B16591446.JP2/info.json",
+   "q": "Chinese paper god print",
+   "n": 13
+  },
+  {
+   "id": "r5hn55ew",
+   "title": "Royal Aquarium : Chang, the great Chinese giant : admission one shilling.",
+   "lic": "pdm",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0063557/info.json",
+   "q": "Chinese paper god print",
+   "n": 14
+  },
+  {
+   "id": "e4veqdnz",
+   "title": "One of the chests which the photographer John Thomson (1837-1921) used to carry his glass negatives. Wood and metal, 18--.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0051606/info.json",
+   "q": "Chinese paper god print",
+   "n": 15
+  },
+  {
+   "id": "ftj4x3xc",
+   "title": "One of the chests which the photographer John Thomson (1837-1921) used to carry his glass negatives. Wood and metal, 18--.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0051605/info.json",
+   "q": "Chinese paper god print",
+   "n": 16
+  },
+  {
+   "id": "gc8hvm5j",
+   "title": "One of the chests which the photographer John Thomson (1837-1921) used to carry his glass negatives. Wood and metal, 18--.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0051604/info.json",
+   "q": "Chinese paper god print",
+   "n": 17
+  },
+  {
+   "id": "j9vn4xta",
+   "title": "One of the chests which the photographer John Thomson (1837-1921) used to carry his glass negatives. Wood and metal, 18--.",
+   "lic": "cc-by",
+   "iiif": "https://iiif.wellcomecollection.org/image/L0051602/info.json",
+   "q": "Chinese paper god print",
+   "n": 18
+  }
+ ]
+}

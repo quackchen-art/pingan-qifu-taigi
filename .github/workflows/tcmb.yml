@@ -1,0 +1,16 @@
+name: tcmb
+on:
+  push:
+    paths: ['deity/tcmb.py']
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow && python deity/tcmb.py
+      - run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          cd tc && git init -q -b tcmb && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm tc && git push -qf "$URL" tcmb

@@ -1,0 +1,16 @@
+name: search2
+on:
+  push:
+    paths: ['deity/search2_q.json']
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow && python deity/search2.py
+      - run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          cd s2 && git init -q -b search2 && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm s2 && git push -qf "$URL" search2

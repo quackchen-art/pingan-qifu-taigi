@@ -1,0 +1,15 @@
+name: pdfhi
+on:
+  push:
+    paths: ['deity/pdf_hi.json']
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && python deity/pdf_hi.py
+      - run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          cd hi && git init -q -b pdfhi && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm hi && git push -qf "$URL" pdfhi

@@ -18820,5 +18820,149 @@
 "han": "",
 "tl": "ué.",
 "file": "sy/2330"
+},
+{
+"id": "ts/open",
+"han": "伏以歲序更新，星君臨照；一年吉凶，悉蒙鑒察。",
+"tl": "ho̍k í suè sū king sin, sing kun lîm tsiàu, it liân kiat hiong, sik bông kàm tshat.",
+"file": "ts/0001"
+},
+{
+"id": "ts/anfeng",
+"han": "虔誠安奉太歲。",
+"tl": "khiân sîng an hōng thài suè.",
+"file": "ts/0002"
+},
+{
+"id": "ts/hit-值",
+"han": "逢丁未年值太歲。",
+"tl": "hông ting bī liân ti̍t thài suè.",
+"file": "ts/0003"
+},
+{
+"id": "ts/hit-沖刑",
+"han": "逢丁未年沖、刑太歲。",
+"tl": "hông ting bī liân tshiong, hîng thài suè.",
+"file": "ts/0004"
+},
+{
+"id": "ts/hit-害",
+"han": "逢丁未年害太歲。",
+"tl": "hông ting bī liân hāi thài suè.",
+"file": "ts/0005"
+},
+{
+"id": "ts/hit-刑破",
+"han": "逢丁未年刑、破太歲。",
+"tl": "hông ting bī liân hîng, phò thài suè.",
+"file": "ts/0006"
+},
+{
+"id": "ts/hit-none",
+"han": "祈求丁未流年平順。",
+"tl": "kî kiû ting bī liû liân pîng sūn.",
+"file": "ts/0007"
+},
+{
+"id": "ts/to",
+"han": "謹具疏文，虔誠叩稟丁未年值年太歲星君座前。伏乞星君垂慈，赦宥愆尤，化凶為吉，遇難呈祥。",
+"tl": "kín kū sòo bûn, khiân sîng khiò pín ting bī liân ti̍t liân thài suè sing kun tsō tsiân. ho̍k khit sing kun suî tsû, sià iū khian iû, huà hiong uî kiat, gū lân thîng siông.",
+"file": "ts/0008"
+},
+{
+"id": "ts/body",
+"han": "祈求一年之中，身體康健，出入平安；口舌不侵，小人遠離；財源穩固，家宅和樂。",
+"tl": "kî kiû it liân tsi tiong, sin thé khong kiān, tshut ji̍p pîng an, khóo sia̍t put tshim, siáu jîn uán lî, tsâi guân ún kòo, ka ti̍k hô lo̍k.",
+"file": "ts/0009"
+},
+{
+"id": "ts/close1",
+"han": "弟子當誠心向善，敬天愛人，以報神恩。謹疏。",
+"tl": "tē tsú tong sîng sim hiòng siān, kìng thian ài jîn, í pò sîn un. kín sòo.",
+"file": "ts/0010"
+},
+{
+"id": "ts/close2",
+"han": "弟子等當誠心向善，敬天愛人，以報神恩。謹疏。",
+"tl": "tē tsú tíng tong sîng sim hiòng siān, kìng thian ài jîn, í pò sîn un. kín sòo.",
+"file": "ts/0011"
+},
+{
+"id": "ts/deng",
+"han": "等",
+"tl": "tíng",
+"file": "ts/0012"
+},
+{
+"id": "ts/sx-鼠",
+"han": "生肖屬鼠，",
+"tl": "sing siàu sio̍k tshú,",
+"file": "ts/0013"
+},
+{
+"id": "ts/sx-牛",
+"han": "生肖屬牛，",
+"tl": "sing siàu sio̍k giû,",
+"file": "ts/0014"
+},
+{
+"id": "ts/sx-虎",
+"han": "生肖屬虎，",
+"tl": "sing siàu sio̍k hóo,",
+"file": "ts/0015"
+},
+{
+"id": "ts/sx-兔",
+"han": "生肖屬兔，",
+"tl": "sing siàu sio̍k thòo,",
+"file": "ts/0016"
+},
+{
+"id": "ts/sx-龍",
+"han": "生肖屬龍，",
+"tl": "sing siàu sio̍k liông,",
+"file": "ts/0017"
+},
+{
+"id": "ts/sx-蛇",
+"han": "生肖屬蛇，",
+"tl": "sing siàu sio̍k siâ,",
+"file": "ts/0018"
+},
+{
+"id": "ts/sx-馬",
+"han": "生肖屬馬，",
+"tl": "sing siàu sio̍k má,",
+"file": "ts/0019"
+},
+{
+"id": "ts/sx-羊",
+"han": "生肖屬羊，",
+"tl": "sing siàu sio̍k iông,",
+"file": "ts/0020"
+},
+{
+"id": "ts/sx-猴",
+"han": "生肖屬猴，",
+"tl": "sing siàu sio̍k hôo,",
+"file": "ts/0021"
+},
+{
+"id": "ts/sx-雞",
+"han": "生肖屬雞，",
+"tl": "sing siàu sio̍k ke,",
+"file": "ts/0022"
+},
+{
+"id": "ts/sx-狗",
+"han": "生肖屬狗，",
+"tl": "sing siàu sio̍k kóo,",
+"file": "ts/0023"
+},
+{
+"id": "ts/sx-豬",
+"han": "生肖屬豬，",
+"tl": "sing siàu sio̍k tu,",
+"file": "ts/0024"
 }
 ]

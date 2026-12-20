@@ -17,7 +17,7 @@ jobs:
       - run: pip install pillow
       - run: timeout 40m python deity/search.py ${{ matrix.shard }} 4 || true
       - uses: actions/upload-artifact@v4
-        with: { name: 'cands-${{ matrix.shard }}', path: out/, if-no-files-found: ignore }
+        with: { name: 'cands-${{ matrix.shard }}', path: out/, if-no-files-found: ignore, retention-days: 1 }
   collect:
     needs: search
     if: always()

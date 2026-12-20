@@ -1,0 +1,26 @@
+name: 清理舊建置檔（省 Actions 空間）
+# 免費方案 Actions 空間只有 0.5 GB。APK／AAB 已經放在 apk 分支和 Release，
+# Artifacts 只是暫存，所以每天清掉：同名的只留最新一份。
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cleanup-artifacts.yml']
+permissions:
+  actions: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 刪除舊 Artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" \
+            --jq '.artifacts[] | [.id, .name, .created_at] | @tsv' \
+            | sort -t$'\t' -k2,2 -k3,3r | awk -F'\t' 'seen[$2]++' | cut -f1 > old.txt
+          echo "要刪除 $(wc -l < old.txt) 個"
+          while read -r id; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$id" || true; done < old.txt
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '.artifacts | length' | awk '{s+=$1} END {print "剩下 " s " 個"}'

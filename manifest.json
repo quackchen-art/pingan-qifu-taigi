@@ -19486,5 +19486,335 @@
 "han": "多謝！",
 "tl": "to-siā!",
 "file": "kin/p-tosia"
+},
+{
+"id": "kinx/aso-0",
+"han": "阿嫂",
+"tl": "a-só.",
+"file": "kinx/aso-0"
+},
+{
+"id": "kinx/aso-1",
+"han": "阿嫂",
+"tl": "a-só!",
+"file": "kinx/aso-1"
+},
+{
+"id": "kinx/aso-2",
+"han": "阿嫂",
+"tl": "a-só,",
+"file": "kinx/aso-2"
+},
+{
+"id": "kinx/aso-3",
+"han": "阿嫂",
+"tl": "a-só",
+"file": "kinx/aso-3"
+},
+{
+"id": "kinx/aso-4",
+"han": "阿嫂",
+"tl": "a-só。",
+"file": "kinx/aso-4"
+},
+{
+"id": "kinx/apeh-0",
+"han": "阿伯",
+"tl": "a-peh.",
+"file": "kinx/apeh-0"
+},
+{
+"id": "kinx/apeh-1",
+"han": "阿伯",
+"tl": "a-peh!",
+"file": "kinx/apeh-1"
+},
+{
+"id": "kinx/apeh-2",
+"han": "阿伯",
+"tl": "a-peh,",
+"file": "kinx/apeh-2"
+},
+{
+"id": "kinx/apeh-3",
+"han": "阿伯",
+"tl": "a-peh",
+"file": "kinx/apeh-3"
+},
+{
+"id": "kinx/apeh-4",
+"han": "阿伯",
+"tl": "a-peh。",
+"file": "kinx/apeh-4"
+},
+{
+"id": "kinx/siokoo-0",
+"han": "小姑",
+"tl": "sió-koo.",
+"file": "kinx/siokoo-0"
+},
+{
+"id": "kinx/siokoo-1",
+"han": "小姑",
+"tl": "sió-koo!",
+"file": "kinx/siokoo-1"
+},
+{
+"id": "kinx/siokoo-2",
+"han": "小姑",
+"tl": "sió-koo,",
+"file": "kinx/siokoo-2"
+},
+{
+"id": "kinx/siokoo-3",
+"han": "小姑",
+"tl": "sió-koo",
+"file": "kinx/siokoo-3"
+},
+{
+"id": "kinx/siokoo-4",
+"han": "小姑",
+"tl": "sió-koo。",
+"file": "kinx/siokoo-4"
+},
+{
+"id": "kinx/ang-0",
+"han": "翁",
+"tl": "ang.",
+"file": "kinx/ang-0"
+},
+{
+"id": "kinx/ang-1",
+"han": "翁",
+"tl": "ang!",
+"file": "kinx/ang-1"
+},
+{
+"id": "kinx/ang-2",
+"han": "翁",
+"tl": "ang,",
+"file": "kinx/ang-2"
+},
+{
+"id": "kinx/ang-3",
+"han": "翁",
+"tl": "ang",
+"file": "kinx/ang-3"
+},
+{
+"id": "kinx/ang-4",
+"han": "翁",
+"tl": "ang。",
+"file": "kinx/ang-4"
+},
+{
+"id": "kinx/tshennm-0",
+"han": "親姆",
+"tl": "tshenn-ḿ.",
+"file": "kinx/tshennm-0"
+},
+{
+"id": "kinx/tshennm-1",
+"han": "親姆",
+"tl": "tshenn-ḿ!",
+"file": "kinx/tshennm-1"
+},
+{
+"id": "kinx/tshennm-2",
+"han": "親姆",
+"tl": "tshenn-ḿ,",
+"file": "kinx/tshennm-2"
+},
+{
+"id": "kinx/tshennm-3",
+"han": "親姆",
+"tl": "tshenn-ḿ",
+"file": "kinx/tshennm-3"
+},
+{
+"id": "kinx/tshennm-4",
+"han": "親姆",
+"tl": "tshenn-ḿ。",
+"file": "kinx/tshennm-4"
+},
+{
+"id": "kinx/tita-0",
+"han": "姪仔",
+"tl": "ti̍t-á.",
+"file": "kinx/tita-0"
+},
+{
+"id": "kinx/tita-1",
+"han": "姪仔",
+"tl": "ti̍t-á!",
+"file": "kinx/tita-1"
+},
+{
+"id": "kinx/tita-2",
+"han": "姪仔",
+"tl": "ti̍t-á,",
+"file": "kinx/tita-2"
+},
+{
+"id": "kinx/tita-3",
+"han": "姪仔",
+"tl": "ti̍t-á",
+"file": "kinx/tita-3"
+},
+{
+"id": "kinx/tita-4",
+"han": "姪仔",
+"tl": "ti̍t-á。",
+"file": "kinx/tita-4"
+},
+{
+"id": "kinx/tpatsi-0",
+"han": "叔伯阿姊",
+"tl": "tsik-peh a-tsí.",
+"file": "kinx/tpatsi-0"
+},
+{
+"id": "kinx/tpatsi-1",
+"han": "叔伯阿姊",
+"tl": "tsik-peh a-tsí!",
+"file": "kinx/tpatsi-1"
+},
+{
+"id": "kinx/tpatsi-2",
+"han": "叔伯阿姊",
+"tl": "tsik-peh a-tsí,",
+"file": "kinx/tpatsi-2"
+},
+{
+"id": "kinx/tpatsi-3",
+"han": "叔伯阿姊",
+"tl": "tsik-peh a-tsí",
+"file": "kinx/tpatsi-3"
+},
+{
+"id": "kinx/tpatsi-4",
+"han": "叔伯阿姊",
+"tl": "tsik-peh a-tsí。",
+"file": "kinx/tpatsi-4"
+},
+{
+"id": "kinx/tpsiomue-0",
+"han": "叔伯小妹",
+"tl": "tsik-peh sió-muē.",
+"file": "kinx/tpsiomue-0"
+},
+{
+"id": "kinx/tpsiomue-1",
+"han": "叔伯小妹",
+"tl": "tsik-peh sió-muē!",
+"file": "kinx/tpsiomue-1"
+},
+{
+"id": "kinx/tpsiomue-2",
+"han": "叔伯小妹",
+"tl": "tsik-peh sió-muē,",
+"file": "kinx/tpsiomue-2"
+},
+{
+"id": "kinx/tpsiomue-3",
+"han": "叔伯小妹",
+"tl": "tsik-peh sió-muē",
+"file": "kinx/tpsiomue-3"
+},
+{
+"id": "kinx/tpsiomue-4",
+"han": "叔伯小妹",
+"tl": "tsik-peh sió-muē。",
+"file": "kinx/tpsiomue-4"
+},
+{
+"id": "kinx/mpo-0",
+"han": "姆婆",
+"tl": "ḿ-pô.",
+"file": "kinx/mpo-0"
+},
+{
+"id": "kinx/mpo-1",
+"han": "姆婆",
+"tl": "ḿ-pô!",
+"file": "kinx/mpo-1"
+},
+{
+"id": "kinx/mpo-2",
+"han": "姆婆",
+"tl": "ḿ-pô,",
+"file": "kinx/mpo-2"
+},
+{
+"id": "kinx/mpo-3",
+"han": "姆婆",
+"tl": "ḿ-pô",
+"file": "kinx/mpo-3"
+},
+{
+"id": "kinx/mpo-4",
+"han": "姆婆",
+"tl": "ḿ-pô。",
+"file": "kinx/mpo-4"
+},
+{
+"id": "kinx/tiunnm-0",
+"han": "丈姆",
+"tl": "tiūnn-ḿ.",
+"file": "kinx/tiunnm-0"
+},
+{
+"id": "kinx/tiunnm-1",
+"han": "丈姆",
+"tl": "tiūnn-ḿ!",
+"file": "kinx/tiunnm-1"
+},
+{
+"id": "kinx/tiunnm-2",
+"han": "丈姆",
+"tl": "tiūnn-ḿ,",
+"file": "kinx/tiunnm-2"
+},
+{
+"id": "kinx/tiunnm-3",
+"han": "丈姆",
+"tl": "tiūnn-ḿ",
+"file": "kinx/tiunnm-3"
+},
+{
+"id": "kinx/tiunnm-4",
+"han": "丈姆",
+"tl": "tiūnn-ḿ。",
+"file": "kinx/tiunnm-4"
+},
+{
+"id": "kinx/p-khong-0",
+"han": "身體健康，食百二。",
+"tl": "sin-thé kiān-khong, tsia̍h pah-jī.",
+"file": "kinx/p-khong-0"
+},
+{
+"id": "kinx/p-khong-1",
+"han": "身體健康，食百二。",
+"tl": "sin-thé kiān-khong, tsia̍h pah-jī!",
+"file": "kinx/p-khong-1"
+},
+{
+"id": "kinx/p-khong-2",
+"han": "身體健康，食百二。",
+"tl": "sin-thé kiān-khong, tsia̍h pah-jī,",
+"file": "kinx/p-khong-2"
+},
+{
+"id": "kinx/p-khong-3",
+"han": "身體健康，食百二。",
+"tl": "sin-thé kiān-khong, tsia̍h pah-jī",
+"file": "kinx/p-khong-3"
+},
+{
+"id": "kinx/p-khong-4",
+"han": "身體健康，食百二。",
+"tl": "sin-thé kiān-khong, tsia̍h pah-jī。",
+"file": "kinx/p-khong-4"
 }
 ]

@@ -18964,5 +18964,527 @@
 "han": "生肖屬豬，",
 "tl": "sing siàu sio̍k tu,",
 "file": "ts/0024"
+},
+{
+"id": "kin/agong",
+"han": "阿公",
+"tl": "a-kong.",
+"file": "kin/agong"
+},
+{
+"id": "kin/ama",
+"han": "阿媽",
+"tl": "a-má.",
+"file": "kin/ama"
+},
+{
+"id": "kin/guagong",
+"han": "外公",
+"tl": "guā-kong.",
+"file": "kin/guagong"
+},
+{
+"id": "kin/guama",
+"han": "外媽",
+"tl": "guā-má.",
+"file": "kin/guama"
+},
+{
+"id": "kin/atsoo",
+"han": "阿祖",
+"tl": "a-tsóo.",
+"file": "kin/atsoo"
+},
+{
+"id": "kin/abah",
+"han": "阿爸",
+"tl": "a-pah.",
+"file": "kin/abah"
+},
+{
+"id": "kin/abu",
+"han": "阿母",
+"tl": "a-bú.",
+"file": "kin/abu"
+},
+{
+"id": "kin/apeh",
+"han": "阿伯",
+"tl": "a-peh.",
+"file": "kin/apeh"
+},
+{
+"id": "kin/am",
+"han": "阿姆",
+"tl": "a-ḿ.",
+"file": "kin/am"
+},
+{
+"id": "kin/atsik",
+"han": "阿叔",
+"tl": "a-tsik.",
+"file": "kin/atsik"
+},
+{
+"id": "kin/atsim",
+"han": "阿嬸",
+"tl": "a-tsím.",
+"file": "kin/atsim"
+},
+{
+"id": "kin/akoo",
+"han": "阿姑",
+"tl": "a-koo.",
+"file": "kin/akoo"
+},
+{
+"id": "kin/kootiunn",
+"han": "姑丈",
+"tl": "koo-tiūnn.",
+"file": "kin/kootiunn"
+},
+{
+"id": "kin/aku",
+"han": "阿舅",
+"tl": "a-kū.",
+"file": "kin/aku"
+},
+{
+"id": "kin/akim",
+"han": "阿妗",
+"tl": "a-kīm.",
+"file": "kin/akim"
+},
+{
+"id": "kin/ai",
+"han": "阿姨",
+"tl": "a-î.",
+"file": "kin/ai"
+},
+{
+"id": "kin/itiunn",
+"han": "姨丈",
+"tl": "î-tiūnn.",
+"file": "kin/itiunn"
+},
+{
+"id": "kin/pehkong",
+"han": "伯公",
+"tl": "peh-kong.",
+"file": "kin/pehkong"
+},
+{
+"id": "kin/mpo",
+"han": "姆婆",
+"tl": "ḿ-pô.",
+"file": "kin/mpo"
+},
+{
+"id": "kin/tsikkong",
+"han": "叔公",
+"tl": "tsik-kong.",
+"file": "kin/tsikkong"
+},
+{
+"id": "kin/tsimpo",
+"han": "嬸婆",
+"tl": "tsím-pô.",
+"file": "kin/tsimpo"
+},
+{
+"id": "kin/koopo",
+"han": "姑婆",
+"tl": "koo-pô.",
+"file": "kin/koopo"
+},
+{
+"id": "kin/tiunnkong",
+"han": "丈公",
+"tl": "tiūnn-kong.",
+"file": "kin/tiunnkong"
+},
+{
+"id": "kin/kukong",
+"han": "舅公",
+"tl": "kū-kong.",
+"file": "kin/kukong"
+},
+{
+"id": "kin/kimpo",
+"han": "妗婆",
+"tl": "kīm-pô.",
+"file": "kin/kimpo"
+},
+{
+"id": "kin/ipo",
+"han": "姨婆",
+"tl": "î-pô.",
+"file": "kin/ipo"
+},
+{
+"id": "kin/ahiann",
+"han": "阿兄",
+"tl": "a-hiann.",
+"file": "kin/ahiann"
+},
+{
+"id": "kin/aso",
+"han": "阿嫂",
+"tl": "a-só.",
+"file": "kin/aso"
+},
+{
+"id": "kin/atsi",
+"han": "阿姊",
+"tl": "a-tsí.",
+"file": "kin/atsi"
+},
+{
+"id": "kin/tsihu",
+"han": "姊夫",
+"tl": "tsí-hu.",
+"file": "kin/tsihu"
+},
+{
+"id": "kin/siote",
+"han": "小弟",
+"tl": "sió-tī.",
+"file": "kin/siote"
+},
+{
+"id": "kin/tehu",
+"han": "弟婦仔",
+"tl": "tē-hū-á.",
+"file": "kin/tehu"
+},
+{
+"id": "kin/siomue",
+"han": "小妹",
+"tl": "sió-muē.",
+"file": "kin/siomue"
+},
+{
+"id": "kin/muesai",
+"han": "妹婿",
+"tl": "muē-sài.",
+"file": "kin/muesai"
+},
+{
+"id": "kin/tpahiann",
+"han": "叔伯阿兄",
+"tl": "tsik-peh a-hiann.",
+"file": "kin/tpahiann"
+},
+{
+"id": "kin/tpatsi",
+"han": "叔伯阿姊",
+"tl": "tsik-peh a-tsí.",
+"file": "kin/tpatsi"
+},
+{
+"id": "kin/tpsiote",
+"han": "叔伯小弟",
+"tl": "tsik-peh sió-tī.",
+"file": "kin/tpsiote"
+},
+{
+"id": "kin/tpsiomue",
+"han": "叔伯小妹",
+"tl": "tsik-peh sió-muē.",
+"file": "kin/tpsiomue"
+},
+{
+"id": "kin/piauhiann",
+"han": "表兄",
+"tl": "piáu-hiann.",
+"file": "kin/piauhiann"
+},
+{
+"id": "kin/piautsi",
+"han": "表姊",
+"tl": "piáu-tsí.",
+"file": "kin/piautsi"
+},
+{
+"id": "kin/piausiote",
+"han": "表小弟",
+"tl": "piáu-sió-tī.",
+"file": "kin/piausiote"
+},
+{
+"id": "kin/piausiomue",
+"han": "表小妹",
+"tl": "piáu-sió-muē.",
+"file": "kin/piausiomue"
+},
+{
+"id": "kin/ang",
+"han": "翁",
+"tl": "ang.",
+"file": "kin/ang"
+},
+{
+"id": "kin/bou",
+"han": "某",
+"tl": "bóo.",
+"file": "kin/bou"
+},
+{
+"id": "kin/khantshiu",
+"han": "牽手",
+"tl": "khan-tshiú.",
+"file": "kin/khantshiu"
+},
+{
+"id": "kin/takuann",
+"han": "大官",
+"tl": "ta-kuann.",
+"file": "kin/takuann"
+},
+{
+"id": "kin/take",
+"han": "大家",
+"tl": "ta-ke.",
+"file": "kin/take"
+},
+{
+"id": "kin/tuapeh",
+"han": "大伯",
+"tl": "tuā-peh.",
+"file": "kin/tuapeh"
+},
+{
+"id": "kin/tuam",
+"han": "大姆",
+"tl": "tuā-ḿ.",
+"file": "kin/tuam"
+},
+{
+"id": "kin/siotsik",
+"han": "小叔",
+"tl": "sió-tsik.",
+"file": "kin/siotsik"
+},
+{
+"id": "kin/siotsim",
+"han": "小嬸",
+"tl": "sió-tsím.",
+"file": "kin/siotsim"
+},
+{
+"id": "kin/tuaniukoo",
+"han": "大娘姑",
+"tl": "tuā-niû-koo.",
+"file": "kin/tuaniukoo"
+},
+{
+"id": "kin/siokoo",
+"han": "小姑",
+"tl": "sió-koo.",
+"file": "kin/siokoo"
+},
+{
+"id": "kin/tangsai",
+"han": "同姒仔",
+"tl": "tâng-sāi-á.",
+"file": "kin/tangsai"
+},
+{
+"id": "kin/tiunnlang",
+"han": "丈人",
+"tl": "tiūnn-lâng.",
+"file": "kin/tiunnlang"
+},
+{
+"id": "kin/tiunnm",
+"han": "丈姆",
+"tl": "tiūnn-ḿ.",
+"file": "kin/tiunnm"
+},
+{
+"id": "kin/tuaku",
+"han": "大舅",
+"tl": "tuā-kū.",
+"file": "kin/tuaku"
+},
+{
+"id": "kin/kua",
+"han": "舅仔",
+"tl": "kū-á.",
+"file": "kin/kua"
+},
+{
+"id": "kin/ia",
+"han": "姨仔",
+"tl": "î-á.",
+"file": "kin/ia"
+},
+{
+"id": "kin/tuasesian",
+"han": "大細腎",
+"tl": "tuā-sè-siān.",
+"file": "kin/tuasesian"
+},
+{
+"id": "kin/hausenn",
+"han": "後生",
+"tl": "hāu-senn.",
+"file": "kin/hausenn"
+},
+{
+"id": "kin/tsabookiann",
+"han": "查某囝",
+"tl": "tsa-bóo-kiánn.",
+"file": "kin/tsabookiann"
+},
+{
+"id": "kin/sinpu",
+"han": "新婦",
+"tl": "sin-pū.",
+"file": "kin/sinpu"
+},
+{
+"id": "kin/kiannsai",
+"han": "囝婿",
+"tl": "kiánn-sài.",
+"file": "kin/kiannsai"
+},
+{
+"id": "kin/suna",
+"han": "孫仔",
+"tl": "sun-á.",
+"file": "kin/suna"
+},
+{
+"id": "kin/tsaboosun",
+"han": "查某孫",
+"tl": "tsa-bóo-sun.",
+"file": "kin/tsaboosun"
+},
+{
+"id": "kin/guasun",
+"han": "外孫",
+"tl": "guā-sun.",
+"file": "kin/guasun"
+},
+{
+"id": "kin/kanasun",
+"han": "乾仔孫",
+"tl": "kan-á-sun.",
+"file": "kin/kanasun"
+},
+{
+"id": "kin/sunsai",
+"han": "孫婿",
+"tl": "sun-sài.",
+"file": "kin/sunsai"
+},
+{
+"id": "kin/tita",
+"han": "姪仔",
+"tl": "ti̍t-á.",
+"file": "kin/tita"
+},
+{
+"id": "kin/titlu",
+"han": "姪女",
+"tl": "ti̍t-lú.",
+"file": "kin/titlu"
+},
+{
+"id": "kin/guesing",
+"han": "外甥",
+"tl": "guē-sing.",
+"file": "kin/guesing"
+},
+{
+"id": "kin/guesinglu",
+"han": "外甥女",
+"tl": "guē-sing-lú.",
+"file": "kin/guesinglu"
+},
+{
+"id": "kin/tshinke",
+"han": "親家",
+"tl": "tshin-ke.",
+"file": "kin/tshinke"
+},
+{
+"id": "kin/tshennm",
+"han": "親姆",
+"tl": "tshenn-ḿ.",
+"file": "kin/tshennm"
+},
+{
+"id": "kin/tshinkekong",
+"han": "親家公",
+"tl": "tshin-ke-kong.",
+"file": "kin/tshinkekong"
+},
+{
+"id": "kin/tshennmpo",
+"han": "親姆婆",
+"tl": "tshenn-ḿ-pô.",
+"file": "kin/tshennmpo"
+},
+{
+"id": "kin/khepe",
+"han": "契爸",
+"tl": "khè-pē.",
+"file": "kin/khepe"
+},
+{
+"id": "kin/khebu",
+"han": "契母",
+"tl": "khè-bú.",
+"file": "kin/khebu"
+},
+{
+"id": "kin/p-kionghi",
+"han": "恭喜！恭喜！",
+"tl": "kiong-hí! kiong-hí!",
+"file": "kin/p-kionghi"
+},
+{
+"id": "kin/p-huat",
+"han": "恭喜發財。",
+"tl": "kiong-hí huat-tsâi.",
+"file": "kin/p-huat"
+},
+{
+"id": "kin/p-sinni",
+"han": "新年恭喜。",
+"tl": "sin-nî kiong-hí.",
+"file": "kin/p-sinni"
+},
+{
+"id": "kin/p-tsiah",
+"han": "食飽未？",
+"tl": "tsia̍h-pá--buē?",
+"file": "kin/p-tsiah"
+},
+{
+"id": "kin/p-kiukian",
+"han": "久見！久見！",
+"tl": "kiú-kiàn! kiú-kiàn!",
+"file": "kin/p-kiukian"
+},
+{
+"id": "kin/p-khong",
+"han": "身體健康，食百二。",
+"tl": "sin-thé kiān-khong, tsia̍h pah-jī.",
+"file": "kin/p-khong"
+},
+{
+"id": "kin/p-pingan",
+"han": "平安順序。",
+"tl": "pîng-an sūn-sī.",
+"file": "kin/p-pingan"
+},
+{
+"id": "kin/p-tosia",
+"han": "多謝！",
+"tl": "to-siā!",
+"file": "kin/p-tosia"
 }
 ]

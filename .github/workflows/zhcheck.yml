@@ -1,0 +1,28 @@
+name: 國語片段聽寫
+on:
+  push:
+    paths: ['zhcheck.txt']
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { k: [0,1,2,3,4,5,6,7] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q faster-whisper soundfile && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          cat > a.py <<'P'
+          import glob,subprocess,numpy as np,sys
+          from faster_whisper import WhisperModel
+          p=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8');k=int(sys.argv[1])
+          for f in sorted(glob.glob('zc/*.ogg'))[k::8]:
+              x=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True).stdout,np.float32)
+              x=np.concatenate([np.zeros(6400,np.float32),x,np.zeros(6400,np.float32),x,np.zeros(6400,np.float32)])
+              S,i=p.transcribe(x,language='zh',beam_size=3,initial_prompt='親戚的稱呼：伯伯、嬸嬸、姨丈、舅媽、姊夫、表妹。')
+              S=list(S);print('ZH|'+f[3:-4]+'|'+''.join(s.text for s in S)+'|%.2f'%(sum(s.avg_logprob for s in S)/max(1,len(S))),flush=True)
+          P
+          python a.py ${{ matrix.k }}

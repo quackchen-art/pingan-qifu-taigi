@@ -19864,5 +19864,1865 @@
 "han": "阿叔",
 "tl": "a-tsik;",
 "file": "kiny/atsik-8"
+},
+{
+"id": "kr/r1-apeh-0",
+"han": "大伯",
+"tl": "tuā-peh.",
+"file": "kr/r1-apeh-0"
+},
+{
+"id": "kr/r1-apeh-1",
+"han": "大伯",
+"tl": "tuā-peh!",
+"file": "kr/r1-apeh-1"
+},
+{
+"id": "kr/r2-apeh-0",
+"han": "二伯",
+"tl": "jī-peh.",
+"file": "kr/r2-apeh-0"
+},
+{
+"id": "kr/r2-apeh-1",
+"han": "二伯",
+"tl": "jī-peh!",
+"file": "kr/r2-apeh-1"
+},
+{
+"id": "kr/r3-apeh-0",
+"han": "三伯",
+"tl": "sann-peh.",
+"file": "kr/r3-apeh-0"
+},
+{
+"id": "kr/r3-apeh-1",
+"han": "三伯",
+"tl": "sann-peh!",
+"file": "kr/r3-apeh-1"
+},
+{
+"id": "kr/r4-apeh-0",
+"han": "四伯",
+"tl": "sì-peh.",
+"file": "kr/r4-apeh-0"
+},
+{
+"id": "kr/r4-apeh-1",
+"han": "四伯",
+"tl": "sì-peh!",
+"file": "kr/r4-apeh-1"
+},
+{
+"id": "kr/r5-apeh-0",
+"han": "五伯",
+"tl": "gōo-peh.",
+"file": "kr/r5-apeh-0"
+},
+{
+"id": "kr/r5-apeh-1",
+"han": "五伯",
+"tl": "gōo-peh!",
+"file": "kr/r5-apeh-1"
+},
+{
+"id": "kr/r6-apeh-0",
+"han": "六伯",
+"tl": "la̍k-peh.",
+"file": "kr/r6-apeh-0"
+},
+{
+"id": "kr/r6-apeh-1",
+"han": "六伯",
+"tl": "la̍k-peh!",
+"file": "kr/r6-apeh-1"
+},
+{
+"id": "kr/r9-apeh-0",
+"han": "屘伯",
+"tl": "ban-peh.",
+"file": "kr/r9-apeh-0"
+},
+{
+"id": "kr/r9-apeh-1",
+"han": "屘伯",
+"tl": "ban-peh!",
+"file": "kr/r9-apeh-1"
+},
+{
+"id": "kr/r1-am-0",
+"han": "大姆",
+"tl": "tuā-ḿ.",
+"file": "kr/r1-am-0"
+},
+{
+"id": "kr/r1-am-1",
+"han": "大姆",
+"tl": "tuā-ḿ!",
+"file": "kr/r1-am-1"
+},
+{
+"id": "kr/r2-am-0",
+"han": "二姆",
+"tl": "jī-ḿ.",
+"file": "kr/r2-am-0"
+},
+{
+"id": "kr/r2-am-1",
+"han": "二姆",
+"tl": "jī-ḿ!",
+"file": "kr/r2-am-1"
+},
+{
+"id": "kr/r3-am-0",
+"han": "三姆",
+"tl": "sann-ḿ.",
+"file": "kr/r3-am-0"
+},
+{
+"id": "kr/r3-am-1",
+"han": "三姆",
+"tl": "sann-ḿ!",
+"file": "kr/r3-am-1"
+},
+{
+"id": "kr/r4-am-0",
+"han": "四姆",
+"tl": "sì-ḿ.",
+"file": "kr/r4-am-0"
+},
+{
+"id": "kr/r4-am-1",
+"han": "四姆",
+"tl": "sì-ḿ!",
+"file": "kr/r4-am-1"
+},
+{
+"id": "kr/r5-am-0",
+"han": "五姆",
+"tl": "gōo-ḿ.",
+"file": "kr/r5-am-0"
+},
+{
+"id": "kr/r5-am-1",
+"han": "五姆",
+"tl": "gōo-ḿ!",
+"file": "kr/r5-am-1"
+},
+{
+"id": "kr/r6-am-0",
+"han": "六姆",
+"tl": "la̍k-ḿ.",
+"file": "kr/r6-am-0"
+},
+{
+"id": "kr/r6-am-1",
+"han": "六姆",
+"tl": "la̍k-ḿ!",
+"file": "kr/r6-am-1"
+},
+{
+"id": "kr/r9-am-0",
+"han": "屘姆",
+"tl": "ban-ḿ.",
+"file": "kr/r9-am-0"
+},
+{
+"id": "kr/r9-am-1",
+"han": "屘姆",
+"tl": "ban-ḿ!",
+"file": "kr/r9-am-1"
+},
+{
+"id": "kr/r1-atsik-0",
+"han": "大叔",
+"tl": "tuā-tsik.",
+"file": "kr/r1-atsik-0"
+},
+{
+"id": "kr/r1-atsik-1",
+"han": "大叔",
+"tl": "tuā-tsik!",
+"file": "kr/r1-atsik-1"
+},
+{
+"id": "kr/r2-atsik-0",
+"han": "二叔",
+"tl": "jī-tsik.",
+"file": "kr/r2-atsik-0"
+},
+{
+"id": "kr/r2-atsik-1",
+"han": "二叔",
+"tl": "jī-tsik!",
+"file": "kr/r2-atsik-1"
+},
+{
+"id": "kr/r3-atsik-0",
+"han": "三叔",
+"tl": "sann-tsik.",
+"file": "kr/r3-atsik-0"
+},
+{
+"id": "kr/r3-atsik-1",
+"han": "三叔",
+"tl": "sann-tsik!",
+"file": "kr/r3-atsik-1"
+},
+{
+"id": "kr/r4-atsik-0",
+"han": "四叔",
+"tl": "sì-tsik.",
+"file": "kr/r4-atsik-0"
+},
+{
+"id": "kr/r4-atsik-1",
+"han": "四叔",
+"tl": "sì-tsik!",
+"file": "kr/r4-atsik-1"
+},
+{
+"id": "kr/r5-atsik-0",
+"han": "五叔",
+"tl": "gōo-tsik.",
+"file": "kr/r5-atsik-0"
+},
+{
+"id": "kr/r5-atsik-1",
+"han": "五叔",
+"tl": "gōo-tsik!",
+"file": "kr/r5-atsik-1"
+},
+{
+"id": "kr/r6-atsik-0",
+"han": "六叔",
+"tl": "la̍k-tsik.",
+"file": "kr/r6-atsik-0"
+},
+{
+"id": "kr/r6-atsik-1",
+"han": "六叔",
+"tl": "la̍k-tsik!",
+"file": "kr/r6-atsik-1"
+},
+{
+"id": "kr/r9-atsik-0",
+"han": "屘叔",
+"tl": "ban-tsik.",
+"file": "kr/r9-atsik-0"
+},
+{
+"id": "kr/r9-atsik-1",
+"han": "屘叔",
+"tl": "ban-tsik!",
+"file": "kr/r9-atsik-1"
+},
+{
+"id": "kr/r1-atsim-0",
+"han": "大嬸",
+"tl": "tuā-tsím.",
+"file": "kr/r1-atsim-0"
+},
+{
+"id": "kr/r1-atsim-1",
+"han": "大嬸",
+"tl": "tuā-tsím!",
+"file": "kr/r1-atsim-1"
+},
+{
+"id": "kr/r2-atsim-0",
+"han": "二嬸",
+"tl": "jī-tsím.",
+"file": "kr/r2-atsim-0"
+},
+{
+"id": "kr/r2-atsim-1",
+"han": "二嬸",
+"tl": "jī-tsím!",
+"file": "kr/r2-atsim-1"
+},
+{
+"id": "kr/r3-atsim-0",
+"han": "三嬸",
+"tl": "sann-tsím.",
+"file": "kr/r3-atsim-0"
+},
+{
+"id": "kr/r3-atsim-1",
+"han": "三嬸",
+"tl": "sann-tsím!",
+"file": "kr/r3-atsim-1"
+},
+{
+"id": "kr/r4-atsim-0",
+"han": "四嬸",
+"tl": "sì-tsím.",
+"file": "kr/r4-atsim-0"
+},
+{
+"id": "kr/r4-atsim-1",
+"han": "四嬸",
+"tl": "sì-tsím!",
+"file": "kr/r4-atsim-1"
+},
+{
+"id": "kr/r5-atsim-0",
+"han": "五嬸",
+"tl": "gōo-tsím.",
+"file": "kr/r5-atsim-0"
+},
+{
+"id": "kr/r5-atsim-1",
+"han": "五嬸",
+"tl": "gōo-tsím!",
+"file": "kr/r5-atsim-1"
+},
+{
+"id": "kr/r6-atsim-0",
+"han": "六嬸",
+"tl": "la̍k-tsím.",
+"file": "kr/r6-atsim-0"
+},
+{
+"id": "kr/r6-atsim-1",
+"han": "六嬸",
+"tl": "la̍k-tsím!",
+"file": "kr/r6-atsim-1"
+},
+{
+"id": "kr/r9-atsim-0",
+"han": "屘嬸",
+"tl": "ban-tsím.",
+"file": "kr/r9-atsim-0"
+},
+{
+"id": "kr/r9-atsim-1",
+"han": "屘嬸",
+"tl": "ban-tsím!",
+"file": "kr/r9-atsim-1"
+},
+{
+"id": "kr/r1-akoo-0",
+"han": "大姑",
+"tl": "tuā-koo.",
+"file": "kr/r1-akoo-0"
+},
+{
+"id": "kr/r1-akoo-1",
+"han": "大姑",
+"tl": "tuā-koo!",
+"file": "kr/r1-akoo-1"
+},
+{
+"id": "kr/r2-akoo-0",
+"han": "二姑",
+"tl": "jī-koo.",
+"file": "kr/r2-akoo-0"
+},
+{
+"id": "kr/r2-akoo-1",
+"han": "二姑",
+"tl": "jī-koo!",
+"file": "kr/r2-akoo-1"
+},
+{
+"id": "kr/r3-akoo-0",
+"han": "三姑",
+"tl": "sann-koo.",
+"file": "kr/r3-akoo-0"
+},
+{
+"id": "kr/r3-akoo-1",
+"han": "三姑",
+"tl": "sann-koo!",
+"file": "kr/r3-akoo-1"
+},
+{
+"id": "kr/r4-akoo-0",
+"han": "四姑",
+"tl": "sì-koo.",
+"file": "kr/r4-akoo-0"
+},
+{
+"id": "kr/r4-akoo-1",
+"han": "四姑",
+"tl": "sì-koo!",
+"file": "kr/r4-akoo-1"
+},
+{
+"id": "kr/r5-akoo-0",
+"han": "五姑",
+"tl": "gōo-koo.",
+"file": "kr/r5-akoo-0"
+},
+{
+"id": "kr/r5-akoo-1",
+"han": "五姑",
+"tl": "gōo-koo!",
+"file": "kr/r5-akoo-1"
+},
+{
+"id": "kr/r6-akoo-0",
+"han": "六姑",
+"tl": "la̍k-koo.",
+"file": "kr/r6-akoo-0"
+},
+{
+"id": "kr/r6-akoo-1",
+"han": "六姑",
+"tl": "la̍k-koo!",
+"file": "kr/r6-akoo-1"
+},
+{
+"id": "kr/r9-akoo-0",
+"han": "屘姑",
+"tl": "ban-koo.",
+"file": "kr/r9-akoo-0"
+},
+{
+"id": "kr/r9-akoo-1",
+"han": "屘姑",
+"tl": "ban-koo!",
+"file": "kr/r9-akoo-1"
+},
+{
+"id": "kr/r1-aku-0",
+"han": "大舅",
+"tl": "tuā-kū.",
+"file": "kr/r1-aku-0"
+},
+{
+"id": "kr/r1-aku-1",
+"han": "大舅",
+"tl": "tuā-kū!",
+"file": "kr/r1-aku-1"
+},
+{
+"id": "kr/r2-aku-0",
+"han": "二舅",
+"tl": "jī-kū.",
+"file": "kr/r2-aku-0"
+},
+{
+"id": "kr/r2-aku-1",
+"han": "二舅",
+"tl": "jī-kū!",
+"file": "kr/r2-aku-1"
+},
+{
+"id": "kr/r3-aku-0",
+"han": "三舅",
+"tl": "sann-kū.",
+"file": "kr/r3-aku-0"
+},
+{
+"id": "kr/r3-aku-1",
+"han": "三舅",
+"tl": "sann-kū!",
+"file": "kr/r3-aku-1"
+},
+{
+"id": "kr/r4-aku-0",
+"han": "四舅",
+"tl": "sì-kū.",
+"file": "kr/r4-aku-0"
+},
+{
+"id": "kr/r4-aku-1",
+"han": "四舅",
+"tl": "sì-kū!",
+"file": "kr/r4-aku-1"
+},
+{
+"id": "kr/r5-aku-0",
+"han": "五舅",
+"tl": "gōo-kū.",
+"file": "kr/r5-aku-0"
+},
+{
+"id": "kr/r5-aku-1",
+"han": "五舅",
+"tl": "gōo-kū!",
+"file": "kr/r5-aku-1"
+},
+{
+"id": "kr/r6-aku-0",
+"han": "六舅",
+"tl": "la̍k-kū.",
+"file": "kr/r6-aku-0"
+},
+{
+"id": "kr/r6-aku-1",
+"han": "六舅",
+"tl": "la̍k-kū!",
+"file": "kr/r6-aku-1"
+},
+{
+"id": "kr/r9-aku-0",
+"han": "屘舅",
+"tl": "ban-kū.",
+"file": "kr/r9-aku-0"
+},
+{
+"id": "kr/r9-aku-1",
+"han": "屘舅",
+"tl": "ban-kū!",
+"file": "kr/r9-aku-1"
+},
+{
+"id": "kr/r1-akim-0",
+"han": "大妗",
+"tl": "tuā-kīm.",
+"file": "kr/r1-akim-0"
+},
+{
+"id": "kr/r1-akim-1",
+"han": "大妗",
+"tl": "tuā-kīm!",
+"file": "kr/r1-akim-1"
+},
+{
+"id": "kr/r2-akim-0",
+"han": "二妗",
+"tl": "jī-kīm.",
+"file": "kr/r2-akim-0"
+},
+{
+"id": "kr/r2-akim-1",
+"han": "二妗",
+"tl": "jī-kīm!",
+"file": "kr/r2-akim-1"
+},
+{
+"id": "kr/r3-akim-0",
+"han": "三妗",
+"tl": "sann-kīm.",
+"file": "kr/r3-akim-0"
+},
+{
+"id": "kr/r3-akim-1",
+"han": "三妗",
+"tl": "sann-kīm!",
+"file": "kr/r3-akim-1"
+},
+{
+"id": "kr/r4-akim-0",
+"han": "四妗",
+"tl": "sì-kīm.",
+"file": "kr/r4-akim-0"
+},
+{
+"id": "kr/r4-akim-1",
+"han": "四妗",
+"tl": "sì-kīm!",
+"file": "kr/r4-akim-1"
+},
+{
+"id": "kr/r5-akim-0",
+"han": "五妗",
+"tl": "gōo-kīm.",
+"file": "kr/r5-akim-0"
+},
+{
+"id": "kr/r5-akim-1",
+"han": "五妗",
+"tl": "gōo-kīm!",
+"file": "kr/r5-akim-1"
+},
+{
+"id": "kr/r6-akim-0",
+"han": "六妗",
+"tl": "la̍k-kīm.",
+"file": "kr/r6-akim-0"
+},
+{
+"id": "kr/r6-akim-1",
+"han": "六妗",
+"tl": "la̍k-kīm!",
+"file": "kr/r6-akim-1"
+},
+{
+"id": "kr/r9-akim-0",
+"han": "屘妗",
+"tl": "ban-kīm.",
+"file": "kr/r9-akim-0"
+},
+{
+"id": "kr/r9-akim-1",
+"han": "屘妗",
+"tl": "ban-kīm!",
+"file": "kr/r9-akim-1"
+},
+{
+"id": "kr/r1-ai-0",
+"han": "大姨",
+"tl": "tuā-î.",
+"file": "kr/r1-ai-0"
+},
+{
+"id": "kr/r1-ai-1",
+"han": "大姨",
+"tl": "tuā-î!",
+"file": "kr/r1-ai-1"
+},
+{
+"id": "kr/r2-ai-0",
+"han": "二姨",
+"tl": "jī-î.",
+"file": "kr/r2-ai-0"
+},
+{
+"id": "kr/r2-ai-1",
+"han": "二姨",
+"tl": "jī-î!",
+"file": "kr/r2-ai-1"
+},
+{
+"id": "kr/r3-ai-0",
+"han": "三姨",
+"tl": "sann-î.",
+"file": "kr/r3-ai-0"
+},
+{
+"id": "kr/r3-ai-1",
+"han": "三姨",
+"tl": "sann-î!",
+"file": "kr/r3-ai-1"
+},
+{
+"id": "kr/r4-ai-0",
+"han": "四姨",
+"tl": "sì-î.",
+"file": "kr/r4-ai-0"
+},
+{
+"id": "kr/r4-ai-1",
+"han": "四姨",
+"tl": "sì-î!",
+"file": "kr/r4-ai-1"
+},
+{
+"id": "kr/r5-ai-0",
+"han": "五姨",
+"tl": "gōo-î.",
+"file": "kr/r5-ai-0"
+},
+{
+"id": "kr/r5-ai-1",
+"han": "五姨",
+"tl": "gōo-î!",
+"file": "kr/r5-ai-1"
+},
+{
+"id": "kr/r6-ai-0",
+"han": "六姨",
+"tl": "la̍k-î.",
+"file": "kr/r6-ai-0"
+},
+{
+"id": "kr/r6-ai-1",
+"han": "六姨",
+"tl": "la̍k-î!",
+"file": "kr/r6-ai-1"
+},
+{
+"id": "kr/r9-ai-0",
+"han": "屘姨",
+"tl": "ban-î.",
+"file": "kr/r9-ai-0"
+},
+{
+"id": "kr/r9-ai-1",
+"han": "屘姨",
+"tl": "ban-î!",
+"file": "kr/r9-ai-1"
+},
+{
+"id": "kr/r1-kootiunn-0",
+"han": "大姑丈",
+"tl": "tuā-koo-tiūnn.",
+"file": "kr/r1-kootiunn-0"
+},
+{
+"id": "kr/r1-kootiunn-1",
+"han": "大姑丈",
+"tl": "tuā-koo-tiūnn!",
+"file": "kr/r1-kootiunn-1"
+},
+{
+"id": "kr/r2-kootiunn-0",
+"han": "二姑丈",
+"tl": "jī-koo-tiūnn.",
+"file": "kr/r2-kootiunn-0"
+},
+{
+"id": "kr/r2-kootiunn-1",
+"han": "二姑丈",
+"tl": "jī-koo-tiūnn!",
+"file": "kr/r2-kootiunn-1"
+},
+{
+"id": "kr/r3-kootiunn-0",
+"han": "三姑丈",
+"tl": "sann-koo-tiūnn.",
+"file": "kr/r3-kootiunn-0"
+},
+{
+"id": "kr/r3-kootiunn-1",
+"han": "三姑丈",
+"tl": "sann-koo-tiūnn!",
+"file": "kr/r3-kootiunn-1"
+},
+{
+"id": "kr/r4-kootiunn-0",
+"han": "四姑丈",
+"tl": "sì-koo-tiūnn.",
+"file": "kr/r4-kootiunn-0"
+},
+{
+"id": "kr/r4-kootiunn-1",
+"han": "四姑丈",
+"tl": "sì-koo-tiūnn!",
+"file": "kr/r4-kootiunn-1"
+},
+{
+"id": "kr/r5-kootiunn-0",
+"han": "五姑丈",
+"tl": "gōo-koo-tiūnn.",
+"file": "kr/r5-kootiunn-0"
+},
+{
+"id": "kr/r5-kootiunn-1",
+"han": "五姑丈",
+"tl": "gōo-koo-tiūnn!",
+"file": "kr/r5-kootiunn-1"
+},
+{
+"id": "kr/r6-kootiunn-0",
+"han": "六姑丈",
+"tl": "la̍k-koo-tiūnn.",
+"file": "kr/r6-kootiunn-0"
+},
+{
+"id": "kr/r6-kootiunn-1",
+"han": "六姑丈",
+"tl": "la̍k-koo-tiūnn!",
+"file": "kr/r6-kootiunn-1"
+},
+{
+"id": "kr/r9-kootiunn-0",
+"han": "屘姑丈",
+"tl": "ban-koo-tiūnn.",
+"file": "kr/r9-kootiunn-0"
+},
+{
+"id": "kr/r9-kootiunn-1",
+"han": "屘姑丈",
+"tl": "ban-koo-tiūnn!",
+"file": "kr/r9-kootiunn-1"
+},
+{
+"id": "kr/r1-itiunn-0",
+"han": "大姨丈",
+"tl": "tuā-î-tiūnn.",
+"file": "kr/r1-itiunn-0"
+},
+{
+"id": "kr/r1-itiunn-1",
+"han": "大姨丈",
+"tl": "tuā-î-tiūnn!",
+"file": "kr/r1-itiunn-1"
+},
+{
+"id": "kr/r2-itiunn-0",
+"han": "二姨丈",
+"tl": "jī-î-tiūnn.",
+"file": "kr/r2-itiunn-0"
+},
+{
+"id": "kr/r2-itiunn-1",
+"han": "二姨丈",
+"tl": "jī-î-tiūnn!",
+"file": "kr/r2-itiunn-1"
+},
+{
+"id": "kr/r3-itiunn-0",
+"han": "三姨丈",
+"tl": "sann-î-tiūnn.",
+"file": "kr/r3-itiunn-0"
+},
+{
+"id": "kr/r3-itiunn-1",
+"han": "三姨丈",
+"tl": "sann-î-tiūnn!",
+"file": "kr/r3-itiunn-1"
+},
+{
+"id": "kr/r4-itiunn-0",
+"han": "四姨丈",
+"tl": "sì-î-tiūnn.",
+"file": "kr/r4-itiunn-0"
+},
+{
+"id": "kr/r4-itiunn-1",
+"han": "四姨丈",
+"tl": "sì-î-tiūnn!",
+"file": "kr/r4-itiunn-1"
+},
+{
+"id": "kr/r5-itiunn-0",
+"han": "五姨丈",
+"tl": "gōo-î-tiūnn.",
+"file": "kr/r5-itiunn-0"
+},
+{
+"id": "kr/r5-itiunn-1",
+"han": "五姨丈",
+"tl": "gōo-î-tiūnn!",
+"file": "kr/r5-itiunn-1"
+},
+{
+"id": "kr/r6-itiunn-0",
+"han": "六姨丈",
+"tl": "la̍k-î-tiūnn.",
+"file": "kr/r6-itiunn-0"
+},
+{
+"id": "kr/r6-itiunn-1",
+"han": "六姨丈",
+"tl": "la̍k-î-tiūnn!",
+"file": "kr/r6-itiunn-1"
+},
+{
+"id": "kr/r9-itiunn-0",
+"han": "屘姨丈",
+"tl": "ban-î-tiūnn.",
+"file": "kr/r9-itiunn-0"
+},
+{
+"id": "kr/r9-itiunn-1",
+"han": "屘姨丈",
+"tl": "ban-î-tiūnn!",
+"file": "kr/r9-itiunn-1"
+},
+{
+"id": "kr/r1-ahiann-0",
+"han": "大兄",
+"tl": "tuā-hiann.",
+"file": "kr/r1-ahiann-0"
+},
+{
+"id": "kr/r1-ahiann-1",
+"han": "大兄",
+"tl": "tuā-hiann!",
+"file": "kr/r1-ahiann-1"
+},
+{
+"id": "kr/r2-ahiann-0",
+"han": "二兄",
+"tl": "jī-hiann.",
+"file": "kr/r2-ahiann-0"
+},
+{
+"id": "kr/r2-ahiann-1",
+"han": "二兄",
+"tl": "jī-hiann!",
+"file": "kr/r2-ahiann-1"
+},
+{
+"id": "kr/r3-ahiann-0",
+"han": "三兄",
+"tl": "sann-hiann.",
+"file": "kr/r3-ahiann-0"
+},
+{
+"id": "kr/r3-ahiann-1",
+"han": "三兄",
+"tl": "sann-hiann!",
+"file": "kr/r3-ahiann-1"
+},
+{
+"id": "kr/r4-ahiann-0",
+"han": "四兄",
+"tl": "sì-hiann.",
+"file": "kr/r4-ahiann-0"
+},
+{
+"id": "kr/r4-ahiann-1",
+"han": "四兄",
+"tl": "sì-hiann!",
+"file": "kr/r4-ahiann-1"
+},
+{
+"id": "kr/r1-atsi-0",
+"han": "大姊",
+"tl": "tuā-tsí.",
+"file": "kr/r1-atsi-0"
+},
+{
+"id": "kr/r1-atsi-1",
+"han": "大姊",
+"tl": "tuā-tsí!",
+"file": "kr/r1-atsi-1"
+},
+{
+"id": "kr/r2-atsi-0",
+"han": "二姊",
+"tl": "jī-tsí.",
+"file": "kr/r2-atsi-0"
+},
+{
+"id": "kr/r2-atsi-1",
+"han": "二姊",
+"tl": "jī-tsí!",
+"file": "kr/r2-atsi-1"
+},
+{
+"id": "kr/r3-atsi-0",
+"han": "三姊",
+"tl": "sann-tsí.",
+"file": "kr/r3-atsi-0"
+},
+{
+"id": "kr/r3-atsi-1",
+"han": "三姊",
+"tl": "sann-tsí!",
+"file": "kr/r3-atsi-1"
+},
+{
+"id": "kr/r4-atsi-0",
+"han": "四姊",
+"tl": "sì-tsí.",
+"file": "kr/r4-atsi-0"
+},
+{
+"id": "kr/r4-atsi-1",
+"han": "四姊",
+"tl": "sì-tsí!",
+"file": "kr/r4-atsi-1"
+},
+{
+"id": "kr/r1-aso-0",
+"han": "大嫂",
+"tl": "tuā-só.",
+"file": "kr/r1-aso-0"
+},
+{
+"id": "kr/r1-aso-1",
+"han": "大嫂",
+"tl": "tuā-só!",
+"file": "kr/r1-aso-1"
+},
+{
+"id": "kr/r2-aso-0",
+"han": "二嫂",
+"tl": "jī-só.",
+"file": "kr/r2-aso-0"
+},
+{
+"id": "kr/r2-aso-1",
+"han": "二嫂",
+"tl": "jī-só!",
+"file": "kr/r2-aso-1"
+},
+{
+"id": "kr/r3-aso-0",
+"han": "三嫂",
+"tl": "sann-só.",
+"file": "kr/r3-aso-0"
+},
+{
+"id": "kr/r3-aso-1",
+"han": "三嫂",
+"tl": "sann-só!",
+"file": "kr/r3-aso-1"
+},
+{
+"id": "kr/r4-aso-0",
+"han": "四嫂",
+"tl": "sì-só.",
+"file": "kr/r4-aso-0"
+},
+{
+"id": "kr/r4-aso-1",
+"han": "四嫂",
+"tl": "sì-só!",
+"file": "kr/r4-aso-1"
+},
+{
+"id": "kr/r1-tsihu-0",
+"han": "大姊夫",
+"tl": "tuā-tsí-hu.",
+"file": "kr/r1-tsihu-0"
+},
+{
+"id": "kr/r1-tsihu-1",
+"han": "大姊夫",
+"tl": "tuā-tsí-hu!",
+"file": "kr/r1-tsihu-1"
+},
+{
+"id": "kr/r2-tsihu-0",
+"han": "二姊夫",
+"tl": "jī-tsí-hu.",
+"file": "kr/r2-tsihu-0"
+},
+{
+"id": "kr/r2-tsihu-1",
+"han": "二姊夫",
+"tl": "jī-tsí-hu!",
+"file": "kr/r2-tsihu-1"
+},
+{
+"id": "kr/r3-tsihu-0",
+"han": "三姊夫",
+"tl": "sann-tsí-hu.",
+"file": "kr/r3-tsihu-0"
+},
+{
+"id": "kr/r3-tsihu-1",
+"han": "三姊夫",
+"tl": "sann-tsí-hu!",
+"file": "kr/r3-tsihu-1"
+},
+{
+"id": "kr/r4-tsihu-0",
+"han": "四姊夫",
+"tl": "sì-tsí-hu.",
+"file": "kr/r4-tsihu-0"
+},
+{
+"id": "kr/r4-tsihu-1",
+"han": "四姊夫",
+"tl": "sì-tsí-hu!",
+"file": "kr/r4-tsihu-1"
+},
+{
+"id": "kr/r1-pehkong-0",
+"han": "大伯公",
+"tl": "tuā-peh-kong.",
+"file": "kr/r1-pehkong-0"
+},
+{
+"id": "kr/r1-pehkong-1",
+"han": "大伯公",
+"tl": "tuā-peh-kong!",
+"file": "kr/r1-pehkong-1"
+},
+{
+"id": "kr/r2-pehkong-0",
+"han": "二伯公",
+"tl": "jī-peh-kong.",
+"file": "kr/r2-pehkong-0"
+},
+{
+"id": "kr/r2-pehkong-1",
+"han": "二伯公",
+"tl": "jī-peh-kong!",
+"file": "kr/r2-pehkong-1"
+},
+{
+"id": "kr/r3-pehkong-0",
+"han": "三伯公",
+"tl": "sann-peh-kong.",
+"file": "kr/r3-pehkong-0"
+},
+{
+"id": "kr/r3-pehkong-1",
+"han": "三伯公",
+"tl": "sann-peh-kong!",
+"file": "kr/r3-pehkong-1"
+},
+{
+"id": "kr/r4-pehkong-0",
+"han": "四伯公",
+"tl": "sì-peh-kong.",
+"file": "kr/r4-pehkong-0"
+},
+{
+"id": "kr/r4-pehkong-1",
+"han": "四伯公",
+"tl": "sì-peh-kong!",
+"file": "kr/r4-pehkong-1"
+},
+{
+"id": "kr/r5-pehkong-0",
+"han": "五伯公",
+"tl": "gōo-peh-kong.",
+"file": "kr/r5-pehkong-0"
+},
+{
+"id": "kr/r5-pehkong-1",
+"han": "五伯公",
+"tl": "gōo-peh-kong!",
+"file": "kr/r5-pehkong-1"
+},
+{
+"id": "kr/r6-pehkong-0",
+"han": "六伯公",
+"tl": "la̍k-peh-kong.",
+"file": "kr/r6-pehkong-0"
+},
+{
+"id": "kr/r6-pehkong-1",
+"han": "六伯公",
+"tl": "la̍k-peh-kong!",
+"file": "kr/r6-pehkong-1"
+},
+{
+"id": "kr/r9-pehkong-0",
+"han": "屘伯公",
+"tl": "ban-peh-kong.",
+"file": "kr/r9-pehkong-0"
+},
+{
+"id": "kr/r9-pehkong-1",
+"han": "屘伯公",
+"tl": "ban-peh-kong!",
+"file": "kr/r9-pehkong-1"
+},
+{
+"id": "kr/r1-mpo-0",
+"han": "大姆婆",
+"tl": "tuā-ḿ-pô.",
+"file": "kr/r1-mpo-0"
+},
+{
+"id": "kr/r1-mpo-1",
+"han": "大姆婆",
+"tl": "tuā-ḿ-pô!",
+"file": "kr/r1-mpo-1"
+},
+{
+"id": "kr/r2-mpo-0",
+"han": "二姆婆",
+"tl": "jī-ḿ-pô.",
+"file": "kr/r2-mpo-0"
+},
+{
+"id": "kr/r2-mpo-1",
+"han": "二姆婆",
+"tl": "jī-ḿ-pô!",
+"file": "kr/r2-mpo-1"
+},
+{
+"id": "kr/r3-mpo-0",
+"han": "三姆婆",
+"tl": "sann-ḿ-pô.",
+"file": "kr/r3-mpo-0"
+},
+{
+"id": "kr/r3-mpo-1",
+"han": "三姆婆",
+"tl": "sann-ḿ-pô!",
+"file": "kr/r3-mpo-1"
+},
+{
+"id": "kr/r4-mpo-0",
+"han": "四姆婆",
+"tl": "sì-ḿ-pô.",
+"file": "kr/r4-mpo-0"
+},
+{
+"id": "kr/r4-mpo-1",
+"han": "四姆婆",
+"tl": "sì-ḿ-pô!",
+"file": "kr/r4-mpo-1"
+},
+{
+"id": "kr/r5-mpo-0",
+"han": "五姆婆",
+"tl": "gōo-ḿ-pô.",
+"file": "kr/r5-mpo-0"
+},
+{
+"id": "kr/r5-mpo-1",
+"han": "五姆婆",
+"tl": "gōo-ḿ-pô!",
+"file": "kr/r5-mpo-1"
+},
+{
+"id": "kr/r6-mpo-0",
+"han": "六姆婆",
+"tl": "la̍k-ḿ-pô.",
+"file": "kr/r6-mpo-0"
+},
+{
+"id": "kr/r6-mpo-1",
+"han": "六姆婆",
+"tl": "la̍k-ḿ-pô!",
+"file": "kr/r6-mpo-1"
+},
+{
+"id": "kr/r9-mpo-0",
+"han": "屘姆婆",
+"tl": "ban-ḿ-pô.",
+"file": "kr/r9-mpo-0"
+},
+{
+"id": "kr/r9-mpo-1",
+"han": "屘姆婆",
+"tl": "ban-ḿ-pô!",
+"file": "kr/r9-mpo-1"
+},
+{
+"id": "kr/r1-tsikkong-0",
+"han": "大叔公",
+"tl": "tuā-tsik-kong.",
+"file": "kr/r1-tsikkong-0"
+},
+{
+"id": "kr/r1-tsikkong-1",
+"han": "大叔公",
+"tl": "tuā-tsik-kong!",
+"file": "kr/r1-tsikkong-1"
+},
+{
+"id": "kr/r2-tsikkong-0",
+"han": "二叔公",
+"tl": "jī-tsik-kong.",
+"file": "kr/r2-tsikkong-0"
+},
+{
+"id": "kr/r2-tsikkong-1",
+"han": "二叔公",
+"tl": "jī-tsik-kong!",
+"file": "kr/r2-tsikkong-1"
+},
+{
+"id": "kr/r3-tsikkong-0",
+"han": "三叔公",
+"tl": "sann-tsik-kong.",
+"file": "kr/r3-tsikkong-0"
+},
+{
+"id": "kr/r3-tsikkong-1",
+"han": "三叔公",
+"tl": "sann-tsik-kong!",
+"file": "kr/r3-tsikkong-1"
+},
+{
+"id": "kr/r4-tsikkong-0",
+"han": "四叔公",
+"tl": "sì-tsik-kong.",
+"file": "kr/r4-tsikkong-0"
+},
+{
+"id": "kr/r4-tsikkong-1",
+"han": "四叔公",
+"tl": "sì-tsik-kong!",
+"file": "kr/r4-tsikkong-1"
+},
+{
+"id": "kr/r5-tsikkong-0",
+"han": "五叔公",
+"tl": "gōo-tsik-kong.",
+"file": "kr/r5-tsikkong-0"
+},
+{
+"id": "kr/r5-tsikkong-1",
+"han": "五叔公",
+"tl": "gōo-tsik-kong!",
+"file": "kr/r5-tsikkong-1"
+},
+{
+"id": "kr/r6-tsikkong-0",
+"han": "六叔公",
+"tl": "la̍k-tsik-kong.",
+"file": "kr/r6-tsikkong-0"
+},
+{
+"id": "kr/r6-tsikkong-1",
+"han": "六叔公",
+"tl": "la̍k-tsik-kong!",
+"file": "kr/r6-tsikkong-1"
+},
+{
+"id": "kr/r9-tsikkong-0",
+"han": "屘叔公",
+"tl": "ban-tsik-kong.",
+"file": "kr/r9-tsikkong-0"
+},
+{
+"id": "kr/r9-tsikkong-1",
+"han": "屘叔公",
+"tl": "ban-tsik-kong!",
+"file": "kr/r9-tsikkong-1"
+},
+{
+"id": "kr/r1-tsimpo-0",
+"han": "大嬸婆",
+"tl": "tuā-tsím-pô.",
+"file": "kr/r1-tsimpo-0"
+},
+{
+"id": "kr/r1-tsimpo-1",
+"han": "大嬸婆",
+"tl": "tuā-tsím-pô!",
+"file": "kr/r1-tsimpo-1"
+},
+{
+"id": "kr/r2-tsimpo-0",
+"han": "二嬸婆",
+"tl": "jī-tsím-pô.",
+"file": "kr/r2-tsimpo-0"
+},
+{
+"id": "kr/r2-tsimpo-1",
+"han": "二嬸婆",
+"tl": "jī-tsím-pô!",
+"file": "kr/r2-tsimpo-1"
+},
+{
+"id": "kr/r3-tsimpo-0",
+"han": "三嬸婆",
+"tl": "sann-tsím-pô.",
+"file": "kr/r3-tsimpo-0"
+},
+{
+"id": "kr/r3-tsimpo-1",
+"han": "三嬸婆",
+"tl": "sann-tsím-pô!",
+"file": "kr/r3-tsimpo-1"
+},
+{
+"id": "kr/r4-tsimpo-0",
+"han": "四嬸婆",
+"tl": "sì-tsím-pô.",
+"file": "kr/r4-tsimpo-0"
+},
+{
+"id": "kr/r4-tsimpo-1",
+"han": "四嬸婆",
+"tl": "sì-tsím-pô!",
+"file": "kr/r4-tsimpo-1"
+},
+{
+"id": "kr/r5-tsimpo-0",
+"han": "五嬸婆",
+"tl": "gōo-tsím-pô.",
+"file": "kr/r5-tsimpo-0"
+},
+{
+"id": "kr/r5-tsimpo-1",
+"han": "五嬸婆",
+"tl": "gōo-tsím-pô!",
+"file": "kr/r5-tsimpo-1"
+},
+{
+"id": "kr/r6-tsimpo-0",
+"han": "六嬸婆",
+"tl": "la̍k-tsím-pô.",
+"file": "kr/r6-tsimpo-0"
+},
+{
+"id": "kr/r6-tsimpo-1",
+"han": "六嬸婆",
+"tl": "la̍k-tsím-pô!",
+"file": "kr/r6-tsimpo-1"
+},
+{
+"id": "kr/r9-tsimpo-0",
+"han": "屘嬸婆",
+"tl": "ban-tsím-pô.",
+"file": "kr/r9-tsimpo-0"
+},
+{
+"id": "kr/r9-tsimpo-1",
+"han": "屘嬸婆",
+"tl": "ban-tsím-pô!",
+"file": "kr/r9-tsimpo-1"
+},
+{
+"id": "kr/r1-koopo-0",
+"han": "大姑婆",
+"tl": "tuā-koo-pô.",
+"file": "kr/r1-koopo-0"
+},
+{
+"id": "kr/r1-koopo-1",
+"han": "大姑婆",
+"tl": "tuā-koo-pô!",
+"file": "kr/r1-koopo-1"
+},
+{
+"id": "kr/r2-koopo-0",
+"han": "二姑婆",
+"tl": "jī-koo-pô.",
+"file": "kr/r2-koopo-0"
+},
+{
+"id": "kr/r2-koopo-1",
+"han": "二姑婆",
+"tl": "jī-koo-pô!",
+"file": "kr/r2-koopo-1"
+},
+{
+"id": "kr/r3-koopo-0",
+"han": "三姑婆",
+"tl": "sann-koo-pô.",
+"file": "kr/r3-koopo-0"
+},
+{
+"id": "kr/r3-koopo-1",
+"han": "三姑婆",
+"tl": "sann-koo-pô!",
+"file": "kr/r3-koopo-1"
+},
+{
+"id": "kr/r4-koopo-0",
+"han": "四姑婆",
+"tl": "sì-koo-pô.",
+"file": "kr/r4-koopo-0"
+},
+{
+"id": "kr/r4-koopo-1",
+"han": "四姑婆",
+"tl": "sì-koo-pô!",
+"file": "kr/r4-koopo-1"
+},
+{
+"id": "kr/r5-koopo-0",
+"han": "五姑婆",
+"tl": "gōo-koo-pô.",
+"file": "kr/r5-koopo-0"
+},
+{
+"id": "kr/r5-koopo-1",
+"han": "五姑婆",
+"tl": "gōo-koo-pô!",
+"file": "kr/r5-koopo-1"
+},
+{
+"id": "kr/r6-koopo-0",
+"han": "六姑婆",
+"tl": "la̍k-koo-pô.",
+"file": "kr/r6-koopo-0"
+},
+{
+"id": "kr/r6-koopo-1",
+"han": "六姑婆",
+"tl": "la̍k-koo-pô!",
+"file": "kr/r6-koopo-1"
+},
+{
+"id": "kr/r9-koopo-0",
+"han": "屘姑婆",
+"tl": "ban-koo-pô.",
+"file": "kr/r9-koopo-0"
+},
+{
+"id": "kr/r9-koopo-1",
+"han": "屘姑婆",
+"tl": "ban-koo-pô!",
+"file": "kr/r9-koopo-1"
+},
+{
+"id": "kr/r1-tiunnkong-0",
+"han": "大丈公",
+"tl": "tuā-tiūnn-kong.",
+"file": "kr/r1-tiunnkong-0"
+},
+{
+"id": "kr/r1-tiunnkong-1",
+"han": "大丈公",
+"tl": "tuā-tiūnn-kong!",
+"file": "kr/r1-tiunnkong-1"
+},
+{
+"id": "kr/r2-tiunnkong-0",
+"han": "二丈公",
+"tl": "jī-tiūnn-kong.",
+"file": "kr/r2-tiunnkong-0"
+},
+{
+"id": "kr/r2-tiunnkong-1",
+"han": "二丈公",
+"tl": "jī-tiūnn-kong!",
+"file": "kr/r2-tiunnkong-1"
+},
+{
+"id": "kr/r3-tiunnkong-0",
+"han": "三丈公",
+"tl": "sann-tiūnn-kong.",
+"file": "kr/r3-tiunnkong-0"
+},
+{
+"id": "kr/r3-tiunnkong-1",
+"han": "三丈公",
+"tl": "sann-tiūnn-kong!",
+"file": "kr/r3-tiunnkong-1"
+},
+{
+"id": "kr/r4-tiunnkong-0",
+"han": "四丈公",
+"tl": "sì-tiūnn-kong.",
+"file": "kr/r4-tiunnkong-0"
+},
+{
+"id": "kr/r4-tiunnkong-1",
+"han": "四丈公",
+"tl": "sì-tiūnn-kong!",
+"file": "kr/r4-tiunnkong-1"
+},
+{
+"id": "kr/r5-tiunnkong-0",
+"han": "五丈公",
+"tl": "gōo-tiūnn-kong.",
+"file": "kr/r5-tiunnkong-0"
+},
+{
+"id": "kr/r5-tiunnkong-1",
+"han": "五丈公",
+"tl": "gōo-tiūnn-kong!",
+"file": "kr/r5-tiunnkong-1"
+},
+{
+"id": "kr/r6-tiunnkong-0",
+"han": "六丈公",
+"tl": "la̍k-tiūnn-kong.",
+"file": "kr/r6-tiunnkong-0"
+},
+{
+"id": "kr/r6-tiunnkong-1",
+"han": "六丈公",
+"tl": "la̍k-tiūnn-kong!",
+"file": "kr/r6-tiunnkong-1"
+},
+{
+"id": "kr/r9-tiunnkong-0",
+"han": "屘丈公",
+"tl": "ban-tiūnn-kong.",
+"file": "kr/r9-tiunnkong-0"
+},
+{
+"id": "kr/r9-tiunnkong-1",
+"han": "屘丈公",
+"tl": "ban-tiūnn-kong!",
+"file": "kr/r9-tiunnkong-1"
+},
+{
+"id": "kr/r1-kukong-0",
+"han": "大舅公",
+"tl": "tuā-kū-kong.",
+"file": "kr/r1-kukong-0"
+},
+{
+"id": "kr/r1-kukong-1",
+"han": "大舅公",
+"tl": "tuā-kū-kong!",
+"file": "kr/r1-kukong-1"
+},
+{
+"id": "kr/r2-kukong-0",
+"han": "二舅公",
+"tl": "jī-kū-kong.",
+"file": "kr/r2-kukong-0"
+},
+{
+"id": "kr/r2-kukong-1",
+"han": "二舅公",
+"tl": "jī-kū-kong!",
+"file": "kr/r2-kukong-1"
+},
+{
+"id": "kr/r3-kukong-0",
+"han": "三舅公",
+"tl": "sann-kū-kong.",
+"file": "kr/r3-kukong-0"
+},
+{
+"id": "kr/r3-kukong-1",
+"han": "三舅公",
+"tl": "sann-kū-kong!",
+"file": "kr/r3-kukong-1"
+},
+{
+"id": "kr/r4-kukong-0",
+"han": "四舅公",
+"tl": "sì-kū-kong.",
+"file": "kr/r4-kukong-0"
+},
+{
+"id": "kr/r4-kukong-1",
+"han": "四舅公",
+"tl": "sì-kū-kong!",
+"file": "kr/r4-kukong-1"
+},
+{
+"id": "kr/r5-kukong-0",
+"han": "五舅公",
+"tl": "gōo-kū-kong.",
+"file": "kr/r5-kukong-0"
+},
+{
+"id": "kr/r5-kukong-1",
+"han": "五舅公",
+"tl": "gōo-kū-kong!",
+"file": "kr/r5-kukong-1"
+},
+{
+"id": "kr/r6-kukong-0",
+"han": "六舅公",
+"tl": "la̍k-kū-kong.",
+"file": "kr/r6-kukong-0"
+},
+{
+"id": "kr/r6-kukong-1",
+"han": "六舅公",
+"tl": "la̍k-kū-kong!",
+"file": "kr/r6-kukong-1"
+},
+{
+"id": "kr/r9-kukong-0",
+"han": "屘舅公",
+"tl": "ban-kū-kong.",
+"file": "kr/r9-kukong-0"
+},
+{
+"id": "kr/r9-kukong-1",
+"han": "屘舅公",
+"tl": "ban-kū-kong!",
+"file": "kr/r9-kukong-1"
+},
+{
+"id": "kr/r1-kimpo-0",
+"han": "大妗婆",
+"tl": "tuā-kīm-pô.",
+"file": "kr/r1-kimpo-0"
+},
+{
+"id": "kr/r1-kimpo-1",
+"han": "大妗婆",
+"tl": "tuā-kīm-pô!",
+"file": "kr/r1-kimpo-1"
+},
+{
+"id": "kr/r2-kimpo-0",
+"han": "二妗婆",
+"tl": "jī-kīm-pô.",
+"file": "kr/r2-kimpo-0"
+},
+{
+"id": "kr/r2-kimpo-1",
+"han": "二妗婆",
+"tl": "jī-kīm-pô!",
+"file": "kr/r2-kimpo-1"
+},
+{
+"id": "kr/r3-kimpo-0",
+"han": "三妗婆",
+"tl": "sann-kīm-pô.",
+"file": "kr/r3-kimpo-0"
+},
+{
+"id": "kr/r3-kimpo-1",
+"han": "三妗婆",
+"tl": "sann-kīm-pô!",
+"file": "kr/r3-kimpo-1"
+},
+{
+"id": "kr/r4-kimpo-0",
+"han": "四妗婆",
+"tl": "sì-kīm-pô.",
+"file": "kr/r4-kimpo-0"
+},
+{
+"id": "kr/r4-kimpo-1",
+"han": "四妗婆",
+"tl": "sì-kīm-pô!",
+"file": "kr/r4-kimpo-1"
+},
+{
+"id": "kr/r5-kimpo-0",
+"han": "五妗婆",
+"tl": "gōo-kīm-pô.",
+"file": "kr/r5-kimpo-0"
+},
+{
+"id": "kr/r5-kimpo-1",
+"han": "五妗婆",
+"tl": "gōo-kīm-pô!",
+"file": "kr/r5-kimpo-1"
+},
+{
+"id": "kr/r6-kimpo-0",
+"han": "六妗婆",
+"tl": "la̍k-kīm-pô.",
+"file": "kr/r6-kimpo-0"
+},
+{
+"id": "kr/r6-kimpo-1",
+"han": "六妗婆",
+"tl": "la̍k-kīm-pô!",
+"file": "kr/r6-kimpo-1"
+},
+{
+"id": "kr/r9-kimpo-0",
+"han": "屘妗婆",
+"tl": "ban-kīm-pô.",
+"file": "kr/r9-kimpo-0"
+},
+{
+"id": "kr/r9-kimpo-1",
+"han": "屘妗婆",
+"tl": "ban-kīm-pô!",
+"file": "kr/r9-kimpo-1"
+},
+{
+"id": "kr/r1-ipo-0",
+"han": "大姨婆",
+"tl": "tuā-î-pô.",
+"file": "kr/r1-ipo-0"
+},
+{
+"id": "kr/r1-ipo-1",
+"han": "大姨婆",
+"tl": "tuā-î-pô!",
+"file": "kr/r1-ipo-1"
+},
+{
+"id": "kr/r2-ipo-0",
+"han": "二姨婆",
+"tl": "jī-î-pô.",
+"file": "kr/r2-ipo-0"
+},
+{
+"id": "kr/r2-ipo-1",
+"han": "二姨婆",
+"tl": "jī-î-pô!",
+"file": "kr/r2-ipo-1"
+},
+{
+"id": "kr/r3-ipo-0",
+"han": "三姨婆",
+"tl": "sann-î-pô.",
+"file": "kr/r3-ipo-0"
+},
+{
+"id": "kr/r3-ipo-1",
+"han": "三姨婆",
+"tl": "sann-î-pô!",
+"file": "kr/r3-ipo-1"
+},
+{
+"id": "kr/r4-ipo-0",
+"han": "四姨婆",
+"tl": "sì-î-pô.",
+"file": "kr/r4-ipo-0"
+},
+{
+"id": "kr/r4-ipo-1",
+"han": "四姨婆",
+"tl": "sì-î-pô!",
+"file": "kr/r4-ipo-1"
+},
+{
+"id": "kr/r5-ipo-0",
+"han": "五姨婆",
+"tl": "gōo-î-pô.",
+"file": "kr/r5-ipo-0"
+},
+{
+"id": "kr/r5-ipo-1",
+"han": "五姨婆",
+"tl": "gōo-î-pô!",
+"file": "kr/r5-ipo-1"
+},
+{
+"id": "kr/r6-ipo-0",
+"han": "六姨婆",
+"tl": "la̍k-î-pô.",
+"file": "kr/r6-ipo-0"
+},
+{
+"id": "kr/r6-ipo-1",
+"han": "六姨婆",
+"tl": "la̍k-î-pô!",
+"file": "kr/r6-ipo-1"
+},
+{
+"id": "kr/r9-ipo-0",
+"han": "屘姨婆",
+"tl": "ban-î-pô.",
+"file": "kr/r9-ipo-0"
+},
+{
+"id": "kr/r9-ipo-1",
+"han": "屘姨婆",
+"tl": "ban-î-pô!",
+"file": "kr/r9-ipo-1"
+},
+{
+"id": "kr/khekiann-0",
+"han": "契囝",
+"tl": "khè-kiánn.",
+"file": "kr/khekiann-0"
+},
+{
+"id": "kr/khekiann-1",
+"han": "契囝",
+"tl": "khè-kiánn!",
+"file": "kr/khekiann-1"
+},
+{
+"id": "kr/p-tsiokku-0",
+"han": "足久無看矣！",
+"tl": "tsiok kú bô khuànn--ah.",
+"file": "kr/p-tsiokku-0"
+},
+{
+"id": "kr/p-tsiokku-1",
+"han": "足久無看矣！",
+"tl": "tsiok kú bô khuànn--ah!",
+"file": "kr/p-tsiokku-1"
+},
+{
+"id": "kr/p-tuahan-0",
+"han": "緊大漢！",
+"tl": "kín tuā-hàn.",
+"file": "kr/p-tuahan-0"
+},
+{
+"id": "kr/p-tuahan-1",
+"han": "緊大漢！",
+"tl": "kín tuā-hàn!",
+"file": "kr/p-tuahan-1"
+},
+{
+"id": "kr/p-inglai-0",
+"han": "有閒才閣來坐。",
+"tl": "ū-îng tsiah-koh lâi tsē.",
+"file": "kr/p-inglai-0"
+},
+{
+"id": "kr/p-inglai-1",
+"han": "有閒才閣來坐。",
+"tl": "ū-îng tsiah-koh lâi tsē!",
+"file": "kr/p-inglai-1"
+},
+{
+"id": "kr/p-tngkhi-0",
+"han": "我欲轉去矣。",
+"tl": "guá beh tńg--khì--ah.",
+"file": "kr/p-tngkhi-0"
+},
+{
+"id": "kr/p-tngkhi-1",
+"han": "我欲轉去矣。",
+"tl": "guá beh tńg--khì--ah!",
+"file": "kr/p-tngkhi-1"
+},
+{
+"id": "kr/p-juì-0",
+"han": "萬事如意。",
+"tl": "bān-sū jû-ì.",
+"file": "kr/p-juì-0"
+},
+{
+"id": "kr/p-juì-1",
+"han": "萬事如意。",
+"tl": "bān-sū jû-ì!",
+"file": "kr/p-juì-1"
 }
 ]

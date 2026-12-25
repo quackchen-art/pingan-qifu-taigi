@@ -22302,18 +22302,6 @@
 "file": "kw/w55a52ec-1"
 },
 {
-"id": "kw/w86209f0-0",
-"han": "𠢕大漢。",
-"tl": "gâu tuā-hàn.",
-"file": "kw/w86209f0-0"
-},
-{
-"id": "kw/w86209f0-1",
-"han": "𠢕大漢！",
-"tl": "gâu tuā-hàn!",
-"file": "kw/w86209f0-1"
-},
-{
 "id": "kw/wd6a6412-0",
 "han": "翁某同心。",
 "tl": "ang-bóo tâng-sim.",
@@ -23032,5 +23020,17 @@
 "han": "阿爸阿母！",
 "tl": "a-pah a-bú!",
 "file": "kw/w8a6b25e-1"
+},
+{
+"id": "kw/we901a7a-0",
+"han": "緊大漢。",
+"tl": "kín tuā-hàn.",
+"file": "kw/we901a7a-0"
+},
+{
+"id": "kw/we901a7a-1",
+"han": "緊大漢！",
+"tl": "kín tuā-hàn!",
+"file": "kw/we901a7a-1"
 }
 ]

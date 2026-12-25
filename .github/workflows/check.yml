@@ -21,7 +21,8 @@ jobs:
           import json, subprocess, numpy as np
           from transformers import pipeline
           pre = open('check.txt').read().strip()
-          M = [c for c in json.load(open('/tmp/manifest.json', encoding='utf-8')) if c['id'].startswith(pre)][${{ matrix.k }}::6]
+          ONLY = set(open('checkonly.txt').read().split())   # 空的就全部
+          M = [c for c in json.load(open('/tmp/manifest.json', encoding='utf-8')) if c['id'].startswith(pre) and (not ONLY or c['id'] in ONLY)][${{ matrix.k }}::6]
           def wav(f):
               b = subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True).stdout
               return np.frombuffer(b, np.float32)

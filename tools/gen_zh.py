@@ -15,12 +15,16 @@ _w,_r=sf.read('data/example.wav',dtype='float32');_w=_w.mean(1) if _w.ndim>1 els
 pw=torchaudio.functional.resample(torch.from_numpy(_w)[None],_r,16000);pt=P
 TN={'ˊ':'2','ˇ':'3','ˋ':'4','˙':'5'}
 def ann(w,z):return ''.join(c+'[:'+(y[:-1]+TN[y[-1]] if y[-1] in TN else y+'1')+']' for c,y in zip(w,z.split()))
+RT='retake' in sys.argv[1]
+def FORMS(w,c):
+    a=ann(w,c['zy'])
+    return [a+'，'+a+'。',w+'！'+w+'！','他是我的，'+a+'。','大家好，'+w+'。',w+'、'+w+'、'+w+'。',a+'。'+a+'。'] if RT else [w+'。',w+'，'+w+'。','我要叫他，'+w+'。']
 R=[];t0=time.time()
 for j,c in enumerate(L[k::n]):
     w=c['w']
-    for q,s in enumerate([w+'。',w+'，'+w+'。','我要叫他，'+w+'。']):
+    for q,s in enumerate(FORMS(w,c)):
         try:
-            random.seed(q);torch.manual_seed(100+q);np.random.seed(q)
+            random.seed(q);torch.manual_seed((700 if RT else 100)+q);np.random.seed(q)
             a=v.inference_zero_shot_no_normalize(s,pt,pw)['tts_speech']
             f=f'{out}/{c["id"]}-{q}';sf.write(f+'.wav',a[0].numpy(),22050)
             R.append({'id':c['id'],'w':w,'q':q,'dur':a.shape[1]/22050})

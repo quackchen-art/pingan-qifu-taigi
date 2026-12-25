@@ -2,15 +2,15 @@
 python gen_zh.py zhwords.json <第幾份> <共幾份> <輸出資料夾>。每個詞做四種念法，再用 Whisper 聽寫，結果寫進 json。"""
 import json,sys,os,random,subprocess,time
 sys.path.insert(0,'.')
+import faulthandler,types;faulthandler.enable()
+g2=types.ModuleType('g2pw');g2.G2PWConverter=object;sys.modules['g2pw']=g2   # 注音自己給，不需要 g2pw（在 CI 會當掉）
 import torch,torchaudio,numpy as np
-from single_inference import CustomCosyVoice,get_bopomofo_rare
+from single_inference import CustomCosyVoice
 from cosyvoice.utils.file_utils import load_wav
-from g2pw import G2PWConverter
-torch.set_num_threads(os.cpu_count())
 L=json.load(open(sys.argv[1],encoding='utf-8'));k,n,out=int(sys.argv[2]),int(sys.argv[3]),sys.argv[4];os.makedirs(out,exist_ok=True)
-v=CustomCosyVoice('MediaTek-Research/BreezyVoice');g=G2PWConverter()
+v=CustomCosyVoice('MediaTek-Research/BreezyVoice');print('模型載好',flush=True)
 P='在密碼學中，加密是將明文資訊改變為難以讀取的密文內容，使之不可讀的方法。只有擁有解密方法的對象，經由解密過程才能將密文還原為正常可讀的內容。'
-pw=load_wav('data/example.wav',16000);pt=get_bopomofo_rare(P,g)
+pw=load_wav('data/example.wav',16000);pt=P
 TN={'ˊ':'2','ˇ':'3','ˋ':'4','˙':'5'}
 def ann(w,z):return ''.join(c+'[:'+(y[:-1]+TN[y[-1]] if y[-1] in TN else y+'1')+']' for c,y in zip(w,z.split()))
 R=[];t0=time.time()

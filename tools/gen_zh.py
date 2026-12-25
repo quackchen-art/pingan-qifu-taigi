@@ -7,6 +7,7 @@ g2=types.ModuleType('g2pw');g2.G2PWConverter=object;sys.modules['g2pw']=g2   # �
 import torch,torchaudio,numpy as np
 from single_inference import CustomCosyVoice
 import soundfile as sf
+torch.set_num_threads(os.cpu_count())   # single_inference 會設成 1，這裡改回來
 L=json.load(open(sys.argv[1],encoding='utf-8'));k,n,out=int(sys.argv[2]),int(sys.argv[3]),sys.argv[4];os.makedirs(out,exist_ok=True)
 v=CustomCosyVoice('MediaTek-Research/BreezyVoice');print('模型載好',flush=True)
 P='在密碼學中，加密是將明文資訊改變為難以讀取的密文內容，使之不可讀的方法。只有擁有解密方法的對象，經由解密過程才能將密文還原為正常可讀的內容。'

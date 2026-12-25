@@ -21714,15 +21714,1323 @@
 "file": "kr/p-tngkhi-1"
 },
 {
-"id": "kr/p-juì-0",
+"id": "kr/p-jui-0",
 "han": "萬事如意。",
 "tl": "bān-sū jû-ì.",
-"file": "kr/p-juì-0"
+"file": "kr/p-jui-0"
 },
 {
-"id": "kr/p-juì-1",
+"id": "kr/p-jui-1",
 "han": "萬事如意。",
 "tl": "bān-sū jû-ì!",
-"file": "kr/p-juì-1"
+"file": "kr/p-jui-1"
+},
+{
+"id": "kw/w5445827-0",
+"han": "羊年行大運。",
+"tl": "iûnn-nî kiânn tuā-ūn.",
+"file": "kw/w5445827-0"
+},
+{
+"id": "kw/w5445827-1",
+"han": "羊年行大運！",
+"tl": "iûnn-nî kiânn tuā-ūn!",
+"file": "kw/w5445827-1"
+},
+{
+"id": "kw/w8c2e882-0",
+"han": "羊仔咩咩叫。",
+"tl": "iûnn-á meh-meh kiò.",
+"file": "kw/w8c2e882-0"
+},
+{
+"id": "kw/w8c2e882-1",
+"han": "羊仔咩咩叫！",
+"tl": "iûnn-á meh-meh kiò!",
+"file": "kw/w8c2e882-1"
+},
+{
+"id": "kw/w844dfc2-0",
+"han": "予你逐工笑。",
+"tl": "hōo lí ta̍k-kang tshiò.",
+"file": "kw/w844dfc2-0"
+},
+{
+"id": "kw/w844dfc2-1",
+"han": "予你逐工笑！",
+"tl": "hōo lí ta̍k-kang tshiò!",
+"file": "kw/w844dfc2-1"
+},
+{
+"id": "kw/we5a6eb6-0",
+"han": "羊年好過年。",
+"tl": "iûnn-nî hó kuè-nî.",
+"file": "kw/we5a6eb6-0"
+},
+{
+"id": "kw/we5a6eb6-1",
+"han": "羊年好過年！",
+"tl": "iûnn-nî hó kuè-nî!",
+"file": "kw/we5a6eb6-1"
+},
+{
+"id": "kw/wdb8926c-0",
+"han": "年年大趁錢。",
+"tl": "nî-nî tuā thàn-tsînn.",
+"file": "kw/wdb8926c-0"
+},
+{
+"id": "kw/wdb8926c-1",
+"han": "年年大趁錢！",
+"tl": "nî-nî tuā thàn-tsînn!",
+"file": "kw/wdb8926c-1"
+},
+{
+"id": "kw/w59dc7d5-0",
+"han": "羊年人人好。",
+"tl": "iûnn-nî lâng-lâng hó.",
+"file": "kw/w59dc7d5-0"
+},
+{
+"id": "kw/w59dc7d5-1",
+"han": "羊年人人好！",
+"tl": "iûnn-nî lâng-lâng hó!",
+"file": "kw/w59dc7d5-1"
+},
+{
+"id": "kw/w6212f99-0",
+"han": "平安無煩惱。",
+"tl": "pîng-an bô huân-ló.",
+"file": "kw/w6212f99-0"
+},
+{
+"id": "kw/w6212f99-1",
+"han": "平安無煩惱！",
+"tl": "pîng-an bô huân-ló!",
+"file": "kw/w6212f99-1"
+},
+{
+"id": "kw/w4ef7c46-0",
+"han": "羊年步步高。",
+"tl": "iûnn-nî pōo-pōo ko.",
+"file": "kw/w4ef7c46-0"
+},
+{
+"id": "kw/w4ef7c46-1",
+"han": "羊年步步高！",
+"tl": "iûnn-nî pōo-pōo ko!",
+"file": "kw/w4ef7c46-1"
+},
+{
+"id": "kw/wd89b9c6-0",
+"han": "愈來愈好。",
+"tl": "jú lâi jú hó.",
+"file": "kw/wd89b9c6-0"
+},
+{
+"id": "kw/wd89b9c6-1",
+"han": "愈來愈好！",
+"tl": "jú lâi jú hó!",
+"file": "kw/wd89b9c6-1"
+},
+{
+"id": "kw/w1703e0d-0",
+"han": "三羊開泰。",
+"tl": "sam-iông khai-thài.",
+"file": "kw/w1703e0d-0"
+},
+{
+"id": "kw/w1703e0d-1",
+"han": "三羊開泰！",
+"tl": "sam-iông khai-thài!",
+"file": "kw/w1703e0d-1"
+},
+{
+"id": "kw/wd2db4be-0",
+"han": "萬事如意。",
+"tl": "bān-sū jû-ì.",
+"file": "kw/wd2db4be-0"
+},
+{
+"id": "kw/wd2db4be-1",
+"han": "萬事如意！",
+"tl": "bān-sū jû-ì!",
+"file": "kw/wd2db4be-1"
+},
+{
+"id": "kw/wd40afdd-0",
+"han": "喜氣洋洋過羊年。",
+"tl": "hí-khì iông-iông kuè iûnn-nî.",
+"file": "kw/wd40afdd-0"
+},
+{
+"id": "kw/wd40afdd-1",
+"han": "喜氣洋洋過羊年！",
+"tl": "hí-khì iông-iông kuè iûnn-nî!",
+"file": "kw/wd40afdd-1"
+},
+{
+"id": "kw/wfacc0d1-0",
+"han": "新年恭喜。",
+"tl": "sin-nî kiong-hí.",
+"file": "kw/wfacc0d1-0"
+},
+{
+"id": "kw/wfacc0d1-1",
+"han": "新年恭喜！",
+"tl": "sin-nî kiong-hí!",
+"file": "kw/wfacc0d1-1"
+},
+{
+"id": "kw/w1477cbc-0",
+"han": "祝你身體勇健。",
+"tl": "tsiok lí sin-thé ióng-kiānn.",
+"file": "kw/w1477cbc-0"
+},
+{
+"id": "kw/w1477cbc-1",
+"han": "祝你身體勇健！",
+"tl": "tsiok lí sin-thé ióng-kiānn!",
+"file": "kw/w1477cbc-1"
+},
+{
+"id": "kw/wc77a7a9-0",
+"han": "祝恁身體勇健。",
+"tl": "tsiok lín sin-thé ióng-kiānn.",
+"file": "kw/wc77a7a9-0"
+},
+{
+"id": "kw/wc77a7a9-1",
+"han": "祝恁身體勇健！",
+"tl": "tsiok lín sin-thé ióng-kiānn!",
+"file": "kw/wc77a7a9-1"
+},
+{
+"id": "kw/wfea0537-0",
+"han": "食百二。",
+"tl": "tsia̍h pah-jī.",
+"file": "kw/wfea0537-0"
+},
+{
+"id": "kw/wfea0537-1",
+"han": "食百二！",
+"tl": "tsia̍h pah-jī!",
+"file": "kw/wfea0537-1"
+},
+{
+"id": "kw/w4a3821d-0",
+"han": "祝你羊年行大運。",
+"tl": "tsiok lí iûnn-nî kiânn tuā-ūn.",
+"file": "kw/w4a3821d-0"
+},
+{
+"id": "kw/w4a3821d-1",
+"han": "祝你羊年行大運！",
+"tl": "tsiok lí iûnn-nî kiânn tuā-ūn!",
+"file": "kw/w4a3821d-1"
+},
+{
+"id": "kw/w05df13c-0",
+"han": "祝恁羊年行大運。",
+"tl": "tsiok lín iûnn-nî kiânn tuā-ūn.",
+"file": "kw/w05df13c-0"
+},
+{
+"id": "kw/w05df13c-1",
+"han": "祝恁羊年行大運！",
+"tl": "tsiok lín iûnn-nî kiânn tuā-ūn!",
+"file": "kw/w05df13c-1"
+},
+{
+"id": "kw/w96f78ef-0",
+"han": "事事如意。",
+"tl": "sū-sū jû-ì.",
+"file": "kw/w96f78ef-0"
+},
+{
+"id": "kw/w96f78ef-1",
+"han": "事事如意！",
+"tl": "sū-sū jû-ì!",
+"file": "kw/w96f78ef-1"
+},
+{
+"id": "kw/w4f2ba2d-0",
+"han": "祝你愈來愈少年。",
+"tl": "tsiok lí jú lâi jú siàu-liân.",
+"file": "kw/w4f2ba2d-0"
+},
+{
+"id": "kw/w4f2ba2d-1",
+"han": "祝你愈來愈少年！",
+"tl": "tsiok lí jú lâi jú siàu-liân!",
+"file": "kw/w4f2ba2d-1"
+},
+{
+"id": "kw/w5de0f92-0",
+"han": "祝恁愈來愈少年。",
+"tl": "tsiok lín jú lâi jú siàu-liân.",
+"file": "kw/w5de0f92-0"
+},
+{
+"id": "kw/w5de0f92-1",
+"han": "祝恁愈來愈少年！",
+"tl": "tsiok lín jú lâi jú siàu-liân!",
+"file": "kw/w5de0f92-1"
+},
+{
+"id": "kw/w1ffb9c1-0",
+"han": "逐工笑咍咍。",
+"tl": "ta̍k-kang tshiò-hai-hai.",
+"file": "kw/w1ffb9c1-0"
+},
+{
+"id": "kw/w1ffb9c1-1",
+"han": "逐工笑咍咍！",
+"tl": "ta̍k-kang tshiò-hai-hai!",
+"file": "kw/w1ffb9c1-1"
+},
+{
+"id": "kw/w631dd88-0",
+"han": "祝你好食好睏。",
+"tl": "tsiok lí hó-tsia̍h hó-khùn.",
+"file": "kw/w631dd88-0"
+},
+{
+"id": "kw/w631dd88-1",
+"han": "祝你好食好睏！",
+"tl": "tsiok lí hó-tsia̍h hó-khùn!",
+"file": "kw/w631dd88-1"
+},
+{
+"id": "kw/w2c02eed-0",
+"han": "祝恁好食好睏。",
+"tl": "tsiok lín hó-tsia̍h hó-khùn.",
+"file": "kw/w2c02eed-0"
+},
+{
+"id": "kw/w2c02eed-1",
+"han": "祝恁好食好睏！",
+"tl": "tsiok lín hó-tsia̍h hó-khùn!",
+"file": "kw/w2c02eed-1"
+},
+{
+"id": "kw/w5d1d4d9-0",
+"han": "無病無疼。",
+"tl": "bô-pīnn bô-thiànn.",
+"file": "kw/w5d1d4d9-0"
+},
+{
+"id": "kw/w5d1d4d9-1",
+"han": "無病無疼！",
+"tl": "bô-pīnn bô-thiànn!",
+"file": "kw/w5d1d4d9-1"
+},
+{
+"id": "kw/w4f28773-0",
+"han": "祝你福如東海。",
+"tl": "tsiok lí hok jû tong-hái.",
+"file": "kw/w4f28773-0"
+},
+{
+"id": "kw/w4f28773-1",
+"han": "祝你福如東海！",
+"tl": "tsiok lí hok jû tong-hái!",
+"file": "kw/w4f28773-1"
+},
+{
+"id": "kw/w3352e86-0",
+"han": "祝恁福如東海。",
+"tl": "tsiok lín hok jû tong-hái.",
+"file": "kw/w3352e86-0"
+},
+{
+"id": "kw/w3352e86-1",
+"han": "祝恁福如東海！",
+"tl": "tsiok lín hok jû tong-hái!",
+"file": "kw/w3352e86-1"
+},
+{
+"id": "kw/w5a6b02c-0",
+"han": "壽比南山。",
+"tl": "siū pí lâm-san.",
+"file": "kw/w5a6b02c-0"
+},
+{
+"id": "kw/w5a6b02c-1",
+"han": "壽比南山！",
+"tl": "siū pí lâm-san!",
+"file": "kw/w5a6b02c-1"
+},
+{
+"id": "kw/w42a5d4d-0",
+"han": "多謝。",
+"tl": "to-siā.",
+"file": "kw/w42a5d4d-0"
+},
+{
+"id": "kw/w42a5d4d-1",
+"han": "多謝！",
+"tl": "to-siā!",
+"file": "kw/w42a5d4d-1"
+},
+{
+"id": "kw/w1602255-0",
+"han": "我會認真讀冊。",
+"tl": "guá ē jīn-tsin tha̍k-tsheh.",
+"file": "kw/w1602255-0"
+},
+{
+"id": "kw/w1602255-1",
+"han": "我會認真讀冊！",
+"tl": "guá ē jīn-tsin tha̍k-tsheh!",
+"file": "kw/w1602255-1"
+},
+{
+"id": "kw/wd199e52-0",
+"han": "我足愛你。",
+"tl": "guá tsiok ài lí.",
+"file": "kw/wd199e52-0"
+},
+{
+"id": "kw/wd199e52-1",
+"han": "我足愛你！",
+"tl": "guá tsiok ài lí!",
+"file": "kw/wd199e52-1"
+},
+{
+"id": "kw/w11966a5-0",
+"han": "我足愛恁。",
+"tl": "guá tsiok ài lín.",
+"file": "kw/w11966a5-0"
+},
+{
+"id": "kw/w11966a5-1",
+"han": "我足愛恁！",
+"tl": "guá tsiok ài lín!",
+"file": "kw/w11966a5-1"
+},
+{
+"id": "kw/wf4d1450-0",
+"han": "恭喜發財。",
+"tl": "kiong-hí huat-tsâi.",
+"file": "kw/wf4d1450-0"
+},
+{
+"id": "kw/wf4d1450-1",
+"han": "恭喜發財！",
+"tl": "kiong-hí huat-tsâi!",
+"file": "kw/wf4d1450-1"
+},
+{
+"id": "kw/w456a590-0",
+"han": "大吉大利。",
+"tl": "tāi-kiat tāi-lī.",
+"file": "kw/w456a590-0"
+},
+{
+"id": "kw/w456a590-1",
+"han": "大吉大利！",
+"tl": "tāi-kiat tāi-lī!",
+"file": "kw/w456a590-1"
+},
+{
+"id": "kw/wea79c25-0",
+"han": "心想事成。",
+"tl": "sim-sióng sū-sîng.",
+"file": "kw/wea79c25-0"
+},
+{
+"id": "kw/wea79c25-1",
+"han": "心想事成！",
+"tl": "sim-sióng sū-sîng!",
+"file": "kw/wea79c25-1"
+},
+{
+"id": "kw/w728a136-0",
+"han": "平安順序。",
+"tl": "pîng-an sūn-sī.",
+"file": "kw/w728a136-0"
+},
+{
+"id": "kw/w728a136-1",
+"han": "平安順序！",
+"tl": "pîng-an sūn-sī!",
+"file": "kw/w728a136-1"
+},
+{
+"id": "kw/w01cc871-0",
+"han": "年年有賰。",
+"tl": "nî-nî ū tshun.",
+"file": "kw/w01cc871-0"
+},
+{
+"id": "kw/w01cc871-1",
+"han": "年年有賰！",
+"tl": "nî-nî ū tshun!",
+"file": "kw/w01cc871-1"
+},
+{
+"id": "kw/w4d3ac19-0",
+"han": "歲歲平安。",
+"tl": "suè-suè pîng-an.",
+"file": "kw/w4d3ac19-0"
+},
+{
+"id": "kw/w4d3ac19-1",
+"han": "歲歲平安！",
+"tl": "suè-suè pîng-an!",
+"file": "kw/w4d3ac19-1"
+},
+{
+"id": "kw/waa5ae39-0",
+"han": "吉祥如意。",
+"tl": "kiat-siông jû-ì.",
+"file": "kw/waa5ae39-0"
+},
+{
+"id": "kw/waa5ae39-1",
+"han": "吉祥如意！",
+"tl": "kiat-siông jû-ì!",
+"file": "kw/waa5ae39-1"
+},
+{
+"id": "kw/wf646596-0",
+"han": "全家平安。",
+"tl": "tsuân-ke pîng-an.",
+"file": "kw/wf646596-0"
+},
+{
+"id": "kw/wf646596-1",
+"han": "全家平安！",
+"tl": "tsuân-ke pîng-an!",
+"file": "kw/wf646596-1"
+},
+{
+"id": "kw/wdeb44e5-0",
+"han": "好年好運。",
+"tl": "hó-nî hó-ūn.",
+"file": "kw/wdeb44e5-0"
+},
+{
+"id": "kw/wdeb44e5-1",
+"han": "好年好運！",
+"tl": "hó-nî hó-ūn!",
+"file": "kw/wdeb44e5-1"
+},
+{
+"id": "kw/w6dc2aad-0",
+"han": "生理興隆。",
+"tl": "sing-lí hing-liông.",
+"file": "kw/w6dc2aad-0"
+},
+{
+"id": "kw/w6dc2aad-1",
+"han": "生理興隆！",
+"tl": "sing-lí hing-liông!",
+"file": "kw/w6dc2aad-1"
+},
+{
+"id": "kw/w651b43d-0",
+"han": "大趁錢。",
+"tl": "tuā thàn-tsînn.",
+"file": "kw/w651b43d-0"
+},
+{
+"id": "kw/w651b43d-1",
+"han": "大趁錢！",
+"tl": "tuā thàn-tsînn!",
+"file": "kw/w651b43d-1"
+},
+{
+"id": "kw/w5ad16f7-0",
+"han": "步步高升。",
+"tl": "pōo-pōo ko-sing.",
+"file": "kw/w5ad16f7-0"
+},
+{
+"id": "kw/w5ad16f7-1",
+"han": "步步高升！",
+"tl": "pōo-pōo ko-sing!",
+"file": "kw/w5ad16f7-1"
+},
+{
+"id": "kw/wf9db698-0",
+"han": "逐項攏順利。",
+"tl": "ta̍k-hāng lóng sūn-lī.",
+"file": "kw/wf9db698-0"
+},
+{
+"id": "kw/wf9db698-1",
+"han": "逐項攏順利！",
+"tl": "ta̍k-hāng lóng sūn-lī!",
+"file": "kw/wf9db698-1"
+},
+{
+"id": "kw/w90dcd39-0",
+"han": "學業進步。",
+"tl": "ha̍k-gia̍p tsìn-pōo.",
+"file": "kw/w90dcd39-0"
+},
+{
+"id": "kw/w90dcd39-1",
+"han": "學業進步！",
+"tl": "ha̍k-gia̍p tsìn-pōo!",
+"file": "kw/w90dcd39-1"
+},
+{
+"id": "kw/wb9bc42d-0",
+"han": "考試攏第一。",
+"tl": "khó-tshì lóng tē-it.",
+"file": "kw/wb9bc42d-0"
+},
+{
+"id": "kw/wb9bc42d-1",
+"han": "考試攏第一！",
+"tl": "khó-tshì lóng tē-it!",
+"file": "kw/wb9bc42d-1"
+},
+{
+"id": "kw/w55a52ec-0",
+"han": "囡仔人。",
+"tl": "gín-á-lâng.",
+"file": "kw/w55a52ec-0"
+},
+{
+"id": "kw/w55a52ec-1",
+"han": "囡仔人！",
+"tl": "gín-á-lâng!",
+"file": "kw/w55a52ec-1"
+},
+{
+"id": "kw/w86209f0-0",
+"han": "𠢕大漢。",
+"tl": "gâu tuā-hàn.",
+"file": "kw/w86209f0-0"
+},
+{
+"id": "kw/w86209f0-1",
+"han": "𠢕大漢！",
+"tl": "gâu tuā-hàn!",
+"file": "kw/w86209f0-1"
+},
+{
+"id": "kw/wd6a6412-0",
+"han": "翁某同心。",
+"tl": "ang-bóo tâng-sim.",
+"file": "kw/wd6a6412-0"
+},
+{
+"id": "kw/wd6a6412-1",
+"han": "翁某同心！",
+"tl": "ang-bóo tâng-sim!",
+"file": "kw/wd6a6412-1"
+},
+{
+"id": "kw/webe59c0-0",
+"han": "年年好。",
+"tl": "nî-nî hó.",
+"file": "kw/webe59c0-0"
+},
+{
+"id": "kw/webe59c0-1",
+"han": "年年好！",
+"tl": "nî-nî hó!",
+"file": "kw/webe59c0-1"
+},
+{
+"id": "kw/w84534fa-0",
+"han": "食甜甜。",
+"tl": "tsia̍h tinn-tinn.",
+"file": "kw/w84534fa-0"
+},
+{
+"id": "kw/w84534fa-1",
+"han": "食甜甜！",
+"tl": "tsia̍h tinn-tinn!",
+"file": "kw/w84534fa-1"
+},
+{
+"id": "kw/w6927024-0",
+"han": "好過年。",
+"tl": "hó kuè-nî.",
+"file": "kw/w6927024-0"
+},
+{
+"id": "kw/w6927024-1",
+"han": "好過年！",
+"tl": "hó kuè-nî!",
+"file": "kw/w6927024-1"
+},
+{
+"id": "kw/w1c195cc-0",
+"han": "予你大趁錢。",
+"tl": "hōo lí tuā thàn-tsînn.",
+"file": "kw/w1c195cc-0"
+},
+{
+"id": "kw/w1c195cc-1",
+"han": "予你大趁錢！",
+"tl": "hōo lí tuā thàn-tsînn!",
+"file": "kw/w1c195cc-1"
+},
+{
+"id": "kw/wdae82da-0",
+"han": "食紅棗。",
+"tl": "tsia̍h âng-tsó.",
+"file": "kw/wdae82da-0"
+},
+{
+"id": "kw/wdae82da-1",
+"han": "食紅棗！",
+"tl": "tsia̍h âng-tsó!",
+"file": "kw/wdae82da-1"
+},
+{
+"id": "kw/w3dc43b4-0",
+"han": "食土豆。",
+"tl": "tsia̍h thôo-tāu.",
+"file": "kw/w3dc43b4-0"
+},
+{
+"id": "kw/w3dc43b4-1",
+"han": "食土豆！",
+"tl": "tsia̍h thôo-tāu!",
+"file": "kw/w3dc43b4-1"
+},
+{
+"id": "kw/wc4b6819-0",
+"han": "食到老老老。",
+"tl": "tsia̍h kàu lāu-lāu-lāu.",
+"file": "kw/wc4b6819-0"
+},
+{
+"id": "kw/wc4b6819-1",
+"han": "食到老老老！",
+"tl": "tsia̍h kàu lāu-lāu-lāu!",
+"file": "kw/wc4b6819-1"
+},
+{
+"id": "kw/w95d5393-0",
+"han": "食菜頭。",
+"tl": "tsia̍h tshài-thâu.",
+"file": "kw/w95d5393-0"
+},
+{
+"id": "kw/w95d5393-1",
+"han": "食菜頭！",
+"tl": "tsia̍h tshài-thâu!",
+"file": "kw/w95d5393-1"
+},
+{
+"id": "kw/w6d18b9b-0",
+"han": "好彩頭。",
+"tl": "hó tshái-thâu.",
+"file": "kw/w6d18b9b-0"
+},
+{
+"id": "kw/w6d18b9b-1",
+"han": "好彩頭！",
+"tl": "hó tshái-thâu!",
+"file": "kw/w6d18b9b-1"
+},
+{
+"id": "kw/w3928ca7-0",
+"han": "食魚。",
+"tl": "tsia̍h hî.",
+"file": "kw/w3928ca7-0"
+},
+{
+"id": "kw/w3928ca7-1",
+"han": "食魚！",
+"tl": "tsia̍h hî!",
+"file": "kw/w3928ca7-1"
+},
+{
+"id": "kw/w2f7c60e-0",
+"han": "食雞。",
+"tl": "tsia̍h ke.",
+"file": "kw/w2f7c60e-0"
+},
+{
+"id": "kw/w2f7c60e-1",
+"han": "食雞！",
+"tl": "tsia̍h ke!",
+"file": "kw/w2f7c60e-1"
+},
+{
+"id": "kw/wc8b94cf-0",
+"han": "會起家。",
+"tl": "ē khí-ke.",
+"file": "kw/wc8b94cf-0"
+},
+{
+"id": "kw/wc8b94cf-1",
+"han": "會起家！",
+"tl": "ē khí-ke!",
+"file": "kw/wc8b94cf-1"
+},
+{
+"id": "kw/w7f2a6db-0",
+"han": "食王梨。",
+"tl": "tsia̍h ông-lâi.",
+"file": "kw/w7f2a6db-0"
+},
+{
+"id": "kw/w7f2a6db-1",
+"han": "食王梨！",
+"tl": "tsia̍h ông-lâi!",
+"file": "kw/w7f2a6db-1"
+},
+{
+"id": "kw/w44cbd87-0",
+"han": "好運旺旺來。",
+"tl": "hó-ūn ōng-ōng lâi.",
+"file": "kw/w44cbd87-0"
+},
+{
+"id": "kw/w44cbd87-1",
+"han": "好運旺旺來！",
+"tl": "hó-ūn ōng-ōng lâi!",
+"file": "kw/w44cbd87-1"
+},
+{
+"id": "kw/w7210cd5-0",
+"han": "食韭菜。",
+"tl": "tsia̍h kú-tshài.",
+"file": "kw/w7210cd5-0"
+},
+{
+"id": "kw/w7210cd5-1",
+"han": "食韭菜！",
+"tl": "tsia̍h kú-tshài!",
+"file": "kw/w7210cd5-1"
+},
+{
+"id": "kw/w02fc51f-0",
+"han": "久久長長。",
+"tl": "kú-kú tn̂g-tn̂g.",
+"file": "kw/w02fc51f-0"
+},
+{
+"id": "kw/w02fc51f-1",
+"han": "久久長長！",
+"tl": "kú-kú tn̂g-tn̂g!",
+"file": "kw/w02fc51f-1"
+},
+{
+"id": "kw/wf465278-0",
+"han": "甜粿過年。",
+"tl": "tinn-kué kuè-nî.",
+"file": "kw/wf465278-0"
+},
+{
+"id": "kw/wf465278-1",
+"han": "甜粿過年！",
+"tl": "tinn-kué kuè-nî!",
+"file": "kw/wf465278-1"
+},
+{
+"id": "kw/we459436-0",
+"han": "發粿發錢。",
+"tl": "huat-kué huat-tsînn.",
+"file": "kw/we459436-0"
+},
+{
+"id": "kw/we459436-1",
+"han": "發粿發錢！",
+"tl": "huat-kué huat-tsînn!",
+"file": "kw/we459436-1"
+},
+{
+"id": "kw/w6f2c7b5-0",
+"han": "包仔包金。",
+"tl": "pau-á pau-kim.",
+"file": "kw/w6f2c7b5-0"
+},
+{
+"id": "kw/w6f2c7b5-1",
+"han": "包仔包金！",
+"tl": "pau-á pau-kim!",
+"file": "kw/w6f2c7b5-1"
+},
+{
+"id": "kw/w2614b9c-0",
+"han": "菜頭粿食點心。",
+"tl": "tshài-thâu-kué tsia̍h tiám-sim.",
+"file": "kw/w2614b9c-0"
+},
+{
+"id": "kw/w2614b9c-1",
+"han": "菜頭粿食點心！",
+"tl": "tshài-thâu-kué tsia̍h tiám-sim!",
+"file": "kw/w2614b9c-1"
+},
+{
+"id": "kw/w6c41e62-0",
+"han": "三羊開泰從地起。",
+"tl": "sam-iông khai-thài tsiông tē khí.",
+"file": "kw/w6c41e62-0"
+},
+{
+"id": "kw/w6c41e62-1",
+"han": "三羊開泰從地起！",
+"tl": "sam-iông khai-thài tsiông tē khí!",
+"file": "kw/w6c41e62-1"
+},
+{
+"id": "kw/wa677df3-0",
+"han": "五福臨門自天來。",
+"tl": "ngóo-hok lîm-bûn tsū thian lâi.",
+"file": "kw/wa677df3-0"
+},
+{
+"id": "kw/wa677df3-1",
+"han": "五福臨門自天來！",
+"tl": "ngóo-hok lîm-bûn tsū thian lâi!",
+"file": "kw/wa677df3-1"
+},
+{
+"id": "kw/wd180f5d-0",
+"han": "天增歲月人增壽。",
+"tl": "thian tsing suè-gua̍t jîn tsing siū.",
+"file": "kw/wd180f5d-0"
+},
+{
+"id": "kw/wd180f5d-1",
+"han": "天增歲月人增壽！",
+"tl": "thian tsing suè-gua̍t jîn tsing siū!",
+"file": "kw/wd180f5d-1"
+},
+{
+"id": "kw/webfcc6b-0",
+"han": "春滿乾坤福滿門。",
+"tl": "tshun buán khiân-khun hok buán bûn.",
+"file": "kw/webfcc6b-0"
+},
+{
+"id": "kw/webfcc6b-1",
+"han": "春滿乾坤福滿門！",
+"tl": "tshun buán khiân-khun hok buán bûn!",
+"file": "kw/webfcc6b-1"
+},
+{
+"id": "kw/w9029ef7-0",
+"han": "爆竹一聲除舊歲。",
+"tl": "pho̍k-tiok it sing tû kiū suè.",
+"file": "kw/w9029ef7-0"
+},
+{
+"id": "kw/w9029ef7-1",
+"han": "爆竹一聲除舊歲！",
+"tl": "pho̍k-tiok it sing tû kiū suè!",
+"file": "kw/w9029ef7-1"
+},
+{
+"id": "kw/w96d682a-0",
+"han": "桃符萬戶迎新春。",
+"tl": "thô-hû bān hōo gîng sin tshun.",
+"file": "kw/w96d682a-0"
+},
+{
+"id": "kw/w96d682a-1",
+"han": "桃符萬戶迎新春！",
+"tl": "thô-hû bān hōo gîng sin tshun!",
+"file": "kw/w96d682a-1"
+},
+{
+"id": "kw/w8707c62-0",
+"han": "一帆風順年年好。",
+"tl": "it huân hong sūn liân-liân hó.",
+"file": "kw/w8707c62-0"
+},
+{
+"id": "kw/w8707c62-1",
+"han": "一帆風順年年好！",
+"tl": "it huân hong sūn liân-liân hó!",
+"file": "kw/w8707c62-1"
+},
+{
+"id": "kw/w409ed36-0",
+"han": "萬事如意步步高。",
+"tl": "bān-sū jû-ì pōo-pōo ko.",
+"file": "kw/w409ed36-0"
+},
+{
+"id": "kw/w409ed36-1",
+"han": "萬事如意步步高！",
+"tl": "bān-sū jû-ì pōo-pōo ko!",
+"file": "kw/w409ed36-1"
+},
+{
+"id": "kw/w9c00fce-0",
+"han": "和順一門有百福。",
+"tl": "hô-sūn it bûn iú pik hok.",
+"file": "kw/w9c00fce-0"
+},
+{
+"id": "kw/w9c00fce-1",
+"han": "和順一門有百福！",
+"tl": "hô-sūn it bûn iú pik hok!",
+"file": "kw/w9c00fce-1"
+},
+{
+"id": "kw/w006cce1-0",
+"han": "平安二字值千金。",
+"tl": "pîng-an jī jī ti̍t tshian kim.",
+"file": "kw/w006cce1-0"
+},
+{
+"id": "kw/w006cce1-1",
+"han": "平安二字值千金！",
+"tl": "pîng-an jī jī ti̍t tshian kim!",
+"file": "kw/w006cce1-1"
+},
+{
+"id": "kw/w7007563-0",
+"han": "向陽門第春常在。",
+"tl": "hiòng-iông bûn-tē tshun siông tsāi.",
+"file": "kw/w7007563-0"
+},
+{
+"id": "kw/w7007563-1",
+"han": "向陽門第春常在！",
+"tl": "hiòng-iông bûn-tē tshun siông tsāi!",
+"file": "kw/w7007563-1"
+},
+{
+"id": "kw/w5dccdf3-0",
+"han": "積善人家慶有餘。",
+"tl": "tsik-siān jîn-ka khìng iú û.",
+"file": "kw/w5dccdf3-0"
+},
+{
+"id": "kw/w5dccdf3-1",
+"han": "積善人家慶有餘！",
+"tl": "tsik-siān jîn-ka khìng iú û!",
+"file": "kw/w5dccdf3-1"
+},
+{
+"id": "kw/wb7b6ed2-0",
+"han": "生意興隆通四海。",
+"tl": "sing-ì hing-liông thong sù-hái.",
+"file": "kw/wb7b6ed2-0"
+},
+{
+"id": "kw/wb7b6ed2-1",
+"han": "生意興隆通四海！",
+"tl": "sing-ì hing-liông thong sù-hái!",
+"file": "kw/wb7b6ed2-1"
+},
+{
+"id": "kw/wc6f2ab0-0",
+"han": "財源茂盛達三江。",
+"tl": "tsâi-guân bōo-sīng ta̍t sam-kang.",
+"file": "kw/wc6f2ab0-0"
+},
+{
+"id": "kw/wc6f2ab0-1",
+"han": "財源茂盛達三江！",
+"tl": "tsâi-guân bōo-sīng ta̍t sam-kang!",
+"file": "kw/wc6f2ab0-1"
+},
+{
+"id": "kw/w5bf3e45-0",
+"han": "恭賀新禧。",
+"tl": "kiong-hō sin-hi.",
+"file": "kw/w5bf3e45-0"
+},
+{
+"id": "kw/w5bf3e45-1",
+"han": "恭賀新禧！",
+"tl": "kiong-hō sin-hi!",
+"file": "kw/w5bf3e45-1"
+},
+{
+"id": "kw/we11e22c-0",
+"han": "新春大吉。",
+"tl": "sin-tshun tāi-kiat.",
+"file": "kw/we11e22c-0"
+},
+{
+"id": "kw/we11e22c-1",
+"han": "新春大吉！",
+"tl": "sin-tshun tāi-kiat!",
+"file": "kw/we11e22c-1"
+},
+{
+"id": "kw/w56846e1-0",
+"han": "招財進寶。",
+"tl": "tsiau-tsâi tsìn-pó.",
+"file": "kw/w56846e1-0"
+},
+{
+"id": "kw/w56846e1-1",
+"han": "招財進寶！",
+"tl": "tsiau-tsâi tsìn-pó!",
+"file": "kw/w56846e1-1"
+},
+{
+"id": "kw/w4df98d4-0",
+"han": "五福臨門。",
+"tl": "ngóo-hok lîm-bûn.",
+"file": "kw/w4df98d4-0"
+},
+{
+"id": "kw/w4df98d4-1",
+"han": "五福臨門！",
+"tl": "ngóo-hok lîm-bûn!",
+"file": "kw/w4df98d4-1"
+},
+{
+"id": "kw/we46d83e-0",
+"han": "迎春接福。",
+"tl": "gîng-tshun tsiap-hok.",
+"file": "kw/we46d83e-0"
+},
+{
+"id": "kw/we46d83e-1",
+"han": "迎春接福！",
+"tl": "gîng-tshun tsiap-hok!",
+"file": "kw/we46d83e-1"
+},
+{
+"id": "kw/wce42c53-0",
+"han": "花開富貴。",
+"tl": "hua-khai hù-kuì.",
+"file": "kw/wce42c53-0"
+},
+{
+"id": "kw/wce42c53-1",
+"han": "花開富貴！",
+"tl": "hua-khai hù-kuì!",
+"file": "kw/wce42c53-1"
+},
+{
+"id": "kw/wf06709e-0",
+"han": "竹報平安。",
+"tl": "tiok-pò pîng-an.",
+"file": "kw/wf06709e-0"
+},
+{
+"id": "kw/wf06709e-1",
+"han": "竹報平安！",
+"tl": "tiok-pò pîng-an!",
+"file": "kw/wf06709e-1"
+},
+{
+"id": "kw/w4bf586b-0",
+"han": "風調雨順。",
+"tl": "hong-tiâu ú-sūn.",
+"file": "kw/w4bf586b-0"
+},
+{
+"id": "kw/w4bf586b-1",
+"han": "風調雨順！",
+"tl": "hong-tiâu ú-sūn!",
+"file": "kw/w4bf586b-1"
+},
+{
+"id": "kw/w2eed407-0",
+"han": "國泰民安。",
+"tl": "kok-thài bîn-an.",
+"file": "kw/w2eed407-0"
+},
+{
+"id": "kw/w2eed407-1",
+"han": "國泰民安！",
+"tl": "kok-thài bîn-an!",
+"file": "kw/w2eed407-1"
+},
+{
+"id": "kw/w6d591ea-0",
+"han": "出入平安。",
+"tl": "tshut-ji̍p pîng-an.",
+"file": "kw/w6d591ea-0"
+},
+{
+"id": "kw/w6d591ea-1",
+"han": "出入平安！",
+"tl": "tshut-ji̍p pîng-an!",
+"file": "kw/w6d591ea-1"
+},
+{
+"id": "kw/wf67a63e-0",
+"han": "一元復始。",
+"tl": "it-guân ho̍k-sí.",
+"file": "kw/wf67a63e-0"
+},
+{
+"id": "kw/wf67a63e-1",
+"han": "一元復始！",
+"tl": "it-guân ho̍k-sí!",
+"file": "kw/wf67a63e-1"
+},
+{
+"id": "kw/wd367d40-0",
+"han": "萬象更新。",
+"tl": "bān-siōng king-sin.",
+"file": "kw/wd367d40-0"
+},
+{
+"id": "kw/wd367d40-1",
+"han": "萬象更新！",
+"tl": "bān-siōng king-sin!",
+"file": "kw/wd367d40-1"
+},
+{
+"id": "kw/w8c1d674-0",
+"han": "金玉滿堂。",
+"tl": "kim-gio̍k buán-tông.",
+"file": "kw/w8c1d674-0"
+},
+{
+"id": "kw/w8c1d674-1",
+"han": "金玉滿堂！",
+"tl": "kim-gio̍k buán-tông!",
+"file": "kw/w8c1d674-1"
+},
+{
+"id": "kw/wc60e376-0",
+"han": "四季平安。",
+"tl": "sù-kuì pîng-an.",
+"file": "kw/wc60e376-0"
+},
+{
+"id": "kw/wc60e376-1",
+"han": "四季平安！",
+"tl": "sù-kuì pîng-an!",
+"file": "kw/wc60e376-1"
+},
+{
+"id": "kw/w7931983-0",
+"han": "福星高照。",
+"tl": "hok-sing ko-tsiàu.",
+"file": "kw/w7931983-0"
+},
+{
+"id": "kw/w7931983-1",
+"han": "福星高照！",
+"tl": "hok-sing ko-tsiàu!",
+"file": "kw/w7931983-1"
+},
+{
+"id": "kw/w6247e62-0",
+"han": "開工大吉。",
+"tl": "khai-kang tāi-kiat.",
+"file": "kw/w6247e62-0"
+},
+{
+"id": "kw/w6247e62-1",
+"han": "開工大吉！",
+"tl": "khai-kang tāi-kiat!",
+"file": "kw/w6247e62-1"
+},
+{
+"id": "kw/w2732d17-0",
+"han": "六畜興旺。",
+"tl": "lio̍k-thiok hing-ōng.",
+"file": "kw/w2732d17-0"
+},
+{
+"id": "kw/w2732d17-1",
+"han": "六畜興旺！",
+"tl": "lio̍k-thiok hing-ōng!",
+"file": "kw/w2732d17-1"
+},
+{
+"id": "kw/we8aa7bf-0",
+"han": "家和萬事興。",
+"tl": "ka hô bān-sū hing.",
+"file": "kw/we8aa7bf-0"
+},
+{
+"id": "kw/we8aa7bf-1",
+"han": "家和萬事興！",
+"tl": "ka hô bān-sū hing!",
+"file": "kw/we8aa7bf-1"
+},
+{
+"id": "kw/wf85ec33-0",
+"han": "春。",
+"tl": "tshun.",
+"file": "kw/wf85ec33-0"
+},
+{
+"id": "kw/wf85ec33-1",
+"han": "春！",
+"tl": "tshun!",
+"file": "kw/wf85ec33-1"
+},
+{
+"id": "kw/wa828806-0",
+"han": "福。",
+"tl": "hok.",
+"file": "kw/wa828806-0"
+},
+{
+"id": "kw/wa828806-1",
+"han": "福！",
+"tl": "hok!",
+"file": "kw/wa828806-1"
+},
+{
+"id": "kw/w8773ec3-0",
+"han": "滿。",
+"tl": "muá.",
+"file": "kw/w8773ec3-0"
+},
+{
+"id": "kw/w8773ec3-1",
+"han": "滿！",
+"tl": "muá!",
+"file": "kw/w8773ec3-1"
+},
+{
+"id": "kw/w2c8fb6a-0",
+"han": "財。",
+"tl": "tsâi.",
+"file": "kw/w2c8fb6a-0"
+},
+{
+"id": "kw/w2c8fb6a-1",
+"han": "財！",
+"tl": "tsâi!",
+"file": "kw/w2c8fb6a-1"
+},
+{
+"id": "kw/wa4e4391-0",
+"han": "旺。",
+"tl": "ōng.",
+"file": "kw/wa4e4391-0"
+},
+{
+"id": "kw/wa4e4391-1",
+"han": "旺！",
+"tl": "ōng!",
+"file": "kw/wa4e4391-1"
+},
+{
+"id": "kw/w41bfbac-0",
+"han": "阿公阿媽。",
+"tl": "a-kong a-má.",
+"file": "kw/w41bfbac-0"
+},
+{
+"id": "kw/w41bfbac-1",
+"han": "阿公阿媽！",
+"tl": "a-kong a-má!",
+"file": "kw/w41bfbac-1"
+},
+{
+"id": "kw/w8a6b25e-0",
+"han": "阿爸阿母。",
+"tl": "a-pah a-bú.",
+"file": "kw/w8a6b25e-0"
+},
+{
+"id": "kw/w8a6b25e-1",
+"han": "阿爸阿母！",
+"tl": "a-pah a-bú!",
+"file": "kw/w8a6b25e-1"
 }
 ]

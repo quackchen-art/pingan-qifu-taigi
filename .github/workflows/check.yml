@@ -6,6 +6,8 @@ jobs:
   asr:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    strategy:
+      matrix: { k: [0,1,2,3,4,5] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,7 +21,7 @@ jobs:
           import json, subprocess, numpy as np
           from transformers import pipeline
           pre = open('check.txt').read().strip()
-          M = [c for c in json.load(open('/tmp/manifest.json', encoding='utf-8')) if c['id'].startswith(pre)]
+          M = [c for c in json.load(open('/tmp/manifest.json', encoding='utf-8')) if c['id'].startswith(pre)][${{ matrix.k }}::6]
           def wav(f):
               b = subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True).stdout
               return np.frombuffer(b, np.float32)

@@ -19816,5 +19816,53 @@
 "han": "身體健康，食百二。",
 "tl": "sin-thé kiān-khong, tsia̍h pah-jī。",
 "file": "kinx/p-khong-4"
+},
+{
+"id": "kiny/atsik-1",
+"han": "阿叔",
+"tl": "a-tsik!",
+"file": "kiny/atsik-1"
+},
+{
+"id": "kiny/atsik-2",
+"han": "阿叔",
+"tl": "a-tsik,",
+"file": "kiny/atsik-2"
+},
+{
+"id": "kiny/atsik-3",
+"han": "阿叔",
+"tl": "a-tsik",
+"file": "kiny/atsik-3"
+},
+{
+"id": "kiny/atsik-4",
+"han": "阿叔",
+"tl": "a-tsik。",
+"file": "kiny/atsik-4"
+},
+{
+"id": "kiny/atsik-5",
+"han": "阿叔",
+"tl": "a-tsik?",
+"file": "kiny/atsik-5"
+},
+{
+"id": "kiny/atsik-6",
+"han": "阿叔",
+"tl": "a-tsik...",
+"file": "kiny/atsik-6"
+},
+{
+"id": "kiny/atsik-7",
+"han": "阿叔",
+"tl": "a-tsik! ",
+"file": "kiny/atsik-7"
+},
+{
+"id": "kiny/atsik-8",
+"han": "阿叔",
+"tl": "a-tsik;",
+"file": "kiny/atsik-8"
 }
 ]

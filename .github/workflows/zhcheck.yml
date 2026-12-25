@@ -22,7 +22,7 @@ jobs:
           for f in sorted(glob.glob('zc/*.ogg'))[k::8]:
               x=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True).stdout,np.float32)
               x=np.concatenate([np.zeros(6400,np.float32),x,np.zeros(6400,np.float32),x,np.zeros(6400,np.float32)])
-              S,i=p.transcribe(x,language='zh',beam_size=3,initial_prompt='親戚的稱呼：伯伯、嬸嬸、姨丈、舅媽、姊夫、表妹。')
+              S,i=p.transcribe(x,language='zh',beam_size=3,initial_prompt=None)
               S=list(S);print('ZH|'+f[3:-4]+'|'+''.join(s.text for s in S)+'|%.2f'%(sum(s.avg_logprob for s in S)/max(1,len(S))),flush=True)
           P
           python a.py ${{ matrix.k }}

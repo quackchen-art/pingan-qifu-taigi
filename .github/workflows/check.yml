@@ -1,0 +1,34 @@
+name: 台語音檔機器聽寫（自我檢查）
+on:
+  push:
+    paths: ['check.txt']
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -q transformers soundfile librosa
+          git fetch -q --depth 1 origin clips && git archive FETCH_HEAD "$(cat check.txt)" manifest.json | tar x -C /tmp
+          python - <<'PY'
+          import json, subprocess, numpy as np
+          from transformers import pipeline
+          pre = open('check.txt').read().strip()
+          M = [c for c in json.load(open('/tmp/manifest.json', encoding='utf-8')) if c['id'].startswith(pre)]
+          def wav(f):
+              b = subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True).stdout
+              return np.frombuffer(b, np.float32)
+          for name in ['NUTN-KWS/Whisper-Taiwanese-model-v0.5']:
+              p = pipeline('automatic-speech-recognition', model=name)
+              for c in M:
+                  w = wav('/tmp/' + c['file'] + '.ogg'); g = np.zeros(8000, np.float32)
+                  x = np.concatenate([g, w, g, w, g]) * 2.5
+                  try: t = p({'raw': x, 'sampling_rate': 16000})['text']
+                  except Exception as e: t = 'ERR ' + str(e)[:80]
+                  print('ASR|' + c['id'] + '|' + c['han'] + '|' + c['tl'] + '|' + t, flush=True)
+          PY

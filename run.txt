@@ -1,1 +1,1 @@
-ts/open,ts/anfeng,ts/hit-值,ts/hit-沖刑,ts/hit-害,ts/hit-刑破,ts/hit-none,ts/to,ts/body,ts/close1,ts/close2,ts/deng,ts/sx-鼠,ts/sx-牛,ts/sx-虎,ts/sx-兔,ts/sx-龍,ts/sx-蛇,ts/sx-馬,ts/sx-羊,ts/sx-猴,ts/sx-雞,ts/sx-狗,ts/sx-豬
+kin/

@@ -1,0 +1,71 @@
+name: 台語音檔量產（藍鵲）
+
+on:
+  push:
+    paths: ['bmrun.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: 取得 BlueMagpie-TTS-v2（固定版本）
+        run: |
+          git clone -q https://github.com/OpenFormosa/BlueMagpie-TTS-v2 bm2
+          git -C bm2 checkout -q e13d5a9b20a2cb198ac733dc3fede8baf4f6b6fb
+      - name: 安裝套件（CPU 版）
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --index-url https://download.pytorch.org/whl/cpu "torch<2.16" "torchaudio<2.16"
+          pip install -q -r bm2/requirements.txt
+      - name: 下載模型權重
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          test -n "$HF_TOKEN" || { echo "::error::缺少 HF_TOKEN"; exit 1; }
+          cd bm2 && python scripts/download_assets.py
+      - name: 決定要做哪些片段（bmrun.txt：all＝全部；或一個開頭像 sy/；或用逗號分開的片段 id）
+        run: |
+          python - <<'PY'
+          import json
+          c = json.load(open('manifest.json', encoding='utf-8'))
+          pre = open('bmrun.txt', encoding='utf-8').read().split('#')[0].strip()
+          if ',' in pre: s = set(x.strip() for x in pre.split(',')); c = [x for x in c if x['id'] in s]
+          elif pre and pre != 'all': c = [x for x in c if x['id'].startswith(pre)]
+          json.dump(c, open('todo.json', 'w', encoding='utf-8'), ensure_ascii=False)
+          print(len(c), 'clips')
+          PY
+      - name: 合成
+        run: |
+          cp tools/gen_bm.py tools/bm_markup.py bm2/
+          cd bm2 && python gen_bm.py ../todo.json ${{ matrix.shard }} 20 ../out ../bm
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'bmclips-${{ matrix.shard }}', path: out/, if-no-files-found: ignore, retention-days: 1 }
+
+  collect:
+    needs: generate
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: new, pattern: 'bmclips-*', merge-multiple: true }
+      - run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone -q --depth 1 -b bmclips "$URL" clips || (mkdir -p clips && cd clips && git init -q -b bmclips)
+          cp -r new/. clips/ 2>/dev/null || true
+          cp manifest.json clips/ && cp -r bm clips/_voice
+          cd clips && echo "ogg: $(find . -name '*.ogg' | wc -l)" && du -sh --exclude=.git .
+          git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "bluemagpie clips ${GITHUB_RUN_NUMBER}" && git push -q "$URL" bmclips

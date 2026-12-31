@@ -1,0 +1,47 @@
+name: 藍鵲候選聲音（快速）
+
+on:
+  push:
+    paths: ['bmquick.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: 取得 BlueMagpie-TTS-v2（固定版本）
+        run: |
+          git clone -q https://github.com/OpenFormosa/BlueMagpie-TTS-v2 bm2
+          git -C bm2 checkout -q e13d5a9b20a2cb198ac733dc3fede8baf4f6b6fb
+      - name: 安裝套件（CPU 版）
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --index-url https://download.pytorch.org/whl/cpu "torch<2.16" "torchaudio<2.16"
+          pip install -q -r bm2/requirements.txt
+      - name: 下載模型權重
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          test -n "$HF_TOKEN" || { echo "::error::缺少 HF_TOKEN（這個 repo 的 Settings → Secrets → Actions 要有一個 HF_TOKEN）"; exit 1; }
+          cd bm2 && python scripts/download_assets.py
+      - name: 產生候選聲音
+        env: { BM_ONLY: 'A7', BM_N: '4' }
+        run: |
+          cp tools/bm_voices.py tools/bm_markup.py bm2/
+          cd bm2 && python bm_voices.py ../manifest.json ../out 2>&1 | tee ../out.log
+      - name: 轉成 MP3 並放到 bmquick 分支
+        if: always()
+        run: |
+          mkdir -p out && cp out.log out/ 2>/dev/null || true
+          cd out
+          find . -name '*.wav' | while read f; do ffmpeg -loglevel error -y -i "$f" -codec:a libmp3lame -b:a 64k "${f%.wav}.mp3" && rm "$f"; done
+          git init -q -b bmquick && git add . \
+            && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "bluemagpie voices ${GITHUB_RUN_NUMBER}" \
+            && git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" bmquick

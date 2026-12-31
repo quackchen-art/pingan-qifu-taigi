@@ -1,0 +1,64 @@
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/transformers/configuration_utils.py:732: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[0;93m2026-12-31 04:47:39.477382195 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/transformer.py:145: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = TransformerEncoder(
+engine 13 s
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 15%|█▍        | 5087232/34567143 [00:00<00:00, 50859515.10it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 183810007.33it/s]
+Downloading: "https://github.com/lancopku/pkuseg-python/releases/download/v0.0.16/postag.zip" to /home/runner/.pkuseg/postag.zip
+  0%|          | 0/41424981 [00:00<?, ?it/s] 37%|███▋      | 15450112/41424981 [00:00<00:00, 154492058.89it/s] 90%|████████▉ | 37117952/41424981 [00:00<00:00, 191070947.40it/s]100%|██████████| 41424981/41424981 [00:00<00:00, 197976540.65it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+A7 open/dao-0 11.3 s in 97.6 s
+A7 body/health-0 16.22 s in 70.6 s
+A7 su/f2 21.68 s in 146.3 s
+A7 to/dao-三官大帝 9.26 s in 82.7 s
+A7 kin/agong 1.48 s in 4.9 s
+A7 kw/w5445827-0 3.06 s in 8.5 s
+A7 sy/ai1 1.14 s in 3.8 s
+A7 age/2 2.7 s in 26.3 s
+A21 open/dao-0 11.6 s in 45.2 s
+A21 body/health-0 16.56 s in 108.9 s
+A21 su/f2 22.28 s in 103.9 s
+A21 to/dao-三官大帝 9.76 s in 61.9 s
+A21 kin/agong 1.6 s in 4.6 s
+A21 kw/w5445827-0 3.18 s in 14.9 s
+A21 sy/ai1 1.24 s in 3.7 s
+A21 age/2 2.84 s in 13.4 s
+B7 open/dao-0 10.14 s in 61.0 s
+B7 body/health-0 14.86 s in 33.3 s
+B7 su/f2 20.46 s in 93.1 s
+B7 to/dao-三官大帝 7.98 s in 49.9 s
+B7 kin/agong 1.34 s in 4.1 s
+B7 kw/w5445827-0 2.78 s in 7.0 s
+B7 sy/ai1 0.98 s in 3.3 s
+B7 age/2 2.4 s in 6.4 s
+B21 open/dao-0 10.54 s in 62.5 s
+B21 body/health-0 15.56 s in 226.9 s
+B21 su/f2 21.52 s in 153.3 s
+B21 to/dao-三官大帝 8.4 s in 37.8 s
+B21 kin/agong 1.4 s in 4.5 s
+B21 kw/w5445827-0 2.88 s in 14.3 s
+B21 sy/ai1 1.02 s in 6.5 s
+B21 age/2 2.52 s in 6.7 s
+C7 open/dao-0 10.46 s in 65.2 s
+C7 body/health-0 15.92 s in 69.3 s
+C7 su/f2 20.52 s in 193.4 s
+C7 to/dao-三官大帝 9.74 s in 45.5 s
+C7 kin/agong 1.62 s in 4.9 s
+C7 kw/w5445827-0 3.12 s in 8.2 s
+C7 sy/ai1 1.44 s in 4.5 s
+C7 age/2 2.74 s in 7.3 s
+C21 open/dao-0 10.64 s in 67.6 s
+C21 body/health-0 16.06 s in 38.0 s
+C21 su/f2 20.94 s in 342.1 s
+C21 to/dao-三官大帝 9.74 s in 105.8 s
+C21 kin/agong 1.62 s in 4.7 s
+C21 kw/w5445827-0 3.1 s in 8.0 s
+C21 sy/ai1 1.42 s in 4.4 s
+C21 age/2 2.78 s in 45.9 s
+total 2595 s

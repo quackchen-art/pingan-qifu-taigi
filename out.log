@@ -1,0 +1,20 @@
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/transformers/configuration_utils.py:732: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/transformer.py:145: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = TransformerEncoder(
+engine 13 s
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 56%|█████▌    | 19374080/34567143 [00:00<00:00, 193738213.32it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 228171007.59it/s]
+Downloading: "https://github.com/lancopku/pkuseg-python/releases/download/v0.0.16/postag.zip" to /home/runner/.pkuseg/postag.zip
+  0%|          | 0/41424981 [00:00<?, ?it/s] 25%|██▌       | 10493952/41424981 [00:00<00:00, 69469048.31it/s] 42%|████▏     | 17448960/41424981 [00:00<00:00, 59374377.57it/s] 56%|█████▋    | 23339008/41424981 [00:00<00:00, 23100835.34it/s] 66%|██████▌   | 27426816/41424981 [00:00<00:00, 26149946.70it/s] 76%|███████▌  | 31465472/41424981 [00:01<00:00, 26589402.23it/s]100%|██████████| 41424981/41424981 [00:01<00:00, 38613583.73it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+0.96 open/dao-0 8.78 s in 18.2 s
+0.96 body/health-0 12.98 s in 34.9 s
+0.96 su/f2 17.92 s in 47.8 s
+0.96 to/dao-三官大帝 7.02 s in 10.8 s
+0.96 kin/agong 1.18 s in 2.7 s
+0.96 age/2 2.12 s in 4.0 s
